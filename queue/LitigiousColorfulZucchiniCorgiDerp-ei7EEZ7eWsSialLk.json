@@ -1,0 +1,47 @@
+{
+ "id": "LitigiousColorfulZucchiniCorgiDerp-ei7EEZ7eWsSialLk",
+ "streamer": "darealboeshi",
+ "login": "darealboeshi",
+ "title": "Sigma",
+ "views": 34,
+ "created_at": "2026-11-28T10:59:00Z",
+ "duration": 16,
+ "clip_url": "https://www.twitch.tv/darealboeshi/clip/LitigiousColorfulZucchiniCorgiDerp-ei7EEZ7eWsSialLk",
+ "platform": "twitch",
+ "credit": "twitch.tv/darealboeshi",
+ "layout": "cam",
+ "transcript": "Is this one to one? Great, that's really good. Let me recreate this. You guys see that? I guess. Is this one to one?",
+ "score": 1.3,
+ "campaign": {
+  "id": "cliplaunch-boeshi-gta6",
+  "name": "Boeshi GTA 6 Clipping (ClipLaunch) $1/1K",
+  "mention": "Boeshi",
+  "hashtag": "#Boeshi",
+  "rules": "Must show the streamer playing GTA 6 as the main focus; accurate caption, no clickbait; push viewers to the streamer's Twitch; no reuploads of other clippers' edits; never post near-identical clips more than 5 times; no botting",
+  "submit_at": "https://contentrewards.com/c/campaigns/5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
+  "pay": "cpm $1.00/1K, max $300/clip",
+  "cta": "Follow Boeshi live: twitch.tv/darealboeshi",
+  "ends": "when budget runs out"
+ },
+ "genes": {
+  "max_len": 45,
+  "trim": "smart",
+  "cap_size": 72,
+  "cap_pos": "mid",
+  "hook_style": "reaction",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "hard",
+  "punch": "off"
+ },
+ "kept": 15.97,
+ "action": 0.496,
+ "action_parts": {
+  "audio": 1.0,
+  "motion": 0.1,
+  "talk": 0.2,
+  "bonus": 0
+ },
+ "queued_at": "2026-11-28T23:40:22Z",
+ "hot": false
+}

@@ -1,47 +1,86 @@
 {
  "date": "2026-11-29",
- "episode": 19,
- "length_s": 89,
+ "episode": 20,
+ "length_s": 168,
  "target_s": 900,
  "clips": [
   {
-   "id": "BumblingSmallEggplantPartyTime-sR_mT-Coda6Hi3VC",
-   "url": "https://www.twitch.tv/nickeh30/clip/BumblingSmallEggplantPartyTime-sR_mT-Coda6Hi3VC",
-   "title": "nick is a demon",
-   "streamer": "NickEh30",
-   "login": "nickeh30",
-   "views": 376,
-   "vph": 8.4,
-   "duration": 30,
-   "created_at": "2026-11-28T17:02:51Z",
-   "label": "Nick steals a bike, hits pedestrians",
+   "id": "BrainyInventivePancakeBlargNaut-1vzg0cTEQah8H1y_",
+   "url": "https://www.twitch.tv/ohnepixel/clip/BrainyInventivePancakeBlargNaut-1vzg0cTEQah8H1y_",
+   "title": "ahhhhh ohneDicksel",
+   "streamer": "ohnePixel",
+   "login": "ohnepixel",
+   "views": 170,
+   "vph": 21.8,
+   "duration": 28.5,
+   "created_at": "2026-11-29T17:44:52Z",
+   "label": "Ahhhhh ohneDicksel",
    "start": 0.0
   },
   {
-   "id": "EnjoyableCrypticDragonAsianGlow-0TQquyZ0Px40B9QK",
-   "url": "https://www.twitch.tv/hasanabi/clip/EnjoyableCrypticDragonAsianGlow-0TQquyZ0Px40B9QK",
-   "title": "BEAST MODE DUDE ... Oh no",
-   "streamer": "HasanAbi",
-   "login": "hasanabi",
-   "views": 217,
-   "vph": 10.2,
-   "duration": 30,
-   "created_at": "2026-11-29T04:06:10Z",
-   "label": "Hasan flips his truck upside down",
-   "start": 30.1
+   "id": "SweetSmoothRavenDatBoi-vggPBfMFhDAcTX1B",
+   "url": "https://www.twitch.tv/ohnepixel/clip/SweetSmoothRavenDatBoi-vggPBfMFhDAcTX1B",
+   "title": "hell yeah",
+   "streamer": "ohnePixel",
+   "login": "ohnepixel",
+   "views": 306,
+   "vph": 5.6,
+   "duration": 12,
+   "created_at": "2026-11-28T19:19:01Z",
+   "label": "Hell yeah",
+   "start": 28.6
   },
   {
-   "id": "ConfidentInexpensiveLEDSaltBae-8di8KWrer70st_CI",
-   "url": "https://www.twitch.tv/nickeh30/clip/ConfidentInexpensiveLEDSaltBae-8di8KWrer70st_CI",
-   "title": "Most sane nick eh 30 clip",
+   "id": "PrettyConcernedOilDoubleRainbow-mVu_96JWApwoJYrK",
+   "url": "https://www.twitch.tv/ohnepixel/clip/PrettyConcernedOilDoubleRainbow-mVu_96JWApwoJYrK",
+   "title": "gta 6 bank robbery controller dies",
+   "streamer": "ohnePixel",
+   "login": "ohnepixel",
+   "views": 275,
+   "vph": 5.2,
+   "duration": 55.5,
+   "created_at": "2026-11-28T20:09:29Z",
+   "label": "Gta 6 bank robbery controller dies",
+   "start": 40.7
+  },
+  {
+   "id": "GloriousPiercingSandpiperCeilingCat-n_huFoUvcQzOSQw6",
+   "url": "https://www.twitch.tv/nickeh30/clip/GloriousPiercingSandpiperCeilingCat-n_huFoUvcQzOSQw6",
+   "title": "oh",
    "streamer": "NickEh30",
    "login": "nickeh30",
-   "views": 650,
-   "vph": 20.0,
-   "duration": 29,
-   "created_at": "2026-11-28T22:40:53Z",
-   "label": "Nick throws an NPC off a bridge",
-   "start": 60.2
+   "views": 224,
+   "vph": 4.9,
+   "duration": 29.9,
+   "created_at": "2026-11-28T22:54:11Z",
+   "label": "Oh",
+   "start": 96.3
+  },
+  {
+   "id": "MoralGorgeousKuduJKanStyle-FOasGF4ZMnjeEXxR",
+   "url": "https://www.twitch.tv/nickeh30/clip/MoralGorgeousKuduJKanStyle-FOasGF4ZMnjeEXxR",
+   "title": "finally nick accepted!!!!",
+   "streamer": "NickEh30",
+   "login": "nickeh30",
+   "views": 234,
+   "vph": 4.7,
+   "duration": 11.5,
+   "created_at": "2026-11-28T21:06:41Z",
+   "label": "Finally nick accepted",
+   "start": 126.3
+  },
+  {
+   "id": "DreamyResoluteGorillaRedCoat-TH28WEfI4l3FLM5C",
+   "url": "https://www.twitch.tv/nickeh30/clip/DreamyResoluteGorillaRedCoat-TH28WEfI4l3FLM5C",
+   "title": "thats why women dont feel safe lol",
+   "streamer": "NickEh30",
+   "login": "nickeh30",
+   "views": 220,
+   "vph": 17.7,
+   "duration": 30,
+   "created_at": "2026-11-29T15:07:40Z",
+   "label": "Thats why women dont feel safe",
+   "start": 137.9
   }
  ],
  "thumbnails": [
@@ -49,45 +88,38 @@
    "file": "episode/2026-11-29/thumb_A.jpg",
    "base": "episode/2026-11-29/base_A.jpg",
    "spot": [
-    0.5,
-    0.3
+    0.296,
+    0.474
    ],
-   "mark": "none",
-   "text": "OVER THE EDGE",
-   "from_clip": "ConfidentInexpensiveLEDSaltBae-8di8KWrer70st_CI"
+   "mark": "arrow",
+   "text": "NO WAY",
+   "from_clip": "BrainyInventivePancakeBlargNaut-1vzg0cTEQah8H1y_"
   },
   {
    "file": "episode/2026-11-29/thumb_B.jpg",
    "base": "episode/2026-11-29/base_B.jpg",
    "spot": [
-    0.6,
-    0.7
+    0.371,
+    0.463
    ],
-   "mark": "none",
-   "text": "BEAST MODE",
-   "from_clip": "EnjoyableCrypticDragonAsianGlow-0TQquyZ0Px40B9QK"
+   "mark": "arrow",
+   "text": "FAILS",
+   "from_clip": "DreamyResoluteGorillaRedCoat-TH28WEfI4l3FLM5C"
   },
   {
    "file": "episode/2026-11-29/thumb_C.jpg",
    "base": "episode/2026-11-29/base_C.jpg",
    "spot": [
-    0.6,
-    0.7
+    0.727,
+    0.322
    ],
-   "mark": "none",
-   "text": "FULL SEND",
-   "from_clip": "EnjoyableCrypticDragonAsianGlow-0TQquyZ0Px40B9QK"
+   "mark": "circle",
+   "text": "BEST CLIPS",
+   "from_clip": "SweetSmoothRavenDatBoi-vggPBfMFhDAcTX1B"
   }
  ],
- "screened_out": [
-  {
-   "id": "SingleTenuousKalePJSugar-g9N6AHLI2SQW0w7i",
-   "streamer": "NickEh30",
-   "title": "family friendly gta6",
-   "why": "nudity (FEMALE_BREAST_EXPOSED)"
-  }
- ],
- "default_title": "GTA 6 Best Clips of the Day #19",
+ "screened_out": [],
+ "default_title": "GTA 6 Best Clips of the Day #20",
  "release": "ep-2026-11-29",
- "built_at": "2026-11-29T15:02:25Z"
+ "built_at": "2026-11-29T21:19:24Z"
 }

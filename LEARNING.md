@@ -147,9 +147,9 @@ Lift = how far posts with this option beat their neighbours (log-views + retenti
 
 ## Trending right now (from the last fetch)
 
-Topics: car 1.00, glitch 0.86, police 0.86, funny 0.62
+Topics: funny 1.00, car 0.80, glitch 0.14, police 0.14
 
-Streamers: ohnepixel 1.00, banksatkin 0.50, nickeh30 0.31, alekslevo 0.13, loya 0.11, jynxzi 0.10, quin69 0.09, dansgaming 0.09
+Streamers: tminnzy 1.00, zackrawrr 0.80, zoreee 0.56, hasanabi 0.47, banksatkin 0.26, ohnepixel 0.25, shroud 0.18, cohhcarnage 0.13
 
 Hook ideas from trending Shorts titles:
 
@@ -160,6 +160,6 @@ Hook ideas from trending Shorts titles:
 - GTA 6 Review
 - GTA 6 (Grand Theft Auto 6) - Official Launch Trailer
 - Grand Theft Auto VI: An Extended Look | Now Playing | Netflix
+- 🌴PLAYING GTA 6 FOR THE FIRST TIME🌴 (DAY 1)
+- GTA 6 #2
 - GTA 6 - Best Ending (True Ending)
-- iShowSpeed Finds A HULK-LIKE MONSTER In GTA 6 😱
-- GTA 6 WTF and Funny Moments! #2

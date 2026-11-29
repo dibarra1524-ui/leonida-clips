@@ -1,0 +1,37 @@
+{
+ "id": "UglyBoredManateeDatBoi-MH1vdw6X7qyVNbaU",
+ "streamer": "ohnePixel",
+ "login": "ohnepixel",
+ "title": "krillion-vegetable",
+ "views": 410,
+ "created_at": "2026-11-28T14:33:14Z",
+ "duration": 60,
+ "clip_url": "https://www.twitch.tv/ohnepixel/clip/UglyBoredManateeDatBoi-MH1vdw6X7qyVNbaU",
+ "platform": "twitch",
+ "credit": "twitch.tv/ohnepixel",
+ "layout": "cam",
+ "transcript": "as well. Okay, name a green fruit or vegetable. You have green tomatoes. Vegetable. Are there some fruits that are considered vegetables? Is this robbery considered a vegetable? No, but there was something weird about that. Tomatoes considered a fruit. Fuck. A green fruit. I could say a platinum. A platinum. They can come in green. It's a plantain. It's a cooking banana. Not bad at all. Not bad at all. When I was an equator, bro, plantain, we ate that shit all the time, all the time. Very, very nice plantain. What are they called again? Cajonas? Patakonas? Patakonas, Patakonas, right? Chad, those you get with every plate, bro. Every plate. I was for one year in equator, bro, voluntary year, working with animals. And this came with almost every dish, bro, with almost every dish.",
+ "score": 17.6,
+ "campaign": null,
+ "genes": {
+  "max_len": 60,
+  "trim": "none",
+  "cap_size": 72,
+  "cap_pos": "low",
+  "hook_style": "reaction",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "hard",
+  "punch": "off"
+ },
+ "kept": 61.21,
+ "action": 0.526,
+ "action_parts": {
+  "audio": 0.4,
+  "motion": 0.2,
+  "talk": 0.9,
+  "bonus": 0
+ },
+ "queued_at": "2026-11-29T07:21:59Z",
+ "hot": false
+}

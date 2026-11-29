@@ -325,7 +325,12 @@
   {
    "login": "nickeh30",
    "approved": true,
-   "cam": null
+   "cam": [
+    0,
+    0.2535,
+    0.2515,
+    0.2649
+   ]
   }
  ],
  "top_n": 10

@@ -1,6 +1,6 @@
 # What Leonida Replay has learned
 
-Posts: 78. Scored (20h+ old): 76. Exploration: 25%.
+Posts: 78. Scored (20h+ old): 78. Exploration: 25%.
 
 Lift = how far posts with this option beat their neighbours (log-views + retention). Positive is good.
 
@@ -8,158 +8,158 @@ Lift = how far posts with this option beat their neighbours (log-views + retenti
 
 | option | evidence | lift |
 |---|---|---|
-| low | 4.6 | +0.01 |
-| high | 25.7 | -0.03 |
-| mid | 11.8 | -0.13 |
+| low | 5.4 | +0.04 |
+| high | 25.8 | -0.03 |
+| mid | 11.4 | -0.12 |
 
 ## gene:cap_pos
 
 | option | evidence | lift |
 |---|---|---|
-| mid | 25.9 | -0.03 |
-| low | 16.7 | -0.07 |
+| mid | 26.0 | -0.03 |
+| low | 17.1 | -0.05 |
 
 ## gene:cap_size
 
 | option | evidence | lift |
 |---|---|---|
-| 72 | 11.1 | +0.04 |
-| 96 | 14.5 | -0.03 |
-| 84 | 16.9 | -0.12 |
+| 72 | 11.7 | +0.06 |
+| 96 | 15.1 | -0.03 |
+| 84 | 16.4 | -0.12 |
 
 ## gene:ending
 
 | option | evidence | lift |
 |---|---|---|
-| hard | 15.2 | -0.04 |
-| runon | 17.2 | -0.08 |
+| hard | 16.6 | -0.02 |
+| runon | 16.6 | -0.08 |
 
 ## gene:format
 
 | option | evidence | lift |
 |---|---|---|
-| combo | 4.7 | -0.05 |
+| combo | 5.5 | -0.04 |
 
 ## gene:hook_case
 
 | option | evidence | lift |
 |---|---|---|
-| title | 28.6 | -0.02 |
-| upper | 14.0 | -0.10 |
+| title | 29.6 | -0.01 |
+| upper | 13.5 | -0.10 |
 
 ## gene:hook_style
 
 | option | evidence | lift |
 |---|---|---|
-| reaction | 13.9 | +0.04 |
-| streamer | 8.9 | -0.02 |
-| question | 7.9 | -0.03 |
-| stakes | 12.0 | -0.16 |
+| reaction | 14.4 | +0.05 |
+| streamer | 9.6 | -0.02 |
+| question | 7.6 | -0.03 |
+| stakes | 11.6 | -0.16 |
 
 ## gene:max_len
 
 | option | evidence | lift |
 |---|---|---|
-| 60 | 8.0 | +0.02 |
-| 45 | 13.2 | -0.02 |
-| 20 | 10.9 | -0.07 |
-| 30 | 10.5 | -0.09 |
+| 60 | 8.7 | +0.02 |
+| 45 | 12.7 | -0.02 |
+| 20 | 11.6 | -0.05 |
+| 30 | 10.2 | -0.09 |
 
 ## gene:opener
 
 | option | evidence | lift |
 |---|---|---|
-| normal | 11.9 | -0.04 |
-| cold | 20.5 | -0.07 |
+| normal | 11.5 | -0.04 |
+| cold | 21.8 | -0.05 |
 
 ## gene:punch
 
 | option | evidence | lift |
 |---|---|---|
-| off | 15.8 | +0.03 |
-| on | 12.8 | -0.17 |
+| off | 17.2 | +0.04 |
+| on | 12.3 | -0.17 |
 
 ## gene:trim
 
 | option | evidence | lift |
 |---|---|---|
-| smart | 24.1 | +0.00 |
-| none | 18.5 | -0.11 |
+| smart | 24.3 | +0.00 |
+| none | 18.9 | -0.09 |
 
 ## hour
 
 | option | evidence | lift |
 |---|---|---|
-| 09 | 13.0 | +0.00 |
-| 12 | 6.6 | -0.02 |
-| 15 | 8.7 | -0.02 |
+| 09 | 14.5 | +0.02 |
+| 12 | 6.4 | -0.02 |
+| 15 | 8.4 | -0.02 |
 | 00 | 0.7 | -0.03 |
-| 06 | 0.7 | -0.03 |
-| 21 | 5.5 | -0.08 |
-| 18 | 7.5 | -0.10 |
+| 06 | 0.6 | -0.03 |
+| 21 | 5.3 | -0.08 |
+| 18 | 7.2 | -0.10 |
 
 ## layout
 
 | option | evidence | lift |
 |---|---|---|
-| full | 0.3 | +0.08 |
-| cam | 42.3 | -0.06 |
+| full | 0.3 | +0.07 |
+| cam | 42.9 | -0.05 |
 
 ## len
 
 | option | evidence | lift |
 |---|---|---|
-| <20 | 8.5 | +0.08 |
+| <20 | 8.2 | +0.08 |
 | 50+ | 0.7 | -0.01 |
-| 20-35 | 26.9 | -0.07 |
-| 35-50 | 6.5 | -0.10 |
+| 20-35 | 28.0 | -0.06 |
+| 35-50 | 6.3 | -0.10 |
 
 ## streamer
 
 | option | evidence | lift |
 |---|---|---|
-| lirik | 0.3 | +0.08 |
-| kaicenat | 7.7 | +0.05 |
-| silky | 2.7 | +0.03 |
-| lacy | 6.3 | +0.02 |
+| lirik | 0.3 | +0.07 |
+| kaicenat | 8.4 | +0.07 |
+| silky | 2.6 | +0.03 |
+| lacy | 6.1 | +0.02 |
 | diegoloveless | 1.6 | +0.02 |
 | caseoh_ | 0.6 | -0.00 |
 | ohnepixel | 0.6 | -0.00 |
 | xqc | 0.8 | -0.01 |
-| asianjeff | 2.1 | -0.03 |
-| bobby_vanriper | 3.1 | -0.09 |
-| yourragegaming | 8.4 | -0.12 |
-| darealboeshi | 8.3 | -0.13 |
+| asianjeff | 2.0 | -0.03 |
+| bobby_vanriper | 4.0 | -0.08 |
+| yourragegaming | 8.1 | -0.12 |
+| darealboeshi | 8.0 | -0.13 |
 
 ## topic
 
 | option | evidence | lift |
 |---|---|---|
-| rage | 2.8 | +0.03 |
-| money | 1.4 | +0.01 |
-| police | 4.7 | -0.00 |
-| weapon | 6.8 | -0.03 |
-| map | 1.6 | -0.06 |
-| glitch | 2.7 | -0.09 |
-| npc | 11.6 | -0.10 |
-| funny | 16.6 | -0.12 |
-| car | 12.6 | -0.17 |
+| rage | 2.7 | +0.03 |
+| money | 1.3 | +0.01 |
+| police | 4.5 | -0.00 |
+| weapon | 6.5 | -0.03 |
+| map | 1.5 | -0.06 |
+| glitch | 2.6 | -0.08 |
+| npc | 12.2 | -0.09 |
+| funny | 17.0 | -0.11 |
+| car | 13.2 | -0.16 |
 
 ## Trending right now (from the last fetch)
 
-Topics: funny 1.00, car 0.80, glitch 0.14, police 0.14
+Topics: glitch 1.00, money 1.00, car 0.87, funny 0.47, weapon 0.30, npc 0.11
 
-Streamers: tminnzy 1.00, zackrawrr 0.80, zoreee 0.56, hasanabi 0.47, banksatkin 0.26, ohnepixel 0.25, shroud 0.18, cohhcarnage 0.13
+Streamers: ohnepixel 1.00, cohhcarnage 0.29, nickeh30 0.29, everybodyh8zlee 0.22, missmikkaa 0.15, zoreee 0.14, saber2080 0.12, saruei 0.09
 
 Hook ideas from trending Shorts titles:
 
 - Grand Theft Auto VI: Out Now
-- Grand Theft Auto VI: Official Cover Art Reveal
 - GTA 6 - Stealing a Jet From the Military Base
 - GTA 6 (Grand Theft Auto VI) - Official Trailer
-- GTA 6 Review
 - GTA 6 (Grand Theft Auto 6) - Official Launch Trailer
 - Grand Theft Auto VI: An Extended Look | Now Playing | Netflix
-- 🌴PLAYING GTA 6 FOR THE FIRST TIME🌴 (DAY 1)
 - GTA 6 #2
 - GTA 6 - Best Ending (True Ending)
+- GTA 6 WTF and Funny Moments! #2
+- GTA 6 WTF and Funny Moments! #3
+- GTA 6: 25 Things You NEED TO KNOW

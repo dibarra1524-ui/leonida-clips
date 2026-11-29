@@ -347,7 +347,17 @@
   "RoughEasyBeefFailFish-K8vT0jB6nL8zlS90",
   "VictoriousLongEelPermaSmug-SZvZviSSMq4eGGjX",
   "GenerousFriendlyJayCopyThis-eed0mSuhGjHpLHWt",
-  "MuddyThankfulHamburgerWOOP-32I2qIowZGpSVcd8"
+  "MuddyThankfulHamburgerWOOP-32I2qIowZGpSVcd8",
+  "LovelyToughQueleaOSfrog-d1IRX5PNl052doOQ",
+  "UglyBoredManateeDatBoi-MH1vdw6X7qyVNbaU",
+  "SuaveDaintyWolfTBTacoLeft-_43SmzMXIVOtDnYL",
+  "EnjoyableCrypticDragonAsianGlow-0TQquyZ0Px40B9QK",
+  "EnergeticJazzyCourgetteUncleNox-wGqla3pAtxytm_mS",
+  "BumblingSmallEggplantPartyTime-sR_mT-Coda6Hi3VC",
+  "FunnyTangentialSamosaFutureMan-XWd7pLsCkgjh0xsj",
+  "ExuberantAwkwardGorillaSquadGoals-YmjiaLNsIZKiNgHe",
+  "DiligentAggressiveMilkMcaT-68h1xZfN1HtZy0XN",
+  "ConfidentInexpensiveLEDSaltBae-8di8KWrer70st_CI"
  ],
  "episodes": [
   {
@@ -475,6 +485,12 @@
    "status": "built",
    "length_s": 264,
    "clips": 7
+  },
+  {
+   "date": "2026-11-29",
+   "status": "built",
+   "length_s": 426,
+   "clips": 10
   }
  ]
 }

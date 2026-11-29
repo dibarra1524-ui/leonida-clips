@@ -262,6 +262,36 @@ def punch_at(src, dur):
     return round(min(t, max(dur - 0.6, 0)), 2)
 
 
+def freeze_frame(src, dur, hold=0.9):
+    """'Wait for it' beat: freeze the frame ~0.6 s before the loudest moment for `hold` s (audio silent), then play on.
+    Returns (new src, new duration, (t0, t1) of the freeze or None). Unchanged if there is no clear payoff to build to."""
+    lv = loudness(src)
+    if not lv or dur < 6:
+        return src, dur, None
+    import numpy as np
+    a = np.array(lv)
+    i = int(np.argmax(a))
+    if a[i] - np.median(a) < 6:        # no payoff that stands out: a freeze on nothing looks like a stall
+        return src, dur, None
+    t = round(i * 0.25 - 0.6, 2)
+    if t < 2.0 or t > dur - 1.0:       # need a build-up before it and the payoff after it
+        return src, dur, None
+    out = os.path.join(tempfile.mkdtemp(), 'freeze.mp4')
+    fc = ('[0:v]trim=0:%.2f,setpts=PTS-STARTPTS[v0];'
+          '[0:v]trim=start=%.2f:duration=0.05,setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration=%.2f,'
+          'trim=duration=%.2f,setpts=PTS-STARTPTS[vf];'
+          '[0:v]trim=start=%.2f,setpts=PTS-STARTPTS[v1];'
+          '[0:a]atrim=0:%.2f,asetpts=PTS-STARTPTS[a0];'
+          '[0:a]atrim=start=%.2f:duration=0.05,asetpts=PTS-STARTPTS,volume=0,apad=whole_dur=%.2f,atrim=duration=%.2f[af];'
+          '[0:a]atrim=start=%.2f,asetpts=PTS-STARTPTS[a1];'
+          '[v0][a0][vf][af][v1][a1]concat=n=3:v=1:a=1[v][a]') % (t, t, hold, hold, t, t, t, hold, hold, t)
+    r = subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', src, '-filter_complex', fc, '-map', '[v]', '-map', '[a]',
+                        '-c:v', 'libx264', '-preset', 'ultrafast', '-crf', '16', '-c:a', 'aac', '-b:a', '192k', out])
+    if r.returncode != 0:
+        return src, dur, None
+    return out, probe(out)[2], (t, round(t + hold, 2))
+
+
 def punch_chain(label, out, w, h, t, z=1.15, d=0.6):
     """Filter text: scale [label] to w x h as [out], zoomed z-x (centre) between t and t+d."""
     zw, zh = int(w * z) // 2 * 2, int(h * z) // 2 * 2
@@ -283,8 +313,14 @@ def render(src, dst, cam=None, layout='auto', credit='', genes=None):
                             '-preset', 'ultrafast', '-crf', '16', '-c:a', 'aac', '-b:a', '192k', cut], check=True)
             src = cut
             sw, sh, dur = probe(src)
+    fz = None
+    if genes.get('freeze') == 'on':
+        src, dur, fz = freeze_frame(src, dur)
     if genes.get('opener') == 'cold':
+        d0 = dur
         src, dur = cold_open(src, dur)
+        if fz and dur > d0 + 0.5:      # cold open put the payoff flash in front: shift the freeze window
+            fz = (round(fz[0] + dur - d0, 2), round(fz[1] + dur - d0, 2))
     if layout == 'auto':
         if cam and not cam_has_face(src, dur, cam):
             print('saved facecam box has no face in this clip, re-detecting')
@@ -322,6 +358,9 @@ def render(src, dst, cam=None, layout='auto', credit='', genes=None):
     if credit:
         f += ",drawtext=font='%s':text='%s':fontsize=34:fontcolor=white@0.85:borderw=3:bordercolor=black@0.8:x=36:y=%d" % (
             FONT, credit.replace("'", '').replace(':', ''), (TOP_H + 100) if layout == 'cam' else 1340)
+    if fz:   # "WAIT FOR IT" over the gameplay while frozen, clear of the hook, credit and caption rows
+        f += (",drawtext=font='%s':text='WAIT FOR IT...':fontsize=110:fontcolor=0xFFE500:borderw=9:bordercolor=black"
+              ":x=(w-text_w)/2:y=%d:enable='between(t,%.2f,%.2f)'") % (FONT, 1060 if layout == 'cam' else 800, fz[0], fz[1])
     f += ",subtitles='%s'[v]" % ass
     cmd = ['ffmpeg', '-y', '-v', 'error', '-i', src, '-filter_complex', f, '-map', '[v]', '-map', '0:a?',
            '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-r', '30',

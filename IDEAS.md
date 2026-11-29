@@ -5,7 +5,7 @@ learner can measure it against what is already there. Add new ideas at the botto
 
 ## Editing
 - [x] Punch-in zoom (1.15x for 0.6 s) on the loudest moment of the clip (2026-11-22: gene `punch` on/off; gameplay panel only, skipped when no peak stands 6 dB over the median)
-- [ ] Freeze-frame + "WAIT FOR IT" on the beat right before the payoff, then unfreeze
+- [x] Freeze-frame + "WAIT FOR IT" on the beat right before the payoff, then unfreeze (2026-11-29: gene `freeze` off/on; 0.9 s freeze 0.6 s before the loudest moment, audio silent, skipped when the peak is in the first 2 s or under 6 dB over the median)
 - [ ] Progress bar along the bottom (keeps people watching to the end)
 - [ ] Caption style variants: yellow pop word vs white-on-black box vs green highlight
 - [ ] Sound effect hits (whoosh on the hook, record scratch on the payoff) from a small royalty-free pack

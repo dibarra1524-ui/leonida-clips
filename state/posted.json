@@ -1610,5 +1610,26 @@
   },
   "clip_url": "https://www.twitch.tv/bobby_vanriper/clip/InspiringSpicyWrenChefFrank-Ygt2HZJp0RomeVtY",
   "url": "https://raw.githubusercontent.com/dibarra1524-ui/leonida-clips/main/out/COMBO-bobby_vanriper-11281845.mp4"
+ },
+ {
+  "id": "GiantKindSushiDoritosChip-5qitb1DB8cADv8w9",
+  "media_id": "18119926832275137",
+  "posted_at": "2026-11-29T17:49:50Z",
+  "streamer": "yourragegaming",
+  "hook": "Wait for YourRAGE's hood rider",
+  "caption": "#ad YourRAGE picks up an uninvited hood rider in GTA 6 \ud83d\ude06\n\nWatch YourRAGE live: twitch.tv/yourragegaming\n\n#gta6 #gtavi #gta6clips #twitchclips #yourrage",
+  "campaign": {
+   "id": "be9b123e-ea47-4305-b6c5-af81f503b247",
+   "name": "YourRAGE $5,000 GTA 6 Pool Campaign (Reach)",
+   "mention": "YourRAGE",
+   "hashtag": "#yourrage",
+   "rules": "YourRAGE must be the main focus playing GTA 6; caption must include #yourrage; never negative about YourRAGE; submit within 30 min of posting",
+   "submit_at": "https://contentrewards.com/c/campaigns/be9b123e-ea47-4305-b6c5-af81f503b247",
+   "pay": "pool $5K split by views, needs 500K total views, 500 views per clip",
+   "cta": "Watch YourRAGE live: twitch.tv/yourragegaming",
+   "ends": "when the pool ends"
+  },
+  "clip_url": "https://www.twitch.tv/yourragegaming/clip/GiantKindSushiDoritosChip-5qitb1DB8cADv8w9",
+  "url": "https://raw.githubusercontent.com/dibarra1524-ui/leonida-clips/main/out/GiantKindSushiDoritosChip-5qitb1DB8cADv8w9.mp4"
  }
 ]

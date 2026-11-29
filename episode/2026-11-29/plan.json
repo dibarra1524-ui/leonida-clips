@@ -49,34 +49,34 @@
    "file": "episode/2026-11-29/thumb_A.jpg",
    "base": "episode/2026-11-29/base_A.jpg",
    "spot": [
-    0.294,
-    0.415
+    0.5,
+    0.3
    ],
-   "mark": "arrow",
-   "text": "NO WAY",
+   "mark": "none",
+   "text": "OVER THE EDGE",
    "from_clip": "ConfidentInexpensiveLEDSaltBae-8di8KWrer70st_CI"
   },
   {
    "file": "episode/2026-11-29/thumb_B.jpg",
    "base": "episode/2026-11-29/base_B.jpg",
    "spot": [
-    0.229,
-    0.763
+    0.6,
+    0.7
    ],
-   "mark": "arrow",
-   "text": "WHAT?!",
+   "mark": "none",
+   "text": "BEAST MODE",
    "from_clip": "EnjoyableCrypticDragonAsianGlow-0TQquyZ0Px40B9QK"
   },
   {
    "file": "episode/2026-11-29/thumb_C.jpg",
    "base": "episode/2026-11-29/base_C.jpg",
    "spot": [
-    0.627,
-    0.622
+    0.6,
+    0.7
    ],
-   "mark": "circle",
-   "text": "#1",
-   "from_clip": "BumblingSmallEggplantPartyTime-sR_mT-Coda6Hi3VC"
+   "mark": "none",
+   "text": "FULL SEND",
+   "from_clip": "EnjoyableCrypticDragonAsianGlow-0TQquyZ0Px40B9QK"
   }
  ],
  "screened_out": [

@@ -1,7 +1,7 @@
 # Status
 
-## Week of 2026-11-23 (research)
-The Monday 7:23 outlier scan had not run by 07:45 (latest data is the 2026-11-19 scan). That scan: 71 outliers across 20 channels (6 new, 41 dropped off); median winning compilation 17:23. New this week: all 6 from Sirloin (GTA 6 first-look/scene/walkthrough uploads, top 67.7x 'The Military Base in GTA 6 - First Look'). Dropped: older Among Us / Mafia 3 / God of War clips from Sanflix and AFGuidesHD, two Caylus videos, one Kai Cenat Live. THUMBNAILS.md rewritten: little or no text, one bright subject, no arrows/circles.
+## Week of 2026-11-30 (research)
+Today's 7:23 outlier scan had not landed by 07:45 (latest data is the 2026-11-24 scan). That scan: 100 outliers across 20 channels (59 new, 30 dropped off); median winning compilation 15:51. New this week: GTA 6 story/ending scenes (AFGuidesHD Rocco ending 33.7x, Sirloin Mandy cutscenes 29.8x, Shirrako best ending 17.4x), Onespot Gaming GTA 6 VS comparisons (22.6x, 18.8x), TmarTn2 'Stealing a Jet From the Military Base' 24.4x (11M views), JoblessGarrett money/robbery guides. Dropped: Sirloin first-look/scene videos, King Crane GTA 5 mysteries, Spider-Man jump compilations, older walkthrough part 1s. THUMBNAILS.md rewritten: little or no text (numbers when there is), one bright subject, GTA 6 first in the title.
 
 Daily episodes and weekly research notes. Newest at the bottom.
 

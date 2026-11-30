@@ -1,0 +1,48 @@
+{
+ "id": "CheerfulLachrymoseCormorantHeyGuys-F31ls6l5zzvt0RJI",
+ "streamer": "KaiCenat",
+ "login": "kaicenat",
+ "title": "\ud83d\ude02\ud83d\ude02",
+ "views": 61,
+ "created_at": "2026-11-29T22:19:11Z",
+ "duration": 30,
+ "clip_url": "https://www.twitch.tv/kaicenat/clip/CheerfulLachrymoseCormorantHeyGuys-F31ls6l5zzvt0RJI",
+ "platform": "twitch",
+ "credit": "twitch.tv/kaicenat",
+ "layout": "cam",
+ "transcript": "But make better choices. Okay. All right. Oh shit. How you doing? You need something you need some help in there What do you want? Oh my god, please don't touch me your dirty ass. I'll introvert. I think you need some money",
+ "score": 1.3,
+ "campaign": {
+  "id": "clippedshipped-kai-gta6",
+  "name": "Kai Cenat $10,000 GTA 6 Pool (Clipped & Shipped)",
+  "mention": "Kai Cenat",
+  "hashtag": "#KaiCenat",
+  "rules": "Kai Cenat must be the primary focus in the actual edit; caption or overlay must name Kai Cenat; #KaiCenat required; never negative or hate-farm; no logos; no reposts/collab posts; marathon footage from Nov 18 on",
+  "submit_at": "https://contentrewards.com/c/campaigns/1d2bcb00-c904-415f-aa82-f95b96baad86",
+  "pay": "pool $10K split by views; each clip needs 1K views; needs 750K total views",
+  "cta": "Watch Kai Cenat live: twitch.tv/kaicenat",
+  "ends": "when the marathon ends"
+ },
+ "genes": {
+  "max_len": 60,
+  "trim": "smart",
+  "cap_size": 84,
+  "cap_pos": "mid",
+  "hook_style": "streamer",
+  "hook_case": "upper",
+  "opener": "cold",
+  "ending": "hard",
+  "punch": "off",
+  "freeze": "off"
+ },
+ "kept": 19.46,
+ "action": 0.578,
+ "action_parts": {
+  "audio": 0.25,
+  "motion": 1.0,
+  "talk": 0.65,
+  "bonus": 0
+ },
+ "queued_at": "2026-11-30T21:25:36Z",
+ "hot": false
+}

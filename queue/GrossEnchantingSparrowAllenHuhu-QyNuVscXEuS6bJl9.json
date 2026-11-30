@@ -1,0 +1,38 @@
+{
+ "id": "GrossEnchantingSparrowAllenHuhu-QyNuVscXEuS6bJl9",
+ "streamer": "NickEh30",
+ "login": "nickeh30",
+ "title": "PSYCHO NICK",
+ "views": 157,
+ "created_at": "2026-11-30T19:58:07Z",
+ "duration": 47.7,
+ "clip_url": "https://www.twitch.tv/nickeh30/clip/GrossEnchantingSparrowAllenHuhu-QyNuVscXEuS6bJl9",
+ "platform": "twitch",
+ "credit": "twitch.tv/nickeh30",
+ "layout": "cam",
+ "transcript": "I think about your social That's not think about your social code",
+ "score": 34.1,
+ "campaign": null,
+ "genes": {
+  "max_len": 20,
+  "trim": "none",
+  "cap_size": 72,
+  "cap_pos": "low",
+  "hook_style": "reaction",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "runon",
+  "punch": "off",
+  "freeze": "on"
+ },
+ "kept": 22.13,
+ "action": 0.449,
+ "action_parts": {
+  "audio": 0.67,
+  "motion": 0.63,
+  "talk": 0.07,
+  "bonus": 0
+ },
+ "queued_at": "2026-11-30T21:25:36Z",
+ "hot": false
+}

@@ -3017,6 +3017,36 @@
     "age_h": 19.9
    },
    "score": 2.335
+  },
+  {
+   "id": "COMBO-darealboeshi-11302243",
+   "media_id": "18199128082397339",
+   "posted_at": "2026-11-30T22:45:20Z",
+   "genes": {
+    "max_len": 20,
+    "trim": "none",
+    "cap_size": 72,
+    "cap_pos": "low",
+    "hook_style": "question",
+    "hook_case": "upper",
+    "opener": "cold",
+    "ending": "runon",
+    "punch": "off",
+    "freeze": "off",
+    "format": "combo"
+   },
+   "traits": {
+    "streamer": "darealboeshi",
+    "len": "20-35",
+    "layout": "cam",
+    "action": "high",
+    "topic:car": 1,
+    "topic:funny": 1,
+    "topic:money": 1,
+    "hour": "15"
+   },
+   "hook": "Boeshi's 2 wildest GTA 6 getaways",
+   "duration": 28.0
   }
  ]
 }

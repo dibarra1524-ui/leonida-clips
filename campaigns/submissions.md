@@ -69,4 +69,4 @@
 - 2026-11-28T17:47Z | clippedshipped-kai-gta6 | clip UninterestedGracefulTroutBlargNaut-yiduC3LtXF0qxEmN | instagram media 17891323881485224 | youtube short: pending (see shorts/UninterestedGracefulTroutBlargNaut-yiduC3LtXF0qxEmN.json)
 - 2026-11-28T18:49:20Z | clippingnation-bobby-gta6 | clip COMBO-bobby_vanriper-11281845 | instagram media 18115203497170739 | youtube short: pending (see shorts/COMBO-bobby_vanriper-11281845.json)
 - 2026-11-29T17:49:50Z | be9b123e-ea47-4305-b6c5-af81f503b247 | clip GiantKindSushiDoritosChip-5qitb1DB8cADv8w9 | instagram media 18119926832275137 | youtube short: pending (see shorts/GiantKindSushiDoritosChip-5qitb1DB8cADv8w9.json)
-- 2026-11-30T00:48:20Z | cliplaunch-boeshi-gta6 | clip COMBO-darealboeshi-11300044 | instagram media 18027209315948723 | youtube short: pending (see shorts/COMBO-darealboeshi-11300044.json)
+- 2026-11-30T00:48:20Z | cliplaunch-boeshi-gta6 | clip COMBO-darealboeshi-11300044 | instagram media 18027209315948723 | youtube short: pending (see shorts/COMBO-darealboeshi-11300044.json) | SUBMITTED 2026-11-30T00:54:05Z to Boeshi GTA 6 Clipping (ClipLaunch) $1/1K (instagram, youtube)

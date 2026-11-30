@@ -1,0 +1,197 @@
+{
+ "date": "2026-11-30",
+ "episode": 21,
+ "length_s": 442,
+ "target_s": 900,
+ "clips": [
+  {
+   "id": "WildDeliciousStarVoteNay-wqeCzYPrB53PbXMg",
+   "url": "https://www.twitch.tv/ohnepixel/clip/WildDeliciousStarVoteNay-wqeCzYPrB53PbXMg",
+   "title": "ohnePixel zap",
+   "streamer": "ohnePixel",
+   "login": "ohnepixel",
+   "views": 313,
+   "vph": 102.4,
+   "duration": 21.2,
+   "created_at": "2026-11-30T14:15:42Z",
+   "label": "OhnePixel zap",
+   "start": 0.0
+  },
+  {
+   "id": "AltruisticCrackyEchidnaANELE-Ycfmd1FteqED-ajQ",
+   "url": "https://www.twitch.tv/hasanabi/clip/AltruisticCrackyEchidnaANELE-Ycfmd1FteqED-ajQ",
+   "title": "OH SHIT",
+   "streamer": "HasanAbi",
+   "login": "hasanabi",
+   "views": 614,
+   "vph": 26.5,
+   "duration": 30,
+   "created_at": "2026-11-30T03:04:19Z",
+   "label": "OH SHIT",
+   "start": 21.3
+  },
+  {
+   "id": "MuddyHonorableStrawberryKeepo-NObjDCM7cyvb0cGu",
+   "url": "https://www.twitch.tv/ohnepixel/clip/MuddyHonorableStrawberryKeepo-NObjDCM7cyvb0cGu",
+   "title": "mission mandy - bravo 6 we are in",
+   "streamer": "ohnePixel",
+   "login": "ohnepixel",
+   "views": 767,
+   "vph": 22.9,
+   "duration": 30,
+   "created_at": "2026-11-29T22:09:01Z",
+   "label": "Mission mandy - bravo 6 we are in",
+   "start": 51.4
+  },
+  {
+   "id": "EnticingSmoggyFlamingoDoggo-UHrRDMEc9ljYiQiE",
+   "url": "https://www.twitch.tv/nickeh30/clip/EnticingSmoggyFlamingoDoggo-UHrRDMEc9ljYiQiE",
+   "title": "nickeh30 new trick",
+   "streamer": "NickEh30",
+   "login": "nickeh30",
+   "views": 370,
+   "vph": 8.6,
+   "duration": 45.4,
+   "created_at": "2026-11-29T17:48:24Z",
+   "label": "Nickeh30 new trick",
+   "start": 81.5
+  },
+  {
+   "id": "ResilientFrigidOctopusPraiseIt-dRw_LV6cIwbPqEEr",
+   "url": "https://www.twitch.tv/ohnepixel/clip/ResilientFrigidOctopusPraiseIt-dRw_LV6cIwbPqEEr",
+   "title": "gta 6 car customization",
+   "streamer": "ohnePixel",
+   "login": "ohnepixel",
+   "views": 415,
+   "vph": 8.4,
+   "duration": 59.9,
+   "created_at": "2026-11-29T14:58:08Z",
+   "label": "Gta 6 car customization",
+   "start": 127.0
+  },
+  {
+   "id": "AveragePluckyWallabyMingLee-rW_AgcYpEJg6czmu",
+   "url": "https://www.twitch.tv/nickeh30/clip/AveragePluckyWallabyMingLee-rW_AgcYpEJg6czmu",
+   "title": "Nick is the menace of vice city",
+   "streamer": "NickEh30",
+   "login": "nickeh30",
+   "views": 285,
+   "vph": 7.5,
+   "duration": 19,
+   "created_at": "2026-11-29T19:59:54Z",
+   "label": "Nick is the menace of vice city",
+   "start": 187.0
+  },
+  {
+   "id": "EnergeticBenevolentBoarPeteZarollTie-Di4Lx78zJCoFCblc",
+   "url": "https://www.twitch.tv/ohnepixel/clip/EnergeticBenevolentBoarPeteZarollTie-Di4Lx78zJCoFCblc",
+   "title": "gooner heaven",
+   "streamer": "ohnePixel",
+   "login": "ohnepixel",
+   "views": 234,
+   "vph": 6.9,
+   "duration": 21.5,
+   "created_at": "2026-11-29T22:03:00Z",
+   "label": "Gooner heaven",
+   "start": 206.1
+  },
+  {
+   "id": "JazzyHelplessOwlTooSpicy-Lzue18aWF7Lq_oE_",
+   "url": "https://www.twitch.tv/ohnepixel/clip/JazzyHelplessOwlTooSpicy-Lzue18aWF7Lq_oE_",
+   "title": "truth about ginger shots",
+   "streamer": "ohnePixel",
+   "login": "ohnepixel",
+   "views": 333,
+   "vph": 6.6,
+   "duration": 49.8,
+   "created_at": "2026-11-29T14:28:39Z",
+   "label": "Truth about ginger shots",
+   "start": 227.7
+  },
+  {
+   "id": "SuperInexpensiveFiddleheadsPJSugar-hAMuTHOKF7V1sBSK",
+   "url": "https://www.twitch.tv/nickeh30/clip/SuperInexpensiveFiddleheadsPJSugar-hAMuTHOKF7V1sBSK",
+   "title": "nick goes psycho",
+   "streamer": "NickEh30",
+   "login": "nickeh30",
+   "views": 198,
+   "vph": 4.8,
+   "duration": 60,
+   "created_at": "2026-11-29T18:45:37Z",
+   "label": "Nick goes psycho",
+   "start": 277.6
+  },
+  {
+   "id": "JollyFrigidLapwingMoreCowbell-94MPuqCnpziafuNE",
+   "url": "https://www.twitch.tv/nickeh30/clip/JollyFrigidLapwingMoreCowbell-94MPuqCnpziafuNE",
+   "title": "don't curse",
+   "streamer": "NickEh30",
+   "login": "nickeh30",
+   "views": 156,
+   "vph": 3.2,
+   "duration": 44.6,
+   "created_at": "2026-11-29T15:07:56Z",
+   "label": "Don't curse",
+   "start": 337.7
+  },
+  {
+   "id": "MushyRamshackleWaterFunRun-Fztfk7M2t1maMZyc",
+   "url": "https://www.twitch.tv/nickeh30/clip/MushyRamshackleWaterFunRun-Fztfk7M2t1maMZyc",
+   "title": "NickEh30's thoughts on GTA 6 after completing it in 128 hours",
+   "streamer": "NickEh30",
+   "login": "nickeh30",
+   "views": 2167,
+   "vph": 92.4,
+   "duration": 60,
+   "created_at": "2026-11-30T02:55:49Z",
+   "label": "NickEh30's thoughts on GTA 6 after completing it",
+   "start": 382.4
+  }
+ ],
+ "thumbnails": [
+  {
+   "file": "episode/2026-11-30/thumb_A.jpg",
+   "base": "episode/2026-11-30/base_A.jpg",
+   "spot": [
+    0.229,
+    0.307
+   ],
+   "mark": "arrow",
+   "text": "NO WAY",
+   "from_clip": "WildDeliciousStarVoteNay-wqeCzYPrB53PbXMg"
+  },
+  {
+   "file": "episode/2026-11-30/thumb_B.jpg",
+   "base": "episode/2026-11-30/base_B.jpg",
+   "spot": [
+    0.527,
+    0.43
+   ],
+   "mark": "arrow",
+   "text": "COPS?!",
+   "from_clip": "MushyRamshackleWaterFunRun-Fztfk7M2t1maMZyc"
+  },
+  {
+   "file": "episode/2026-11-30/thumb_C.jpg",
+   "base": "episode/2026-11-30/base_C.jpg",
+   "spot": [
+    0.577,
+    0.374
+   ],
+   "mark": "circle",
+   "text": "WHAT?!",
+   "from_clip": "AltruisticCrackyEchidnaANELE-Ycfmd1FteqED-ajQ"
+  }
+ ],
+ "screened_out": [
+  {
+   "id": "CrazyAdventurousGrouseBibleThump-OozYPdgpqtNDGgsa",
+   "streamer": "Tminnzy",
+   "title": "BRO WAS EATING GOOD IN GTA 6 \ud83c\udf7d\ufe0f",
+   "why": "nudity (FEMALE_BREAST_EXPOSED)"
+  }
+ ],
+ "default_title": "GTA 6 Best Clips of the Day #21",
+ "release": "ep-2026-11-30",
+ "built_at": "2026-11-30T14:52:15Z"
+}

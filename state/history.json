@@ -2938,6 +2938,35 @@
     "age_h": 6.9
    },
    "score": 1.0
+  },
+  {
+   "id": "COMBO-darealboeshi-11300044",
+   "media_id": "18027209315948723",
+   "posted_at": "2026-11-30T00:48:20Z",
+   "genes": {
+    "max_len": 20,
+    "trim": "smart",
+    "cap_size": 84,
+    "cap_pos": "low",
+    "hook_style": "stakes",
+    "hook_case": "upper",
+    "opener": "cold",
+    "ending": "runon",
+    "punch": "on",
+    "format": "combo"
+   },
+   "traits": {
+    "streamer": "darealboeshi",
+    "len": "35-50",
+    "layout": "cam",
+    "action": "mid",
+    "topic:funny": 1,
+    "topic:money": 1,
+    "topic:weapon": 1,
+    "hour": "15"
+   },
+   "hook": "Boeshi's 3 wildest GTA 6 moments",
+   "duration": 42.0
   }
  ]
 }

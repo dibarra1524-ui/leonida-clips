@@ -1478,5 +1478,30 @@
   "id": "SteamyAbnegateMallardGrammarKing-yZXDukl44a0w9SW-",
   "reason": "rating 4: dock dialogue, no payoff",
   "at": "2026-11-30T00:43:40Z"
+ },
+ {
+  "id": "ViscousLittleFriesAliens-9xT7hwcL_tqXjk1n",
+  "reason": "cockfight/illegal party scene (animal fighting, gambling-adjacent)",
+  "at": "2026-11-30T17:43:00Z"
+ },
+ {
+  "id": "RepleteTsundereKimchiUncleNox-TYHYVAzCiK3X4ARl",
+  "reason": "story cutscene with blood (Monty mission), spoiler",
+  "at": "2026-11-30T17:43:00Z"
+ },
+ {
+  "id": "TubularBovineStrawberryBabyRage-GmKm97EQHNkrC6Zd",
+  "reason": "nude/topless NPC, sexual lines",
+  "at": "2026-11-30T17:43:00Z"
+ },
+ {
+  "id": "GoldenMistyFloofLitty-fK_Yh83HiNaZXxe2",
+  "reason": "map menu only, rating 3",
+  "at": "2026-11-30T17:43:00Z"
+ },
+ {
+  "id": "FitOddEggplantStrawBeary-Y-reJW61TtgGMWtW",
+  "reason": "dark frames, retry screens, gun-to-head, rating 4",
+  "at": "2026-11-30T17:43:00Z"
  }
 ]

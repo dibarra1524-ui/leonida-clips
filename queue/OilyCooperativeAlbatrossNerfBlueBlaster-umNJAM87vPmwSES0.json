@@ -1,0 +1,48 @@
+{
+ "id": "OilyCooperativeAlbatrossNerfBlueBlaster-umNJAM87vPmwSES0",
+ "streamer": "Silky",
+ "login": "silky",
+ "title": "thg",
+ "views": 37,
+ "created_at": "2026-11-29T15:48:10Z",
+ "duration": 60,
+ "clip_url": "https://www.twitch.tv/silky/clip/OilyCooperativeAlbatrossNerfBlueBlaster-umNJAM87vPmwSES0",
+ "platform": "twitch",
+ "credit": "twitch.tv/silky",
+ "layout": "cam",
+ "transcript": "Oh wait, is this the fucking yo, I'm actually in Miami right now I'm actually in Miami right now. Yo, what watch out dumbass? Is that the arena? Wait, where's the building? Where's the building?",
+ "score": 1.1,
+ "campaign": {
+  "id": "37f68297-664c-4820-a020-9bbb4a703bf9",
+  "name": "$7,500 Silky Pool Campaign (Reach)",
+  "mention": "Silky",
+  "hashtag": "#silky",
+  "rules": "Silky must be the main focus playing GTA 6; caption must include #silky; never negative about Silky; submit within 30 min of posting",
+  "submit_at": "https://contentrewards.com/c/campaigns/37f68297-664c-4820-a020-9bbb4a703bf9",
+  "pay": "pool $7.5K split by views, needs 250K total views, 500 views per clip",
+  "cta": "Watch Silky live: twitch.tv/silky",
+  "ends": "when the pool ends"
+ },
+ "genes": {
+  "max_len": 45,
+  "trim": "none",
+  "cap_size": 84,
+  "cap_pos": "mid",
+  "hook_style": "stakes",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "hard",
+  "punch": "off",
+  "freeze": "on"
+ },
+ "kept": 47.13,
+ "action": 0.808,
+ "action_parts": {
+  "audio": 0.95,
+  "motion": 0.73,
+  "talk": 0.7,
+  "bonus": 0
+ },
+ "queued_at": "2026-11-30T08:11:50Z",
+ "hot": false
+}

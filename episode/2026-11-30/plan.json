@@ -49,33 +49,33 @@
    "file": "episode/2026-11-30/thumb_A.jpg",
    "base": "episode/2026-11-30/base_A.jpg",
    "spot": [
-    0.577,
-    0.374
+    0.6,
+    0.7
    ],
-   "mark": "arrow",
-   "text": "TOP 10",
+   "mark": "none",
+   "text": "ON FIRE",
    "from_clip": "AltruisticCrackyEchidnaANELE-Ycfmd1FteqED-ajQ"
   },
   {
    "file": "episode/2026-11-30/thumb_B.jpg",
    "base": "episode/2026-11-30/base_B.jpg",
    "spot": [
-    0.404,
-    0.267
+    0.5,
+    0.3
    ],
-   "mark": "arrow",
-   "text": "BEST CLIPS",
+   "mark": "none",
+   "text": "HIT AND RUN",
    "from_clip": "EnticingSmoggyFlamingoDoggo-UHrRDMEc9ljYiQiE"
   },
   {
    "file": "episode/2026-11-30/thumb_C.jpg",
    "base": "episode/2026-11-30/base_C.jpg",
    "spot": [
-    0.425,
-    0.207
+    0.5,
+    0.3
    ],
-   "mark": "circle",
-   "text": "FAILS",
+   "mark": "none",
+   "text": "TOO CLOSE",
    "from_clip": "SuperInexpensiveFiddleheadsPJSugar-hAMuTHOKF7V1sBSK"
   }
  ],

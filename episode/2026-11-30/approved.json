@@ -1,0 +1,12 @@
+{
+ "verdict": "yes",
+ "title": "GTA 6: NickEh30 Stole a Buggy... Bad Idea",
+ "thumbnail": "episode/2026-11-30/thumb_A.jpg",
+ "faults_fixed": [
+  "dropped 8 of 11 clips: 2 ohnePixel non-GTA/menu (trivia game, car customization dead air), 3 story missions/briefings (ohnePixel 'mission mandy', ohnePixel map briefing + browser, Nick Chapter 5 Giorgio dialogue), ohnePixel 'gooner heaven' (sexual title, dark/white frames), Nick GTA 6 credits talk (ending), Nick shovel clip (3rd Nick clip)",
+  "new labels; Nick labels moved top-right off his top-left facecam; opener set to the buggy steal",
+  "rebuilt all 3 thumbnails from zoom-crops of the video with no facecam/HUD/handle/blood/bodies (auto thumbs had a body under an arrow, blood, facecams and generic TOP 10/BEST CLIPS/FAILS text)",
+  "thumb A re-cropped after the gauntlet: stray HUD letter removed, burning buggy fully in frame"
+ ],
+ "rounds": 1
+}

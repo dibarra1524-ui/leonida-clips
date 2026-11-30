@@ -147,19 +147,19 @@ Lift = how far posts with this option beat their neighbours (log-views + retenti
 
 ## Trending right now (from the last fetch)
 
-Topics: glitch 1.00, money 1.00, car 0.87, funny 0.47, weapon 0.30, npc 0.11
+Topics: funny 1.00, npc 0.11, money 0.10, glitch 0.01, car 0.01, weapon 0.00, rage 0.00
 
-Streamers: ohnepixel 1.00, cohhcarnage 0.29, nickeh30 0.29, everybodyh8zlee 0.22, missmikkaa 0.15, zoreee 0.14, saber2080 0.12, saruei 0.09
+Streamers: tminnzy 1.00, zackrawrr 0.04, hasanabi 0.03, nickeh30 0.02, shroud 0.01, ohnepixel 0.01, realkatieb 0.01, flight23white 0.01
 
 Hook ideas from trending Shorts titles:
 
-- Grand Theft Auto VI: Out Now
-- GTA 6 - Stealing a Jet From the Military Base
-- GTA 6 (Grand Theft Auto VI) - Official Trailer
-- GTA 6 (Grand Theft Auto 6) - Official Launch Trailer
-- Grand Theft Auto VI: An Extended Look | Now Playing | Netflix
-- GTA 6 #2
-- GTA 6 - Best Ending (True Ending)
+- GTA 6 FAILS - #7 (GTA 6 Funny Moments)
+- I Tested Clickbait GTA 6 Shorts!
+- This explains everything about GTA 6..
+- FAMILY FRIENDLY GTA 6! (Day 12)
+- FAMILY FRIENDLY GTA 6! (Day 12)
 - GTA 6 WTF and Funny Moments! #2
-- GTA 6 WTF and Funny Moments! #3
-- GTA 6: 25 Things You NEED TO KNOW
+- 3 GTA 6 True Horror Stories ANIMATED
+- GTA 6 (Grand Theft Auto 6) - Official Launch Trailer
+- GTA 6 FAILS - #6 (GTA 6 Funny Moments)
+- You Can Now Play Roblox In GTA 6…?

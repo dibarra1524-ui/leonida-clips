@@ -3166,6 +3166,34 @@
    },
    "hook": "Kai Cenat tosses fishermen off the dock",
    "duration": 21.75
+  },
+  {
+   "id": "SolidTrappedOtterDoubleRainbow-PyZxLsgT3nfS2fFG",
+   "media_id": "17943134130401791",
+   "posted_at": "2026-12-01T20:44:23Z",
+   "genes": {
+    "max_len": 20,
+    "trim": "none",
+    "cap_size": 72,
+    "cap_pos": "mid",
+    "hook_style": "streamer",
+    "hook_case": "upper",
+    "opener": "cold",
+    "ending": "runon",
+    "punch": "off",
+    "freeze": "on"
+   },
+   "traits": {
+    "streamer": "avoidingthepuddle",
+    "len": "20-35",
+    "layout": "full",
+    "action": "high",
+    "topic:rage": 1,
+    "topic:weapon": 1,
+    "hour": "12"
+   },
+   "hook": "Puddle loses his gun to an NPC",
+   "duration": 22.13
   }
  ]
 }

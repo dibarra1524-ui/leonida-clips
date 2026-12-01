@@ -1,0 +1,38 @@
+{
+ "id": "SolidTrappedOtterDoubleRainbow-PyZxLsgT3nfS2fFG",
+ "streamer": "AvoidingThePuddle",
+ "login": "avoidingthepuddle",
+ "title": "Average Florida incident",
+ "views": 1974,
+ "created_at": "2026-11-30T01:47:05Z",
+ "duration": 30,
+ "clip_url": "https://www.twitch.tv/avoidingthepuddle/clip/SolidTrappedOtterDoubleRainbow-PyZxLsgT3nfS2fFG",
+ "platform": "twitch",
+ "credit": "twitch.tv/avoidingthepuddle",
+ "layout": "full",
+ "transcript": "She picked up my gun. Oh What the oh What is going on?",
+ "score": 26.4,
+ "campaign": null,
+ "genes": {
+  "max_len": 20,
+  "trim": "none",
+  "cap_size": 72,
+  "cap_pos": "mid",
+  "hook_style": "streamer",
+  "hook_case": "upper",
+  "opener": "cold",
+  "ending": "runon",
+  "punch": "off",
+  "freeze": "on"
+ },
+ "kept": 22.13,
+ "action": 0.8190000057220459,
+ "action_parts": {
+  "audio": 0.9,
+  "motion": 1.0,
+  "talk": 0.32,
+  "bonus": 0.1
+ },
+ "queued_at": "2026-12-01T10:54:01Z",
+ "hot": false
+}

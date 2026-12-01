@@ -1,0 +1,48 @@
+{
+ "id": "FilthyLongScorpionTBCheesePull-Z_uMffjTDjPNgxbe",
+ "streamer": "yourragegaming",
+ "login": "yourragegaming",
+ "title": "rage playing",
+ "views": 37,
+ "created_at": "2026-11-30T10:07:42Z",
+ "duration": 60,
+ "clip_url": "https://www.twitch.tv/yourragegaming/clip/FilthyLongScorpionTBCheesePull-Z_uMffjTDjPNgxbe",
+ "platform": "twitch",
+ "credit": "twitch.tv/yourragegaming",
+ "layout": "cam",
+ "transcript": "Come here. Oh, nigga broke my shit. Come up. Ain't gonna stop the bus. Kill nigga ass the fuck Come here. That's it Come here public indecency public indecity. Come here. Give me that dick Come here, nigga, please. He naked",
+ "score": 0.6,
+ "campaign": {
+  "id": "be9b123e-ea47-4305-b6c5-af81f503b247",
+  "name": "YourRAGE $5,000 GTA 6 Pool Campaign (Reach)",
+  "mention": "YourRAGE",
+  "hashtag": "#yourrage",
+  "rules": "YourRAGE must be the main focus playing GTA 6; caption must include #yourrage; never negative about YourRAGE; submit within 30 min of posting",
+  "submit_at": "https://contentrewards.com/c/campaigns/be9b123e-ea47-4305-b6c5-af81f503b247",
+  "pay": "pool $5K split by views, needs 500K total views, 500 views per clip",
+  "cta": "Watch YourRAGE live: twitch.tv/yourragegaming",
+  "ends": "when the pool ends"
+ },
+ "genes": {
+  "max_len": 60,
+  "trim": "none",
+  "cap_size": 72,
+  "cap_pos": "mid",
+  "hook_style": "streamer",
+  "hook_case": "upper",
+  "opener": "cold",
+  "ending": "runon",
+  "punch": "on",
+  "freeze": "on"
+ },
+ "kept": 62.13,
+ "action": 0.823,
+ "action_parts": {
+  "audio": 1.0,
+  "motion": 1.0,
+  "talk": 0.21,
+  "bonus": 0.1
+ },
+ "queued_at": "2026-12-01T10:54:01Z",
+ "hot": false
+}

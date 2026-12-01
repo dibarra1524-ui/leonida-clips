@@ -1,0 +1,38 @@
+{
+ "id": "SmellyDrabPeachCurseLit--S6KLSkD5DpJaMZi",
+ "streamer": "ohnePixel",
+ "login": "ohnepixel",
+ "title": "arrow",
+ "views": 1180,
+ "created_at": "2026-11-30T13:58:20Z",
+ "duration": 41.3,
+ "clip_url": "https://www.twitch.tv/ohnepixel/clip/SmellyDrabPeachCurseLit--S6KLSkD5DpJaMZi",
+ "platform": "twitch",
+ "credit": "twitch.tv/ohnepixel",
+ "layout": "cam",
+ "transcript": "To do it at least as soon as this is over. I'm four straight away in the game Now I'm being lost in the sack No, you don't have to watch this. Oh, it's brushed my teeth for me. So I don't To do it at least",
+ "score": 39.0,
+ "campaign": null,
+ "genes": {
+  "max_len": 20,
+  "trim": "smart",
+  "cap_size": 72,
+  "cap_pos": "mid",
+  "hook_style": "stakes",
+  "hook_case": "upper",
+  "opener": "cold",
+  "ending": "hard",
+  "punch": "off",
+  "freeze": "on"
+ },
+ "kept": 21.38,
+ "action": 0.403,
+ "action_parts": {
+  "audio": 0.21,
+  "motion": 0.86,
+  "talk": 0.29,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-01T10:54:01Z",
+ "hot": false
+}

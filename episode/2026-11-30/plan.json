@@ -1,47 +1,99 @@
 {
  "date": "2026-11-30",
- "episode": 21,
- "length_s": 136,
+ "episode": 22,
+ "length_s": 230,
  "target_s": 900,
  "clips": [
   {
-   "id": "EnticingSmoggyFlamingoDoggo-UHrRDMEc9ljYiQiE",
-   "url": "https://www.twitch.tv/nickeh30/clip/EnticingSmoggyFlamingoDoggo-UHrRDMEc9ljYiQiE",
-   "title": "nickeh30 new trick",
-   "streamer": "NickEh30",
-   "login": "nickeh30",
-   "views": 370,
-   "vph": 8.6,
-   "duration": 45.4,
-   "created_at": "2026-11-29T17:48:24Z",
-   "label": "Nick steals a buggy, torches the park",
+   "id": "ClearSpunkyJamYouWHY-KqvYnFHRsAlN6nld",
+   "url": "https://www.twitch.tv/yourragegaming/clip/ClearSpunkyJamYouWHY-KqvYnFHRsAlN6nld",
+   "title": "\ud83d\ude2d\ud83d\ude2d\ud83d\ude2d",
+   "streamer": "yourragegaming",
+   "login": "yourragegaming",
+   "views": 1358,
+   "vph": 39.6,
+   "duration": 30,
+   "created_at": "2026-11-30T10:47:36Z",
+   "label": "GTA 6",
    "start": 0.0
   },
   {
-   "id": "AltruisticCrackyEchidnaANELE-Ycfmd1FteqED-ajQ",
-   "url": "https://www.twitch.tv/hasanabi/clip/AltruisticCrackyEchidnaANELE-Ycfmd1FteqED-ajQ",
-   "title": "OH SHIT",
-   "streamer": "HasanAbi",
-   "login": "hasanabi",
-   "views": 614,
-   "vph": 26.5,
-   "duration": 30,
-   "created_at": "2026-11-30T03:04:19Z",
-   "label": "Hasan raids a crashed ranger chopper",
-   "start": 45.5
+   "id": "SmellyDrabPeachCurseLit--S6KLSkD5DpJaMZi",
+   "url": "https://www.twitch.tv/ohnepixel/clip/SmellyDrabPeachCurseLit--S6KLSkD5DpJaMZi",
+   "title": "arrow",
+   "streamer": "ohnePixel",
+   "login": "ohnepixel",
+   "views": 557,
+   "vph": 20.2,
+   "duration": 41.3,
+   "created_at": "2026-11-30T13:58:20Z",
+   "label": "Arrow",
+   "start": 30.1
   },
   {
-   "id": "SuperInexpensiveFiddleheadsPJSugar-hAMuTHOKF7V1sBSK",
-   "url": "https://www.twitch.tv/nickeh30/clip/SuperInexpensiveFiddleheadsPJSugar-hAMuTHOKF7V1sBSK",
-   "title": "nick goes psycho",
+   "id": "CogentTubularButterflyUWot-grvnfYVKR2zHAGXL",
+   "url": "https://www.twitch.tv/ohnepixel/clip/CogentTubularButterflyUWot-grvnfYVKR2zHAGXL",
+   "title": "just a lil scratch",
+   "streamer": "ohnePixel",
+   "login": "ohnepixel",
+   "views": 242,
+   "vph": 10.7,
+   "duration": 21.4,
+   "created_at": "2026-11-30T16:22:52Z",
+   "label": "Just a lil scratch",
+   "start": 71.5
+  },
+  {
+   "id": "QuaintTalentedLobsterPRChase-JBqT6xck2Vp0xIlA",
+   "url": "https://www.twitch.tv/nickeh30/clip/QuaintTalentedLobsterPRChase-JBqT6xck2Vp0xIlA",
+   "title": "nickeh30 btw",
    "streamer": "NickEh30",
    "login": "nickeh30",
-   "views": 198,
-   "vph": 4.8,
-   "duration": 60,
-   "created_at": "2026-11-29T18:45:37Z",
-   "label": "Nick rams a scooter rider off his bike",
-   "start": 75.6
+   "views": 190,
+   "vph": 9.7,
+   "duration": 17.4,
+   "created_at": "2026-11-30T17:50:31Z",
+   "label": "Nickeh30 btw",
+   "start": 93.0
+  },
+  {
+   "id": "BlindingGracefulParrotHassaanChop-XSFmNAk5-3CiykrN",
+   "url": "https://www.twitch.tv/ohnepixel/clip/BlindingGracefulParrotHassaanChop-XSFmNAk5-3CiykrN",
+   "title": "krillion-guess-country-ia",
+   "streamer": "ohnePixel",
+   "login": "ohnepixel",
+   "views": 191,
+   "vph": 7.7,
+   "duration": 41.6,
+   "created_at": "2026-11-30T15:20:57Z",
+   "label": "Krillion-guess-country-ia",
+   "start": 110.5
+  },
+  {
+   "id": "MoldyPhilanthropicPrariedogChocolateRain-axeDhHPNBNbNWj6n",
+   "url": "https://www.twitch.tv/yourragegaming/clip/MoldyPhilanthropicPrariedogChocolateRain-axeDhHPNBNbNWj6n",
+   "title": "she said what \u2026\u2026",
+   "streamer": "yourragegaming",
+   "login": "yourragegaming",
+   "views": 249,
+   "vph": 5.5,
+   "duration": 30,
+   "created_at": "2026-11-30T05:52:07Z",
+   "label": "She said what",
+   "start": 152.2
+  },
+  {
+   "id": "GrossEnchantingSparrowAllenHuhu-QyNuVscXEuS6bJl9",
+   "url": "https://www.twitch.tv/nickeh30/clip/GrossEnchantingSparrowAllenHuhu-QyNuVscXEuS6bJl9",
+   "title": "PSYCHO NICK",
+   "streamer": "NickEh30",
+   "login": "nickeh30",
+   "views": 449,
+   "vph": 28.9,
+   "duration": 47.7,
+   "created_at": "2026-11-30T19:58:07Z",
+   "label": "PSYCHO NICK",
+   "start": 182.2
   }
  ],
  "thumbnails": [
@@ -49,45 +101,38 @@
    "file": "episode/2026-11-30/thumb_A.jpg",
    "base": "episode/2026-11-30/base_A.jpg",
    "spot": [
-    0.6,
-    0.7
+    0.752,
+    0.426
    ],
-   "mark": "none",
-   "text": "ON FIRE",
-   "from_clip": "AltruisticCrackyEchidnaANELE-Ycfmd1FteqED-ajQ"
+   "mark": "arrow",
+   "text": "TOP 10",
+   "from_clip": "ClearSpunkyJamYouWHY-KqvYnFHRsAlN6nld"
   },
   {
    "file": "episode/2026-11-30/thumb_B.jpg",
    "base": "episode/2026-11-30/base_B.jpg",
    "spot": [
-    0.5,
-    0.3
+    0.306,
+    0.378
    ],
-   "mark": "none",
-   "text": "HIT AND RUN",
-   "from_clip": "EnticingSmoggyFlamingoDoggo-UHrRDMEc9ljYiQiE"
+   "mark": "arrow",
+   "text": "COPS?!",
+   "from_clip": "GrossEnchantingSparrowAllenHuhu-QyNuVscXEuS6bJl9"
   },
   {
    "file": "episode/2026-11-30/thumb_C.jpg",
    "base": "episode/2026-11-30/base_C.jpg",
    "spot": [
-    0.5,
-    0.3
+    0.59,
+    0.711
    ],
-   "mark": "none",
-   "text": "TOO CLOSE",
-   "from_clip": "SuperInexpensiveFiddleheadsPJSugar-hAMuTHOKF7V1sBSK"
+   "mark": "circle",
+   "text": "FAILS",
+   "from_clip": "SmellyDrabPeachCurseLit--S6KLSkD5DpJaMZi"
   }
  ],
- "screened_out": [
-  {
-   "id": "CrazyAdventurousGrouseBibleThump-OozYPdgpqtNDGgsa",
-   "streamer": "Tminnzy",
-   "title": "BRO WAS EATING GOOD IN GTA 6 \ud83c\udf7d\ufe0f",
-   "why": "nudity (FEMALE_BREAST_EXPOSED)"
-  }
- ],
- "default_title": "GTA 6 Best Clips of the Day #21",
+ "screened_out": [],
+ "default_title": "GTA 6 Best Clips of the Day #22",
  "release": "ep-2026-11-30",
- "built_at": "2026-11-30T14:58:44Z"
+ "built_at": "2026-12-01T03:50:37Z"
 }

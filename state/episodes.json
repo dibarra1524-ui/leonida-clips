@@ -381,7 +381,15 @@
   "QuaintTalentedLobsterPRChase-JBqT6xck2Vp0xIlA",
   "BlindingGracefulParrotHassaanChop-XSFmNAk5-3CiykrN",
   "MoldyPhilanthropicPrariedogChocolateRain-axeDhHPNBNbNWj6n",
-  "GrossEnchantingSparrowAllenHuhu-QyNuVscXEuS6bJl9"
+  "GrossEnchantingSparrowAllenHuhu-QyNuVscXEuS6bJl9",
+  "AbnegateFlaccidVampireBuddhaBar-1gY5cc6NENFtWGma",
+  "DarkShakingBibimbapM4xHeh-WUCN_3J0PPSI00_D",
+  "LaconicSavageElephantMau5-TmtRIMsEwpa6LdF6",
+  "PoorBigPeachFreakinStinkin-ZfZCD1wSVTycZSzo",
+  "BlueDrabVanillaPeteZarollTie-4tUdS8nBIN0c-eJ5",
+  "DeafMagnificentLionBrokeBack-U7YrQaE9-z2mhp3-",
+  "ThoughtfulTriangularPhoneKappaWealth-AGbPy_GcOaij6PyE",
+  "DepressedBrainyArmadilloPogChamp-tKi6aVJ-GM96Nc_O"
  ],
  "episodes": [
   {
@@ -537,6 +545,12 @@
    "status": "built",
    "length_s": 230,
    "clips": 7
+  },
+  {
+   "date": "2026-12-01",
+   "status": "built",
+   "length_s": 260,
+   "clips": 8
   }
  ]
 }

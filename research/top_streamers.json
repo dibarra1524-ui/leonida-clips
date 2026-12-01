@@ -1,65 +1,65 @@
 {
- "at": "2026-11-24T01:46:50Z",
+ "at": "2026-12-01T04:50:14Z",
  "top": [
   {
-   "login": "ohnepixel",
+   "login": "tminnzy",
    "score": 0.6,
-   "clip_views_7d": 1886030,
+   "clip_views_7d": 1056226,
    "live_viewers_now": 0
-  },
-  {
-   "login": "caseoh_",
-   "score": 0.489,
-   "clip_views_7d": 278396,
-   "live_viewers_now": 63396
-  },
-  {
-   "login": "ishowspeed",
-   "score": 0.452,
-   "clip_views_7d": 1421060,
-   "live_viewers_now": 0
-  },
-  {
-   "login": "kaicenat",
-   "score": 0.283,
-   "clip_views_7d": 888624,
-   "live_viewers_now": 0
-  },
-  {
-   "login": "theburntpeanut",
-   "score": 0.276,
-   "clip_views_7d": 148102,
-   "live_viewers_now": 36238
-  },
-  {
-   "login": "jynxzi",
-   "score": 0.182,
-   "clip_views_7d": 171757,
-   "live_viewers_now": 20183
   },
   {
    "login": "hasanabi",
-   "score": 0.164,
-   "clip_views_7d": 12092,
-   "live_viewers_now": 25313
+   "score": 0.406,
+   "clip_views_7d": 10812,
+   "live_viewers_now": 15943
   },
   {
-   "login": "tminnzy",
-   "score": 0.127,
-   "clip_views_7d": 399666,
+   "login": "vinesauce",
+   "score": 0.204,
+   "clip_views_7d": 31377,
+   "live_viewers_now": 7430
+  },
+  {
+   "login": "supertf",
+   "score": 0.164,
+   "clip_views_7d": 2640,
+   "live_viewers_now": 6479
+  },
+  {
+   "login": "xalisa",
+   "score": 0.129,
+   "clip_views_7d": 226635,
    "live_viewers_now": 0
   },
   {
-   "login": "ludwig",
-   "score": 0.114,
-   "clip_views_7d": 160230,
-   "live_viewers_now": 10022
+   "login": "lilypichu",
+   "score": 0.092,
+   "clip_views_7d": 73987,
+   "live_viewers_now": 1988
   },
   {
-   "login": "jerma985",
-   "score": 0.111,
-   "clip_views_7d": 72802,
-   "live_viewers_now": 13987
+   "login": "ohnepixel",
+   "score": 0.076,
+   "clip_views_7d": 134641,
+   "live_viewers_now": 0
+  },
+  {
+   "login": "dizzykitten",
+   "score": 0.064,
+   "clip_views_7d": 10407,
+   "live_viewers_now": 2299
+  },
+  {
+   "login": "avoidingthepuddle",
+   "score": 0.063,
+   "clip_views_7d": 1606,
+   "live_viewers_now": 2484
+  },
+  {
+   "login": "nickeh30",
+   "score": 0.051,
+   "clip_views_7d": 88966,
+   "live_viewers_now": 0
   }
  ]
 }

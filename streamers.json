@@ -2,6 +2,46 @@
  "_note": "Only streamers with approved=true are clipped. cam = facecam box as fractions of the frame [x, y, w, h]; null = auto-detect (saved after the first good detection). Set layout to 'full' to never use a facecam split.",
  "streamers": [
   {
+   "login": "tminnzy",
+   "approved": true,
+   "cam": [
+    0.7683,
+    0.346,
+    0.1842,
+    0.194
+   ]
+  },
+  {
+   "login": "hasanabi",
+   "approved": true,
+   "cam": [
+    0.1602,
+    0.1188,
+    0.2249,
+    0.2369
+   ]
+  },
+  {
+   "login": "vinesauce",
+   "approved": true,
+   "cam": null
+  },
+  {
+   "login": "supertf",
+   "approved": true,
+   "cam": null
+  },
+  {
+   "login": "xalisa",
+   "approved": true,
+   "cam": null
+  },
+  {
+   "login": "lilypichu",
+   "approved": true,
+   "cam": null
+  },
+  {
    "login": "ohnepixel",
    "approved": true,
    "cam": [
@@ -13,23 +53,23 @@
    "auto": "2026-11-18T22:23:04Z"
   },
   {
-   "login": "caseoh_",
+   "login": "dizzykitten",
    "approved": true,
-   "cam": [
-    0.043,
-    0.2149,
-    0.1629,
-    0.1716
-   ]
+   "cam": null
   },
   {
-   "login": "ishowspeed",
+   "login": "avoidingthepuddle",
+   "approved": true,
+   "cam": null
+  },
+  {
+   "login": "nickeh30",
    "approved": true,
    "cam": [
-    0.0466,
-    0.4773,
-    0.124,
-    0.1306
+    0,
+    0.2535,
+    0.2515,
+    0.2649
    ]
   },
   {
@@ -54,59 +94,48 @@
    }
   },
   {
-   "login": "theburntpeanut",
+   "login": "yourragegaming",
    "approved": true,
    "cam": [
-    0.1822,
-    0.7302,
-    0.1257,
-    0.1325
-   ]
+    0.7826,
+    0.7208,
+    0.2072,
+    0.2183
+   ],
+   "pin": true,
+   "campaign": {
+    "id": "be9b123e-ea47-4305-b6c5-af81f503b247",
+    "name": "YourRAGE $5,000 GTA 6 Pool Campaign (Reach)",
+    "mention": "YourRAGE",
+    "hashtag": "#yourrage",
+    "rules": "YourRAGE must be the main focus playing GTA 6; caption must include #yourrage; never negative about YourRAGE; submit within 30 min of posting",
+    "submit_at": "https://contentrewards.com/c/campaigns/be9b123e-ea47-4305-b6c5-af81f503b247",
+    "pay": "pool $5K split by views, needs 500K total views, 500 views per clip",
+    "cta": "Watch YourRAGE live: twitch.tv/yourragegaming",
+    "ends": "when the pool ends"
+   }
   },
   {
-   "login": "jynxzi",
+   "login": "silky",
    "approved": true,
    "cam": [
-    0,
-    0.5842,
-    0.3205,
-    0.3377
-   ]
-  },
-  {
-   "login": "hasanabi",
-   "approved": true,
-   "cam": [
-    0.1602,
-    0.1188,
-    0.2249,
-    0.2369
-   ]
-  },
-  {
-   "login": "tminnzy",
-   "approved": true,
-   "cam": [
-    0.7683,
-    0.346,
-    0.1842,
-    0.194
-   ]
-  },
-  {
-   "login": "ludwig",
-   "approved": true,
-   "cam": null
-  },
-  {
-   "login": "jerma985",
-   "approved": true,
-   "cam": [
-    0,
-    0.5691,
-    0.193,
-    0.2033
-   ]
+    0.7932,
+    0.7803,
+    0.1948,
+    0.2052
+   ],
+   "pin": true,
+   "campaign": {
+    "id": "37f68297-664c-4820-a020-9bbb4a703bf9",
+    "name": "$7,500 Silky Pool Campaign (Reach)",
+    "mention": "Silky",
+    "hashtag": "#silky",
+    "rules": "Silky must be the main focus playing GTA 6; caption must include #silky; never negative about Silky; submit within 30 min of posting",
+    "submit_at": "https://contentrewards.com/c/campaigns/37f68297-664c-4820-a020-9bbb4a703bf9",
+    "pay": "pool $7.5K split by views, needs 250K total views, 500 views per clip",
+    "cta": "Watch Silky live: twitch.tv/silky",
+    "ends": "when the pool ends"
+   }
   },
   {
    "login": "lacy",
@@ -135,28 +164,6 @@
      "pay": "pool $25K split by views, needs 1M total views, 500 views per clip, ends Dec 21",
      "rules": "mention Lacy in caption/overlay, #Lacy hashtag, Lacy must be the primary focus"
     }
-   }
-  },
-  {
-   "login": "silky",
-   "approved": true,
-   "cam": [
-    0.7932,
-    0.7803,
-    0.1948,
-    0.2052
-   ],
-   "pin": true,
-   "campaign": {
-    "id": "37f68297-664c-4820-a020-9bbb4a703bf9",
-    "name": "$7,500 Silky Pool Campaign (Reach)",
-    "mention": "Silky",
-    "hashtag": "#silky",
-    "rules": "Silky must be the main focus playing GTA 6; caption must include #silky; never negative about Silky; submit within 30 min of posting",
-    "submit_at": "https://contentrewards.com/c/campaigns/37f68297-664c-4820-a020-9bbb4a703bf9",
-    "pay": "pool $7.5K split by views, needs 250K total views, 500 views per clip",
-    "cta": "Watch Silky live: twitch.tv/silky",
-    "ends": "when the pool ends"
    }
   },
   {
@@ -231,26 +238,69 @@
    "cam": null
   },
   {
-   "login": "yourragegaming",
-   "approved": true,
+   "login": "jynxzi",
+   "approved": false,
    "cam": [
-    0.7826,
-    0.7208,
-    0.2072,
-    0.2183
-   ],
-   "pin": true,
-   "campaign": {
-    "id": "be9b123e-ea47-4305-b6c5-af81f503b247",
-    "name": "YourRAGE $5,000 GTA 6 Pool Campaign (Reach)",
-    "mention": "YourRAGE",
-    "hashtag": "#yourrage",
-    "rules": "YourRAGE must be the main focus playing GTA 6; caption must include #yourrage; never negative about YourRAGE; submit within 30 min of posting",
-    "submit_at": "https://contentrewards.com/c/campaigns/be9b123e-ea47-4305-b6c5-af81f503b247",
-    "pay": "pool $5K split by views, needs 500K total views, 500 views per clip",
-    "cta": "Watch YourRAGE live: twitch.tv/yourragegaming",
-    "ends": "when the pool ends"
-   }
+    0,
+    0.5842,
+    0.3205,
+    0.3377
+   ]
+  },
+  {
+   "login": "caseoh_",
+   "approved": false,
+   "cam": [
+    0.043,
+    0.2149,
+    0.1629,
+    0.1716
+   ]
+  },
+  {
+   "login": "lirik",
+   "approved": false,
+   "cam": null
+  },
+  {
+   "login": "theburntpeanut",
+   "approved": false,
+   "cam": [
+    0.1822,
+    0.7302,
+    0.1257,
+    0.1325
+   ]
+  },
+  {
+   "login": "ishowspeed",
+   "approved": false,
+   "cam": [
+    0.0466,
+    0.4773,
+    0.124,
+    0.1306
+   ]
+  },
+  {
+   "login": "jerma985",
+   "approved": false,
+   "cam": [
+    0,
+    0.5691,
+    0.193,
+    0.2033
+   ]
+  },
+  {
+   "login": "zackrawrr",
+   "approved": false,
+   "cam": null
+  },
+  {
+   "login": "ludwig",
+   "approved": false,
+   "cam": null
   },
   {
    "login": "stableronaldo",
@@ -272,16 +322,6 @@
     0.1492
    ],
    "kick": "xqc"
-  },
-  {
-   "login": "lirik",
-   "approved": false,
-   "cam": null
-  },
-  {
-   "login": "zackrawrr",
-   "approved": false,
-   "cam": null
   },
   {
    "login": "summit1g",
@@ -321,16 +361,6 @@
    ],
    "campaign": null,
    "pin": false
-  },
-  {
-   "login": "nickeh30",
-   "approved": true,
-   "cam": [
-    0,
-    0.2535,
-    0.2515,
-    0.2649
-   ]
   }
  ],
  "top_n": 10

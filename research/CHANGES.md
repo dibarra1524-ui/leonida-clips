@@ -1,48 +1,48 @@
-# Outliers - week of 2026-11-24
+# Outliers - week of 2026-12-01
 
-100 outliers across 20 channels (59 new, 30 dropped off).
-Winning compilation length (median of outlier compilations): 15:51
+87 outliers across 20 channels (42 new, 55 dropped off).
+Winning compilation length (median of outlier compilations): 16:38
 
 ## New this week
-- 60.0x JoblessGarrett - You Can Buy Groceries In GTA 6 #GTA6 #GTA (204,000 views)
-- 33.7x AFGuidesHD - GTA 6 - Jason Escapes with Rocco Ending (New Best Ending?) (691,000 views)
-- 29.8x Sirloin - GTA 6 - All Mandy Cutscenes (Full Story) (191,000 views)
-- 24.4x TmarTn2 - GTA 6 - Stealing a Jet From the Military Base (11,000,000 views)
-- 22.6x Onespot Gaming - GTA 6 vs RDR 2 (ULTIMATE COMPARISON) (905,000 views)
-- 18.8x Onespot Gaming - GTA 6 VS GTA 5 (NEW DETAILED ULTIMATE COMPARISON) (751,000 views)
-- 17.9x Gameplayrj - Did the Xbox Series S manage to run GTA 6? #gta6 #xbox (3,500,000 views)
-- 17.4x Shirrako - GTA 6 - Best Ending (True Ending) (3,700,000 views)
-- 17.3x Gameplayrj - GTA 6 É TÃO IMERSIVO QUE PARECE VIDA REAL! #gta6 #gta #davyjones (3,400,000 views)
-- 14.6x Shirrako - GTA 6 Gameplay Walkthrough FULL GAME [4K PS5 PRO] No Commentary (3,100,000 views)
-- 14.2x Gameplayrj - My OPINION on GTA 6 (so far) (1,500,000 views)
-- 10.0x Sirloin - GTA 6 - 5 Millionen $ Bank Heist (Full Scene) (64,000 views)
-- 9.8x Onespot Gaming - GTA 6 vs GTA 5 vs GTA 4 (VEHICLE PHYSICS COMPARISON) (390,000 views)
-- 9.8x JoblessGarrett - GTA 6 Gameplay: How to Pull Off the Perfect Robbery! (GTA 6 Money) (90,000 views)
-- 8.5x Shirrako - GTA 6 - Niko Bellic Returns (4K ULTRA HD) (1,800,000 views)
-- 8.1x GTA Series Videos - GTA 6 Mission #7 - Pipework (Chapter 1) [Full Walkthrough - PS5 4K] (1,000,000 views)
-- 8.0x Gameplayrj - ESTOU JOGANDO GTA 6 A 60 FPS E É MARAVILHOSO (843,000 views)
-- 7.3x Sirloin - GTA 6: Lucia is being held captive by a Serial Killer (Full Scene) (47,000 views)
-- 7.2x AFGuidesHD - GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene) (148,000 views)
-- 6.5x AFGuidesHD - GTA 6 - What's on the hard drive? (Jason and Lucia find out what's on the hard drive scene) (134,000 views)
-- 6.3x Onespot Gaming - GTA 6 VS GTA VICE CITY (ULTIMATE COMAPRISON) (251,000 views)
-- 6.1x TmarTn2 - THEME PARK in GTA 6?! 🎢 (1,100,000 views)
-- 6.1x Hollow - GTA 6 - Part 1 - WELCOME TO LEONIDA.. (2,600,000 views)
-- 6.1x Sanflix - GTA 5 vs GTA 6 - Graphics comparison (2,800,000 views)
-- 6.1x JoblessGarrett - GTA 6: $20,000 in 30 Seconds (How to Make Easy Money in GTA 6) (56,000 views)
+- 37.2x AFGuidesHD - GTA 6 - Alpha Male Approaches Lucia On The Beach (596,000 views)
+- 31.1x Sirloin - GTA 6 - Full Game Walkthrough (100%) No Commentary (196,000 views)
+- 16.3x AFGuidesHD - GTA 6 - Jason Asks Lucia To Insult Him In Spanish (261,000 views)
+- 12.4x Sirloin - Don't steal a Tesla in GTA 6, you will regret it... (78,000 views)
+- 9.0x Gameplayrj - GTA 6 PERFORMS A MIRACLE AT 30 FPS 😱 #davyjones #gta6 (1,100,000 views)
+- 8.8x AFGuidesHD - GTA 6 - Lucia Apologises To Jason For Mistreating Him (141,000 views)
+- 8.2x AFGuidesHD - GTA 6 - All Romance Scenes (Jason and Lucia Max Level Relationship) (131,000 views)
+- 7.9x GTA Series Videos - GTA 6 Mission #20 - Tourist Trap (Chapter 1) [Full Walkthrough - PS5 4K] (321,000 views)
+- 7.7x AFGuidesHD - All Endings in GTA 6 | GTA 6 All Endings (123,000 views)
+- 7.4x AFGuidesHD - GTA 6 - Lucia Practices Pole Dancing (Max Level Vice City Romance Scene) (119,000 views)
+- 7.0x GameRiot - GTA 6 – How to Find & Restore Abandoned Cars (Martha's Vamos) (161,000 views)
+- 6.9x Gameplayrj - GTA 6 MADE MORE THAN YOU IMAGINE! (842,000 views)
+- 6.8x ProGamingStudio ツ - GTA 6 Funny & Brutal Npc Fights, Reactions - Ragdoll Moments (140,000 views)
+- 6.0x ProGamingStudio ツ - SPIDERMAN CRAZY JUMPS/FALLS (GTA 5 Spider-Man Mod Gameplay & Best Fails) (123,000 views)
+- 6.0x JoblessGarrett - GTA 6 Best Settings: Change These NOW for Smoother Gameplay (PS5, PS5 Pro & Xbox) (37,000 views)
+- 5.7x Gameplayrj - THIS DISAPPOINTED ME IN GTA 6! (703,000 views)
+- 5.6x ProGamingStudio ツ - Deadpool Jumping into Big Aquapark in GTA 5 (31,000 views)
+- 5.3x TGG - 1 Hour of GTA 6 Free-Roam Gameplay (2,100,000 views)
+- 4.9x Caylus   - Busting 33 MYTHS In GTA 6! (2,800,000 views)
+- 4.6x Gameplayrj - GTA 6 - Storms and HURRICANES, how to activate (405,000 views)
+- 4.6x TmarTn2 - GTA 6 - Part 17 - Lucia's Shopping Spree (1,000,000 views)
+- 4.6x ProGamingStudio ツ - GTA 6 Funny & Brutal Npc Fights, Reactions - Ragdoll Moments #3 (94,000 views)
+- 4.5x Gameplayrj - GTA 6 IS BREATHTAKING (557,000 views)
+- 4.4x Gameplayrj - GTA 6 - Peguei 6 ESTRELAS de PROCURADO e roubei um JATO da base militar (392,000 views)
+- 4.4x Onespot Gaming - GTA 6 RHINO TANK VS GTA 5 RHINO TANK (WHICH IS BEST TANK?) (461,000 views)
 
 ## Dropped off
-- Sirloin - The Military Base in GTA 6 - First Look
-- AFGuidesHD - Grand Theft Auto VI Gameplay Walkthrough Part 1 - No Commentary (GTA 6 PS5 Gameplay)
-- King Crane - What LEFT This GIANT EYE in GTA 5?!
-- Sirloin - GTA 6: Lucia's Prison Release Scene (4K)
-- King Crane - FRANKLIN Becomes MICHAEL MYERS In GTA 5
-- ProGamingStudio ツ - SPIDERMAN CRAZY JUMPS & BEST FALLS #8 😱 (GTA 5 Spider-Man Gameplay Fails)
-- Shirrako - GTA 6 Gameplay Walkthrough Part 1 FULL GAME [4K ULTRA HD PS5 PRO] No Commentary
-- JoblessGarrett - GTA 6: 50 NEW Confirmed Facts (Extreme Weather, Map Size, Interiors, Rockstar)
-- Sirloin - GTA 6 - Car Heist and a high-speed Chase with the Cops (4K)
-- Sirloin - GTA 6 - Walkthrough Part 01 (No Commentary) 4K
-- JoblessGarrett - 13 THINGS You NEED To Do On DAY 1 in GTA 6
-- Sirloin - GTA 6: Hospital Escape Scene (Chapter 1 Final)
-- Onespot Gaming - GTA 5 MODS : TESLA ROADSTER VS RUINER 200 (WHICH IS BEST?)
-- AFGuidesHD - GTA 6 Prologue - Lucia Abandons Her Baby and Gets Arrested Scene
-- ProGamingStudio ツ - SPIDERMAN CRAZY JUMPS & BEST FALLS #5 😱 (GTA 5 Spider-Man Gameplay Fails)
+- King Crane - What LEFT This GIANT MASK in GTA 5?!
+- JoblessGarrett - You Can Buy Groceries In GTA 6 #GTA6 #GTA
+- JoblessGarrett - GTA 6: 25 Things To Do FIRST (Before You Start The Story)
+- AFGuidesHD - GTA 6 - Jason Escapes with Rocco Ending (New Best Ending?)
+- Sirloin - GTA 6 - All Mandy Cutscenes (Full Story)
+- TmarTn2 - GTA 6 - Stealing a Jet From the Military Base
+- Shirrako - GTA 6 - Best Ending (True Ending)
+- GameRiot - GTA 6 Gameplay Walkthrough Part 1 - INTRO (PS5 PRO 4K)
+- Gameplayrj - DAVY JONES' GTA 6 UNBOXING!
+- Shirrako - GTA 6 Gameplay Walkthrough FULL GAME [4K PS5 PRO] No Commentary
+- Gameplayrj - My OPINION on GTA 6 (so far)
+- King Crane - FRANKLIN Becomes GHOSTFACE In GTA 5
+- TmarTn2 - Grand Theft Auto 6 - Part 1 - The Beginning
+- Sirloin - GTA 6 - 5 Millionen $ Bank Heist (Full Scene)
+- JoblessGarrett - GTA 6 Gameplay: How to Pull Off the Perfect Robbery! (GTA 6 Money)

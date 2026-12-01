@@ -3086,6 +3086,34 @@
    },
    "hook": "Can Kai Cenat clear this bridge?",
    "duration": 31.22
+  },
+  {
+   "id": "COMBO-kaicenat-12010240",
+   "media_id": "18174612205461383",
+   "posted_at": "2026-12-01T02:45:34Z",
+   "genes": {
+    "max_len": 60,
+    "trim": "smart",
+    "cap_size": 84,
+    "cap_pos": "mid",
+    "hook_style": "streamer",
+    "hook_case": "upper",
+    "opener": "cold",
+    "ending": "hard",
+    "punch": "off",
+    "freeze": "off",
+    "format": "combo"
+   },
+   "traits": {
+    "streamer": "kaicenat",
+    "len": "20-35",
+    "layout": "cam",
+    "action": "mid",
+    "topic:money": 1,
+    "hour": "18"
+   },
+   "hook": "Kai Cenat's 2 wildest GTA 6 moments",
+   "duration": 28.0
   }
  ]
 }

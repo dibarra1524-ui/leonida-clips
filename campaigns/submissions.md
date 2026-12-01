@@ -73,3 +73,4 @@
 - 2026-11-30T02:44:59Z | be9b123e-ea47-4305-b6c5-af81f503b247 | clip StrangeMoldyAubergineVoteYea-dYiBNu0C-zy2yn1t | instagram media 18123428285011694 | youtube short: pending (see shorts/StrangeMoldyAubergineVoteYea-dYiBNu0C-zy2yn1t.json) | FAILED Pool ended: campaign shows "Pool ended." and is Archived, Submit clip disabled (no alt campaign)
 - 2026-11-30T22:45:20Z | cliplaunch-boeshi-gta6 | clip COMBO-darealboeshi-11302243 | instagram media 18199128082397339 | youtube short: pending (see shorts/COMBO-darealboeshi-11302243.json)
 - 2026-12-01T00:45:11Z | clippedshipped-kai-gta6 | clip GentleCredulousCattleTBTacoRight-0LK0Cvup34qjMhPe | instagram media 18128757823929950 | youtube short: pending (see shorts/GentleCredulousCattleTBTacoRight-0LK0Cvup34qjMhPe.json)
+- 2026-12-01T02:45:34Z | clippedshipped-kai-gta6 | clip COMBO-kaicenat-12010240 | instagram media 18174612205461383 | youtube short: pending (see shorts/COMBO-kaicenat-12010240.json)

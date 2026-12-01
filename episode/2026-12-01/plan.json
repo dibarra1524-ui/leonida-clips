@@ -1,20 +1,20 @@
 {
  "date": "2026-12-01",
  "episode": 23,
- "length_s": 260,
+ "length_s": 124,
  "target_s": 900,
  "clips": [
   {
-   "id": "AbnegateFlaccidVampireBuddhaBar-1gY5cc6NENFtWGma",
-   "url": "https://www.twitch.tv/lilypichu/clip/AbnegateFlaccidVampireBuddhaBar-1gY5cc6NENFtWGma",
-   "title": "Lily let her guard down at the worst moment",
-   "streamer": "lilypichu",
-   "login": "lilypichu",
-   "views": 4550,
-   "vph": 233.4,
-   "duration": 40.8,
-   "created_at": "2026-12-01T04:55:55Z",
-   "label": "Lily let her guard down at the worst moment",
+   "id": "PoorBigPeachFreakinStinkin-ZfZCD1wSVTycZSzo",
+   "url": "https://www.twitch.tv/nickeh30/clip/PoorBigPeachFreakinStinkin-ZfZCD1wSVTycZSzo",
+   "title": "atleast it wasnt him",
+   "streamer": "NickEh30",
+   "login": "nickeh30",
+   "views": 256,
+   "vph": 6.6,
+   "duration": 41.7,
+   "created_at": "2026-11-30T19:47:58Z",
+   "label": "Lucia chases a flamingo into traffic",
    "start": 0.0
   },
   {
@@ -27,73 +27,8 @@
    "vph": 8.6,
    "duration": 21.5,
    "created_at": "2026-11-30T16:06:42Z",
-   "label": "Gta-motor-car-crash",
-   "start": 40.9
-  },
-  {
-   "id": "LaconicSavageElephantMau5-TmtRIMsEwpa6LdF6",
-   "url": "https://www.twitch.tv/ohnepixel/clip/LaconicSavageElephantMau5-TmtRIMsEwpa6LdF6",
-   "title": "clipfarm ingame",
-   "streamer": "ohnePixel",
-   "login": "ohnepixel",
-   "views": 253,
-   "vph": 7.2,
-   "duration": 48.4,
-   "created_at": "2026-11-30T21:26:37Z",
-   "label": "Clipfarm ingame",
-   "start": 62.5
-  },
-  {
-   "id": "PoorBigPeachFreakinStinkin-ZfZCD1wSVTycZSzo",
-   "url": "https://www.twitch.tv/nickeh30/clip/PoorBigPeachFreakinStinkin-ZfZCD1wSVTycZSzo",
-   "title": "atleast it wasnt him",
-   "streamer": "NickEh30",
-   "login": "nickeh30",
-   "views": 256,
-   "vph": 6.6,
-   "duration": 41.7,
-   "created_at": "2026-11-30T19:47:58Z",
-   "label": "Atleast it wasnt him",
-   "start": 111.0
-  },
-  {
-   "id": "BlueDrabVanillaPeteZarollTie-4tUdS8nBIN0c-eJ5",
-   "url": "https://www.twitch.tv/ohnepixel/clip/BlueDrabVanillaPeteZarollTie-4tUdS8nBIN0c-eJ5",
-   "title": "gta motor crash huss huss",
-   "streamer": "ohnePixel",
-   "login": "ohnepixel",
-   "views": 304,
-   "vph": 6.5,
-   "duration": 30,
-   "created_at": "2026-11-30T16:07:35Z",
-   "label": "Gta motor crash huss huss",
-   "start": 152.8
-  },
-  {
-   "id": "DeafMagnificentLionBrokeBack-U7YrQaE9-z2mhp3-",
-   "url": "https://www.twitch.tv/ohnepixel/clip/DeafMagnificentLionBrokeBack-U7YrQaE9-z2mhp3-",
-   "title": "huss",
-   "streamer": "ohnePixel",
-   "login": "ohnepixel",
-   "views": 267,
-   "vph": 6.3,
-   "duration": 17.1,
-   "created_at": "2026-11-30T18:14:50Z",
-   "label": "Huss",
-   "start": 182.9
-  },
-  {
-   "id": "ThoughtfulTriangularPhoneKappaWealth-AGbPy_GcOaij6PyE",
-   "url": "https://www.twitch.tv/ohnepixel/clip/ThoughtfulTriangularPhoneKappaWealth-AGbPy_GcOaij6PyE",
-   "title": "gta-ark-royale-ashore-watch",
-   "streamer": "ohnePixel",
-   "login": "ohnepixel",
-   "views": 213,
-   "vph": 5.8,
-   "duration": 30,
-   "created_at": "2026-11-30T20:43:23Z",
-   "label": "Gta-ark-royale-ashore-watch",
-   "start": 200.1
+   "label": "Bike hits the barrels, rider goes flying",
+   "start": 41.8
   },
   {
    "id": "DepressedBrainyArmadilloPogChamp-tKi6aVJ-GM96Nc_O",
@@ -105,8 +40,21 @@
    "vph": 11.4,
    "duration": 30,
    "created_at": "2026-12-01T06:10:54Z",
-   "label": "APPLES",
-   "start": 230.2
+   "label": "Lucia eats every apple in the store",
+   "start": 63.4
+  },
+  {
+   "id": "BlueDrabVanillaPeteZarollTie-4tUdS8nBIN0c-eJ5",
+   "url": "https://www.twitch.tv/ohnepixel/clip/BlueDrabVanillaPeteZarollTie-4tUdS8nBIN0c-eJ5",
+   "title": "gta motor crash huss huss",
+   "streamer": "ohnePixel",
+   "login": "ohnepixel",
+   "views": 304,
+   "vph": 6.5,
+   "duration": 30,
+   "created_at": "2026-11-30T16:07:35Z",
+   "label": "Bike clips the barrier and flips",
+   "start": 93.5
   }
  ],
  "thumbnails": [
@@ -114,38 +62,38 @@
    "file": "episode/2026-12-01/thumb_A.jpg",
    "base": "episode/2026-12-01/base_A.jpg",
    "spot": [
-    0.631,
-    0.2
+    0.625,
+    0.23
    ],
    "mark": "arrow",
    "text": "TOP 10",
-   "from_clip": "AbnegateFlaccidVampireBuddhaBar-1gY5cc6NENFtWGma"
+   "from_clip": "DepressedBrainyArmadilloPogChamp-tKi6aVJ-GM96Nc_O"
   },
   {
    "file": "episode/2026-12-01/thumb_B.jpg",
    "base": "episode/2026-12-01/base_B.jpg",
    "spot": [
-    0.625,
-    0.23
+    0.394,
+    0.811
    ],
    "mark": "arrow",
-   "text": "FAILS",
-   "from_clip": "DepressedBrainyArmadilloPogChamp-tKi6aVJ-GM96Nc_O"
+   "text": "COPS?!",
+   "from_clip": "DarkShakingBibimbapM4xHeh-WUCN_3J0PPSI00_D"
   },
   {
    "file": "episode/2026-12-01/thumb_C.jpg",
    "base": "episode/2026-12-01/base_C.jpg",
    "spot": [
-    0.394,
-    0.811
+    0.463,
+    0.6
    ],
    "mark": "circle",
-   "text": "BEST CLIPS",
-   "from_clip": "DarkShakingBibimbapM4xHeh-WUCN_3J0PPSI00_D"
+   "text": "INSANE",
+   "from_clip": "PoorBigPeachFreakinStinkin-ZfZCD1wSVTycZSzo"
   }
  ],
  "screened_out": [],
  "default_title": "GTA 6 Best Clips of the Day #23",
  "release": "ep-2026-12-01",
- "built_at": "2026-12-01T14:53:00Z"
+ "built_at": "2026-12-01T15:05:06Z"
 }

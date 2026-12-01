@@ -62,33 +62,33 @@
    "file": "episode/2026-12-01/thumb_A.jpg",
    "base": "episode/2026-12-01/base_A.jpg",
    "spot": [
-    0.625,
-    0.23
+    0.33,
+    0.6
    ],
-   "mark": "arrow",
-   "text": "TOP 10",
-   "from_clip": "DepressedBrainyArmadilloPogChamp-tKi6aVJ-GM96Nc_O"
+   "mark": "none",
+   "text": "SENT FLYING",
+   "from_clip": "DarkShakingBibimbapM4xHeh-WUCN_3J0PPSI00_D"
   },
   {
    "file": "episode/2026-12-01/thumb_B.jpg",
    "base": "episode/2026-12-01/base_B.jpg",
    "spot": [
-    0.394,
-    0.811
+    0.3,
+    0.6
    ],
-   "mark": "arrow",
-   "text": "#1",
-   "from_clip": "DarkShakingBibimbapM4xHeh-WUCN_3J0PPSI00_D"
+   "mark": "none",
+   "text": "TOO CLOSE",
+   "from_clip": "BlueDrabVanillaPeteZarollTie-4tUdS8nBIN0c-eJ5"
   },
   {
    "file": "episode/2026-12-01/thumb_C.jpg",
    "base": "episode/2026-12-01/base_C.jpg",
    "spot": [
-    0.463,
-    0.6
+    0.49,
+    0.17
    ],
    "mark": "circle",
-   "text": "EP 1",
+   "text": "BIRD CHASE",
    "from_clip": "PoorBigPeachFreakinStinkin-ZfZCD1wSVTycZSzo"
   }
  ],

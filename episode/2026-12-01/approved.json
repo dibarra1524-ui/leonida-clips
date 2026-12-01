@@ -1,1 +1,13 @@
-{"verdict": "yes", "title": "GTA 6 Bike Crashes Are Brutal", "thumbnail": "episode/2026-12-01/thumb_A.jpg", "faults_fixed": ["all three thumbnails rejected (A and B showed ragdolled riders, C crop judged tight with cut-off subjects): thumbnails re-cut from the video with no ragdoll, facecam or HUD; A now shows the bike ploughing through the barrels", "clip 3 label overclaimed ('eats every apple in the store'): relabelled 'Lucia eats apples off the shelf' and rebuilt"], "rounds": 2}
+{
+ "verdict": "yes",
+ "title": "GTA 6 Bike Crashes Are Brutal",
+ "thumbnail": "episode/2026-12-01/thumb_A.jpg",
+ "faults_fixed": [
+  "all three thumbnails rejected (A and B showed ragdolled riders, C crop judged tight with cut-off subjects): thumbnails re-cut from the video with no ragdoll, facecam or HUD; A now shows the bike ploughing through the barrels",
+  "clip 3 label overclaimed ('eats every apple in the store'): relabelled 'Lucia eats apples off the shelf' and rebuilt"
+ ],
+ "rounds": 2,
+ "youtube_id": "GHOHnkP-WOQ",
+ "uploaded_at": "2026-12-01T15:23:07Z",
+ "thumbnail_status": "set"
+}

@@ -8,3 +8,4 @@
 - 2026-11-28 | clip SuperBombasticHamsterShazBotstix-aFAHE3oYldCg1Qws | bobby_vanriper | clippingnation-bobby-gta6 | hook: Bobby VanRiper Can't Catch Lucia | sound: (David fills in) | views 24h: (filled later)
 - 2026-11-29 | clip AverageRamshackleHamburgerKevinTurtle-6DL4yIjLvAWZq4Tv | darealboeshi | cliplaunch-boeshi-gta6 | hook: Boeshi Robs A Stranger For $11 | sound: (David fills in) | views 24h: (filled later)
 - 2026-11-30 | clip ZanyHungryZucchiniDoggo-0Y6y07-_tSqlmgzg | KaiCenat | clippedshipped-kai-gta6 | hook: Kai Cenat's Excavator Police Chase | sound: (David fills in) | views 24h: (filled later)
+- 2026-12-01 | clip HappyNaiveHorseradishBrokeBack-fCDILSLOrUrxJ4xK | Lacy | reach-lacy-gta | hook: LACY's Ferris Wheel Helicopter Escape | sound: (David fills in) | views 24h: (filled later)

@@ -10,3 +10,4 @@
 - 2026-11-28 | source InspiringSpicyWrenChefFrank-Ygt2HZJp0RomeVtY (bobby_vanriper) | hook: Sunset cruise till the highway fights back
 - 2026-11-29 | source FineGlutenFreePlumberRedCoat-AohGQY2Z95W_bCXV (Tminnzy) | hook: Golden hour drift through Leonida
 - 2026-11-30 | source OilyCooperativeAlbatrossNerfBlueBlaster-umNJAM87vPmwSES0 (Silky) | hook: Neon night drive through Vice City
+- 2026-12-01 | source CrypticSassyMangoDAESuppy-0sDwz94WgXxts562 (darealboeshi) | hook: Downtown Vice City with the windows down

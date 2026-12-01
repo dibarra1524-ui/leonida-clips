@@ -1,6 +1,6 @@
 # What Leonida Replay has learned
 
-Posts: 84. Scored (20h+ old): 82. Exploration: 25%.
+Posts: 85. Scored (20h+ old): 82. Exploration: 25%.
 
 Lift = how far posts with this option beat their neighbours (log-views + retention). Positive is good.
 

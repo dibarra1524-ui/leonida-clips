@@ -153,19 +153,19 @@ Lift = how far posts with this option beat their neighbours (log-views + retenti
 
 ## Trending right now (from the last fetch)
 
-Topics: funny 1.00, car 0.10, npc 0.01, map 0.01, rage 0.00, money 0.00, police 0.00, weapon 0.00
+Topics: car 1.00, funny 1.00, npc 0.73, map 0.69, weapon 0.18
 
-Streamers: tminnzy 1.00, ohnepixel 0.06, nickeh30 0.04, emiru 0.03, joe_bartolozzi 0.03, sashagrey 0.03, xop0 0.03, zoreee 0.02
+Streamers: ohnepixel 1.00, lilypichu 0.76, realkatieb 0.25, zoreee 0.22, 39daph 0.20, missmikkaa 0.18, peter 0.17, agent00 0.17
 
 Hook ideas from trending Shorts titles:
 
 - Grand Theft Auto VI: Out Now
 - GTA 6 - Stealing a Jet From the Military Base
 - GTA 6 (Grand Theft Auto VI) - Official Trailer
-- Grand Theft Auto VI: An Extended Look | Now Playing | Netflix
 - GTA 6 #2
+- GTA 6 - Before You Buy
 - GTA 6 - Best Ending (True Ending)
 - GTA 6 WTF and Funny Moments! #2
 - GTA 6 WTF and Funny Moments! #3
 - GTA 6: 25 Things You NEED TO KNOW
-- This explains everything about GTA 6..
+- We need to talk about GTA 6

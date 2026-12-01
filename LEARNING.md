@@ -1,6 +1,6 @@
 # What Leonida Replay has learned
 
-Posts: 82. Scored (20h+ old): 80. Exploration: 25%.
+Posts: 82. Scored (20h+ old): 81. Exploration: 25%.
 
 Lift = how far posts with this option beat their neighbours (log-views + retention). Positive is good.
 
@@ -8,142 +8,148 @@ Lift = how far posts with this option beat their neighbours (log-views + retenti
 
 | option | evidence | lift |
 |---|---|---|
-| high | 24.9 | -0.03 |
-| low | 6.2 | -0.09 |
-| mid | 12.0 | -0.12 |
+| high | 25.5 | -0.02 |
+| low | 6.1 | -0.09 |
+| mid | 11.8 | -0.12 |
 
 ## gene:cap_pos
 
 | option | evidence | lift |
 |---|---|---|
-| mid | 25.1 | -0.03 |
-| low | 18.5 | -0.10 |
+| mid | 25.7 | -0.03 |
+| low | 18.2 | -0.10 |
 
 ## gene:cap_size
 
 | option | evidence | lift |
 |---|---|---|
-| 72 | 11.3 | +0.06 |
-| 96 | 15.5 | -0.09 |
-| 84 | 16.8 | -0.12 |
+| 72 | 11.1 | +0.06 |
+| 96 | 16.3 | -0.08 |
+| 84 | 16.5 | -0.12 |
 
 ## gene:ending
 
 | option | evidence | lift |
 |---|---|---|
-| hard | 16.1 | -0.02 |
-| runon | 18.1 | -0.13 |
+| hard | 16.8 | -0.01 |
+| runon | 17.8 | -0.13 |
 
 ## gene:format
 
 | option | evidence | lift |
 |---|---|---|
-| combo | 6.3 | -0.04 |
+| combo | 6.2 | -0.04 |
+
+## gene:freeze
+
+| option | evidence | lift |
+|---|---|---|
+| off | 1.0 | +0.03 |
 
 ## gene:hook_case
 
 | option | evidence | lift |
 |---|---|---|
-| title | 29.6 | -0.04 |
-| upper | 14.0 | -0.10 |
+| title | 30.1 | -0.04 |
+| upper | 13.8 | -0.10 |
 
 ## gene:hook_style
 
 | option | evidence | lift |
 |---|---|---|
-| reaction | 13.9 | +0.05 |
-| streamer | 9.2 | -0.02 |
-| question | 7.4 | -0.03 |
-| stakes | 13.1 | -0.21 |
+| reaction | 13.7 | +0.05 |
+| question | 8.3 | -0.02 |
+| streamer | 9.1 | -0.02 |
+| stakes | 12.9 | -0.21 |
 
 ## gene:max_len
 
 | option | evidence | lift |
 |---|---|---|
-| 60 | 8.4 | +0.02 |
-| 20 | 12.2 | -0.05 |
-| 30 | 9.8 | -0.09 |
-| 45 | 13.3 | -0.09 |
+| 60 | 9.3 | +0.03 |
+| 20 | 12.0 | -0.05 |
+| 30 | 9.6 | -0.09 |
+| 45 | 13.0 | -0.09 |
 
 ## gene:opener
 
 | option | evidence | lift |
 |---|---|---|
-| normal | 11.1 | -0.04 |
-| cold | 23.0 | -0.09 |
+| normal | 10.9 | -0.04 |
+| cold | 23.6 | -0.09 |
 
 ## gene:punch
 
 | option | evidence | lift |
 |---|---|---|
-| off | 16.7 | +0.04 |
-| on | 13.9 | -0.23 |
+| off | 16.4 | +0.04 |
+| on | 14.7 | -0.21 |
 
 ## gene:trim
 
 | option | evidence | lift |
 |---|---|---|
-| smart | 25.4 | -0.04 |
-| none | 18.2 | -0.09 |
+| smart | 26.0 | -0.04 |
+| none | 17.9 | -0.09 |
 
 ## hour
 
 | option | evidence | lift |
 |---|---|---|
-| 12 | 6.2 | -0.02 |
-| 15 | 9.1 | -0.02 |
-| 00 | 0.7 | -0.03 |
+| 12 | 6.1 | -0.02 |
+| 15 | 9.0 | -0.02 |
+| 00 | 0.6 | -0.02 |
 | 06 | 0.6 | -0.03 |
-| 09 | 15.0 | -0.05 |
-| 21 | 5.1 | -0.08 |
-| 18 | 7.0 | -0.10 |
+| 09 | 14.7 | -0.05 |
+| 18 | 7.8 | -0.08 |
+| 21 | 5.0 | -0.08 |
 
 ## layout
 
 | option | evidence | lift |
 |---|---|---|
 | full | 0.3 | +0.07 |
-| cam | 43.4 | -0.07 |
+| cam | 43.7 | -0.07 |
 
 ## len
 
 | option | evidence | lift |
 |---|---|---|
-| <20 | 7.9 | +0.07 |
-| 50+ | 0.7 | -0.01 |
-| 35-50 | 7.1 | -0.09 |
-| 20-35 | 28.0 | -0.10 |
+| <20 | 8.8 | +0.08 |
+| 50+ | 0.6 | -0.01 |
+| 35-50 | 7.0 | -0.09 |
+| 20-35 | 27.5 | -0.10 |
 
 ## streamer
 
 | option | evidence | lift |
 |---|---|---|
 | lirik | 0.3 | +0.07 |
-| kaicenat | 8.1 | +0.07 |
-| silky | 2.6 | +0.03 |
-| lacy | 5.9 | +0.02 |
+| kaicenat | 8.0 | +0.07 |
+| silky | 2.5 | +0.03 |
+| lacy | 5.8 | +0.02 |
 | diegoloveless | 1.5 | +0.02 |
 | caseoh_ | 0.6 | -0.00 |
 | ohnepixel | 0.6 | -0.00 |
 | xqc | 0.8 | -0.01 |
 | asianjeff | 1.9 | -0.03 |
-| bobby_vanriper | 3.9 | -0.07 |
-| darealboeshi | 8.8 | -0.12 |
-| yourragegaming | 8.8 | -0.21 |
+| bobby_vanriper | 3.8 | -0.07 |
+| darealboeshi | 8.6 | -0.12 |
+| yourragegaming | 9.6 | -0.19 |
 
 ## topic
 
 | option | evidence | lift |
 |---|---|---|
 | rage | 2.6 | +0.03 |
-| money | 2.3 | -0.00 |
-| police | 4.4 | -0.00 |
-| weapon | 7.3 | -0.03 |
+| money | 2.2 | -0.00 |
+| police | 4.3 | -0.00 |
+| weapon | 7.2 | -0.03 |
 | map | 1.5 | -0.06 |
 | glitch | 2.5 | -0.08 |
-| npc | 11.8 | -0.09 |
-| funny | 17.5 | -0.11 |
-| car | 12.7 | -0.15 |
+| npc | 11.6 | -0.09 |
+| funny | 17.2 | -0.11 |
+| car | 12.5 | -0.15 |
 
 ## Trending right now (from the last fetch)
 

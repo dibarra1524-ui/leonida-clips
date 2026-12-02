@@ -24,7 +24,12 @@
   {
    "login": "vinesauce",
    "approved": true,
-   "cam": null
+   "cam": [
+    0.0086,
+    0.5616,
+    0.124,
+    0.1306
+   ]
   },
   {
    "login": "supertf",

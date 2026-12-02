@@ -389,7 +389,18 @@
   "BlueDrabVanillaPeteZarollTie-4tUdS8nBIN0c-eJ5",
   "DeafMagnificentLionBrokeBack-U7YrQaE9-z2mhp3-",
   "ThoughtfulTriangularPhoneKappaWealth-AGbPy_GcOaij6PyE",
-  "DepressedBrainyArmadilloPogChamp-tKi6aVJ-GM96Nc_O"
+  "DepressedBrainyArmadilloPogChamp-tKi6aVJ-GM96Nc_O",
+  "HeadstrongSmilingChickpeaDancingBanana-AVYBurKX1mjFOYyA",
+  "ApatheticDignifiedSardineDuDudu-ajWruOAQClZKLIvZ",
+  "CrepuscularStrongGuanacoYouDontSay-Re4_yxaffc1G_cSM",
+  "ProductiveCrackyHareDBstyle-A3PZ8PUmGgaQU1O-",
+  "HappyCautiousRutabagaHotPokket-gL2_HHJFnwzwYp0e",
+  "BillowingDirtyCheddarAllenHuhu-qborPBNSmZkIo4oI",
+  "DignifiedSpineyEggnogDoggo-E-l_Nac9gooYqRpK",
+  "BumblingHardSnakeBigBrother-dPik65If0jAH1djs",
+  "CredulousShortLaptopSMOrc-W3HM5t_yw96FpHaT",
+  "UglyShyBeanBudBlast-B-WlHfVwMxuHYZD4",
+  "SaltySleepyArugulaHotPokket-Lqltxkd1iZTAVJXP"
  ],
  "episodes": [
   {
@@ -553,6 +564,12 @@
    "clips": 8,
    "youtube_id": "GHOHnkP-WOQ",
    "title": "GTA 6 Bike Crashes Are Brutal"
+  },
+  {
+   "date": "2026-12-02",
+   "status": "built",
+   "length_s": 328,
+   "clips": 11
   }
  ]
 }

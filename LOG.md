@@ -6,3 +6,4 @@
 - 2026-12-02T13:00Z | morning cuts | 8lanco cut from boeshi highway drive (letterboxed strip, source had burned captions); TikTok test: Boeshi shark clip (cliplaunch-boeshi-gta6)
 - 2026-12-02T15:20Z | episode review | NOT POSTED: gauntlet NO r1 (Vinesauce clip = scripted plot event); only 2 NickEh30 clips left after drops, under the 3-clip minimum
 - 2026-12-03T13:00Z | morning cuts | 8lanco cut from diegololoveless purple-pickup cruise (letterboxed strip above burned captions); TikTok test: Boeshi cop chase (cliplaunch-boeshi-gta6)
+- 2026-12-03T14:53Z | episode review | NOT POSTED: build requested (cron skipped), 7 clips, 5 dropped (non-GTA/story/dead air); only 2 ohnePixel clips left, under the 3-clip minimum; no gauntlet

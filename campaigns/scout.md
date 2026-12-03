@@ -69,3 +69,10 @@ Joined: none (no GTA campaign met the auto-join rule; registry stays at 7). No R
 - Non-GTA, high cap: Samsung Galaxy Foldable (ClippedIn) $2/1K TT+IG, max $500/clip, $15K, launched today — approved Samsung assets only, #Ad #ExploreGalaxy, 20%+ US/UK/AU audience. SantaCam.ai $2/1K max $150 $1K — reactions/cuts of their Santa footage, say "santacam.ai". Mumford & Sons/Chris Stapleton live-performance clips $2/1K $9.6K.
 - Ringbreak: make.fun paused by the brand since Dec 1, Join disabled, $899 left; logo still missing.
 - Music for Ringbreak: NAO (Clipr) $2/1K TT/IG/YT max $150 ~$1,830 left; DJ Tunez $1/1K IG max $400 ~$2.6K left; Naya Yeira "Almost There" $1/1K ~$868 left.
+
+## 2026-12-03 scout (second run, 19:30Z)
+Joined: none (registry stays at 7). No Ringbreak brand campaign joined.
+- GTA: nothing new qualifies. GTA 6 x Foltyn $1.50/1K, TikTok max $400, YouTube max $350, $1,266 left (YT bucket ~$8); footage source still hidden until join → not joined. New GTA listings: GTA Clipper Tool ($0.70, product), 'Game Over' rollout ($0.50 music), Rayhaan Perfumes x IShowSpeed ($1.50, product promo), Daniel Donato ($1, music).
+- New non-GTA: SEGA Stranger Than Heaven trailer (Clipping Culture) up to $2/1K TT/YT, $1.50 IG, max $800/clip, $24K, US/CA followers only, trailer footage; Aspire w/ Emma Grede IShowSpeed episode up to $1/1K, max $600, $10.5K (podcast footage); Tooter UGC $1.50/1K max $900, $1K (app demo UGC); Highstack $2/1K max $200 (gambling, excluded); Onsight $10/1K max $50 (webcam wager games + Discord, excluded); FundedCup (betting picks, excluded); Ryan Serhant $1.25.
+- Ringbreak: make.fun still paused by brand since Dec 1, Join disabled, $899 left. Brief now public: any niche, logo on screen + call to visit + caption link + #ad in video + Paid partnership toggle. Logo saved (brand/campaigns/makefun.png), card_text now "Visit make.fun  #ad".
+- Music for Ringbreak: NAO (Clipr) $2/1K max $150 ~$1,830 left; DJ Tunez $1/1K IG max $400 ~$2.6K left; Naya Yeira "Almost There" $1/1K ~$868 left.

@@ -400,7 +400,14 @@
   "BumblingHardSnakeBigBrother-dPik65If0jAH1djs",
   "CredulousShortLaptopSMOrc-W3HM5t_yw96FpHaT",
   "UglyShyBeanBudBlast-B-WlHfVwMxuHYZD4",
-  "SaltySleepyArugulaHotPokket-Lqltxkd1iZTAVJXP"
+  "SaltySleepyArugulaHotPokket-Lqltxkd1iZTAVJXP",
+  "ColorfulAliveCroissantSoonerLater-8Ub3YH006J6HQH5M",
+  "AntsyPlacidMangetoutMrDestructoid-UAGBi8h9ou6Oe9Sb",
+  "OnerousAssiduousVanillaDendiFace-4RzGMLSNSsQEzO_h",
+  "MotionlessNeighborlyWaffleDatSheffy-dmv0PqajFxfJGaGY",
+  "SlickInspiringTurtleSquadGoals-DmRFyHYplfx0U2Ym",
+  "PolishedCuriousKumquatKappaClaus-Qd8gOLOf2QWmo6gj",
+  "ClearSpoopyPartridgeTooSpicy-OcHiMe6OjZVqykq5"
  ],
  "episodes": [
   {
@@ -570,6 +577,12 @@
    "status": "built",
    "length_s": 328,
    "clips": 11
+  },
+  {
+   "date": "2026-12-03",
+   "status": "built",
+   "length_s": 238,
+   "clips": 7
   }
  ]
 }

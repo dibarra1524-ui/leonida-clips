@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-03",
+ "episode": 25,
+ "length_s": 238,
+ "target_s": 900,
+ "clips": [
+  {
+   "id": "ColorfulAliveCroissantSoonerLater-8Ub3YH006J6HQH5M",
+   "url": "https://www.twitch.tv/ohnepixel/clip/ColorfulAliveCroissantSoonerLater-8Ub3YH006J6HQH5M",
+   "title": "OhnePixel's thoughts on GTA 6 after completing it in 110 hours",
+   "streamer": "ohnePixel",
+   "login": "ohnepixel",
+   "views": 1888,
+   "vph": 53.1,
+   "duration": 60,
+   "created_at": "2026-12-02T21:10:47Z",
+   "label": "OhnePixel's thoughts on GTA 6 after completing i",
+   "start": 0.0
+  },
+  {
+   "id": "AntsyPlacidMangetoutMrDestructoid-UAGBi8h9ou6Oe9Sb",
+   "url": "https://www.twitch.tv/hasanabi/clip/AntsyPlacidMangetoutMrDestructoid-UAGBi8h9ou6Oe9Sb",
+   "title": "POOL SHARK HASAN",
+   "streamer": "HasanAbi",
+   "login": "hasanabi",
+   "views": 857,
+   "vph": 34.3,
+   "duration": 30,
+   "created_at": "2026-12-03T02:09:55Z",
+   "label": "POOL SHARK HASAN",
+   "start": 60.1
+  },
+  {
+   "id": "OnerousAssiduousVanillaDendiFace-4RzGMLSNSsQEzO_h",
+   "url": "https://www.twitch.tv/ohnepixel/clip/OnerousAssiduousVanillaDendiFace-4RzGMLSNSsQEzO_h",
+   "title": "The Perfect Escape",
+   "streamer": "ohnePixel",
+   "login": "ohnepixel",
+   "views": 1034,
+   "vph": 24.0,
+   "duration": 27,
+   "created_at": "2026-12-02T17:45:11Z",
+   "label": "The Perfect Escape",
+   "start": 90.2
+  },
+  {
+   "id": "MotionlessNeighborlyWaffleDatSheffy-dmv0PqajFxfJGaGY",
+   "url": "https://www.twitch.tv/ohnepixel/clip/MotionlessNeighborlyWaffleDatSheffy-dmv0PqajFxfJGaGY",
+   "title": "60 year of age",
+   "streamer": "ohnePixel",
+   "login": "ohnepixel",
+   "views": 1024,
+   "vph": 20.2,
+   "duration": 30,
+   "created_at": "2026-12-02T14:28:19Z",
+   "label": "60 year of age",
+   "start": 117.3
+  },
+  {
+   "id": "SlickInspiringTurtleSquadGoals-DmRFyHYplfx0U2Ym",
+   "url": "https://www.twitch.tv/ohnepixel/clip/SlickInspiringTurtleSquadGoals-DmRFyHYplfx0U2Ym",
+   "title": "ohnepixel critiques modern society",
+   "streamer": "ohnePixel",
+   "login": "ohnepixel",
+   "views": 712,
+   "vph": 16.4,
+   "duration": 34.7,
+   "created_at": "2026-12-02T17:35:40Z",
+   "label": "Ohnepixel critiques modern society",
+   "start": 147.4
+  },
+  {
+   "id": "PolishedCuriousKumquatKappaClaus-Qd8gOLOf2QWmo6gj",
+   "url": "https://www.twitch.tv/vinesauce/clip/PolishedCuriousKumquatKappaClaus-Qd8gOLOf2QWmo6gj",
+   "title": "Rock Dog",
+   "streamer": "Vinesauce",
+   "login": "vinesauce",
+   "views": 200,
+   "vph": 10.3,
+   "duration": 26.1,
+   "created_at": "2026-12-03T04:59:20Z",
+   "label": "Rock Dog",
+   "start": 182.2
+  },
+  {
+   "id": "ClearSpoopyPartridgeTooSpicy-OcHiMe6OjZVqykq5",
+   "url": "https://www.twitch.tv/ohnepixel/clip/ClearSpoopyPartridgeTooSpicy-OcHiMe6OjZVqykq5",
+   "title": "Girl GTA real life realization",
+   "streamer": "ohnePixel",
+   "login": "ohnepixel",
+   "views": 2308,
+   "vph": 45.2,
+   "duration": 30,
+   "created_at": "2026-12-02T14:17:16Z",
+   "label": "Girl GTA real life realization",
+   "start": 208.4
+  }
+ ],
+ "thumbnails": [
+  {
+   "file": "episode/2026-12-03/thumb_A.jpg",
+   "base": "episode/2026-12-03/base_A.jpg",
+   "spot": [
+    0.521,
+    0.77
+   ],
+   "mark": "arrow",
+   "text": "TOP 10",
+   "from_clip": "ColorfulAliveCroissantSoonerLater-8Ub3YH006J6HQH5M"
+  },
+  {
+   "file": "episode/2026-12-03/thumb_B.jpg",
+   "base": "episode/2026-12-03/base_B.jpg",
+   "spot": [
+    0.45,
+    0.263
+   ],
+   "mark": "arrow",
+   "text": "EP 1",
+   "from_clip": "ClearSpoopyPartridgeTooSpicy-OcHiMe6OjZVqykq5"
+  },
+  {
+   "file": "episode/2026-12-03/thumb_C.jpg",
+   "base": "episode/2026-12-03/base_C.jpg",
+   "spot": [
+    0.5,
+    0.5
+   ],
+   "mark": "circle",
+   "text": "FAILS",
+   "from_clip": "AntsyPlacidMangetoutMrDestructoid-UAGBi8h9ou6Oe9Sb"
+  }
+ ],
+ "screened_out": [],
+ "default_title": "GTA 6 Best Clips of the Day #25",
+ "release": "ep-2026-12-03",
+ "built_at": "2026-12-03T14:49:46Z"
+}

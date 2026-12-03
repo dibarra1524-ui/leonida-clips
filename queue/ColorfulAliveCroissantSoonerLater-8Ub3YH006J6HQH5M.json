@@ -1,0 +1,38 @@
+{
+ "id": "ColorfulAliveCroissantSoonerLater-8Ub3YH006J6HQH5M",
+ "streamer": "ohnePixel",
+ "login": "ohnepixel",
+ "title": "OhnePixel's thoughts on GTA 6 after completing it in 110 hours",
+ "views": 1899,
+ "created_at": "2026-12-02T21:10:47Z",
+ "duration": 60,
+ "clip_url": "https://www.twitch.tv/ohnepixel/clip/ColorfulAliveCroissantSoonerLater-8Ub3YH006J6HQH5M",
+ "platform": "twitch",
+ "credit": "twitch.tv/ohnepixel",
+ "layout": "cam",
+ "transcript": "All the side the game in itself in its whole is a masterpiece I've never had so much fun. Just riding around the side missions all of the side missions the alien side missions the fucking Anything bro All the side missions Sometimes you didn't get a reward for them sometimes you got like a what a boost that you get to get through your that you get to Go with through your whole run absolutely awesome, bro. I love that. You always had a little reward sometimes not",
+ "score": 78.2,
+ "campaign": null,
+ "genes": {
+  "max_len": 30,
+  "trim": "none",
+  "cap_size": 72,
+  "cap_pos": "low",
+  "hook_style": "streamer",
+  "hook_case": "upper",
+  "opener": "cold",
+  "ending": "hard",
+  "punch": "off",
+  "freeze": "on"
+ },
+ "kept": 32.13,
+ "action": 0.477,
+ "action_parts": {
+  "audio": 0.22,
+  "motion": 0.37,
+  "talk": 0.85,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-03T15:04:16Z",
+ "hot": false
+}

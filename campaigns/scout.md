@@ -59,3 +59,13 @@ Joined: none. Registry stays at 7. Note: LACY $12.5K marathon pool shows "Pool e
 - New non-GTA: Cal.com founder clipping (Clipping Culture) up to $2/1K TT/YT, $1.50 IG, max $600/clip, $10.5K, Tier-1 views only (founder footage); $2,500 Marlon (Reach) $2/1K; TJR $100K (Reach) $0.65/1K; ChangeNOW $1.50 (crypto, excluded); Lighthouse App pool; Barbas hats $0.50.
 - Checked for Ringbreak, none qualify: ApexHabits $2.50/1K max $250 $905 left (film the iPhone app); Regrow $3/1K (medical claims); Toxic UGC $1.50 max $75 $232 left (app UGC, brief hidden); Daimon $2/1K TikTok-only max $500 (AI slideshows in their formats); Fetty Wap "Everybody Have Fun 2" $2/1K max $3/clip.
 Ringbreak: make.fun still "Not accepting clips", Join disabled, $1,026 left; logo still missing.
+
+## 2026-12-03 scout
+Joined: none (no GTA campaign met the auto-join rule; registry stays at 7). No Ringbreak brand campaign qualified.
+- New GTA: AutoFeed GTA 6 Clipping — $1/1K TT/IG/YT, max $150, $765 left; product promo (AutoFeed watermark throughout + their product demo video at end + link in bio) → excluded.
+- GTA 6 x Foltyn — $1.50/1K, TikTok max $400 ($1,440 left), YouTube max $350 ($8 left); footage source still hidden until join, Foltyn's Twitch unverified → not joined.
+- Turning GTA Characters Into Cash (Bounty) $1.50/1K, $12.4K left — the Fanvue AI-Lucia product promo, excluded. Music Promo Clippers GTA VI sound campaigns (TASTELESS, IF I COULD FLY, Spilled, 1 AM, Enough, What City) $0.20–$2/1K tiered, GTA footage + song. XG "Depends", Metallica [8557] $1/1K sound campaigns.
+- Budget left: Boeshi ~$200 (nearly out), Lauren Hamden ~$4,325 (dedicated account), Dasgasd3m x RUCKUS ~$167, Lysium ~$156, BrettLiftsXP ~$718, DJ Tunez ~$2.6K.
+- Non-GTA, high cap: Samsung Galaxy Foldable (ClippedIn) $2/1K TT+IG, max $500/clip, $15K, launched today — approved Samsung assets only, #Ad #ExploreGalaxy, 20%+ US/UK/AU audience. SantaCam.ai $2/1K max $150 $1K — reactions/cuts of their Santa footage, say "santacam.ai". Mumford & Sons/Chris Stapleton live-performance clips $2/1K $9.6K.
+- Ringbreak: make.fun paused by the brand since Dec 1, Join disabled, $899 left; logo still missing.
+- Music for Ringbreak: NAO (Clipr) $2/1K TT/IG/YT max $150 ~$1,830 left; DJ Tunez $1/1K IG max $400 ~$2.6K left; Naya Yeira "Almost There" $1/1K ~$868 left.

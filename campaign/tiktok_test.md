@@ -11,3 +11,4 @@
 - 2026-12-01 | clip HappyNaiveHorseradishBrokeBack-fCDILSLOrUrxJ4xK | Lacy | reach-lacy-gta | hook: LACY's Ferris Wheel Helicopter Escape | sound: (David fills in) | views 24h: (filled later)
 - 2026-12-02 | clip SmellyCoweringChoughCmonBruh-9M0YWjkoDMsAiFCF | darealboeshi | cliplaunch-boeshi-gta6 | hook: Boeshi Can't Stop This Shark | sound: (David fills in) | views 24h: (filled later)
 - 2026-12-03 | clip PlayfulOilyCaribouCoolStoryBob-5o4zSP2FqMcMbS67 | darealboeshi | cliplaunch-boeshi-gta6 | hook: Boeshi Switched Cars, Cops Still Know | sound: (David fills in) | views 24h: (filled later)
+- 2026-12-04 | clip ThirstySuaveAlfalfaYee-33ptZqAuNMD7T7QW | darealboeshi | cliplaunch-boeshi-gta6 | hook: Boeshi vs One Angry Dog | sound: (David fills in) | views 24h: (filled later)

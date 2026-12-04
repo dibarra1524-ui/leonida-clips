@@ -13,3 +13,4 @@
 - 2026-12-01 | source CrypticSassyMangoDAESuppy-0sDwz94WgXxts562 (darealboeshi) | hook: Downtown Vice City with the windows down
 - 2026-12-02 | source PlayfulOilyCaribouCoolStoryBob-5o4zSP2FqMcMbS67 (darealboeshi) | hook: Racing the skyline into Vice City
 - 2026-12-03 | source PrettiestPoisedStrawberryFrankerZ-BB4nDG3ikMw9nVfk (diegololoveless) | hook: Purple pickup cruising Leonida
+- 2026-12-04 | source LittleAttractiveZebraMau5-selVswGI2_3yY_zM (darealboeshi) | hook: Dockside bike run into Vice City

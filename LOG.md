@@ -16,3 +16,4 @@
 - 2026-12-03T23:24Z | submit | no posts in last 30 min during 22:51-23:25 watch (posting still paused after IG reset; no Ringbreak brand posts); nothing submitted, no campaigns marked full
 - 2026-12-04T01:25Z | submit | no posts in last 30 min during 00:50-01:26 watch (posting still paused after IG reset; no Ringbreak brand posts); nothing submitted, no campaigns marked full
 - 2026-12-04T03:26Z | submit | no posts in last 30 min during 02:51-03:26 watch (posting still paused after IG reset; no Ringbreak brand posts); nothing submitted, no campaigns marked full
+- 2026-12-04T12:56Z | morning cuts | 8lanco cut from boeshi dockside motorbike ride (blurred-fill strip, source had burned captions); TikTok test: Boeshi killed by a dog (cliplaunch-boeshi-gta6)

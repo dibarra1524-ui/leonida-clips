@@ -1,0 +1,48 @@
+{
+ "id": "LittleAttractiveZebraMau5-selVswGI2_3yY_zM",
+ "streamer": "darealboeshi",
+ "login": "darealboeshi",
+ "title": "Bro acts like a boat driver \ud83e\udd23\ud83e\udd23",
+ "views": 28,
+ "created_at": "2026-12-03T10:07:57Z",
+ "duration": 56,
+ "clip_url": "https://www.twitch.tv/darealboeshi/clip/LittleAttractiveZebraMau5-selVswGI2_3yY_zM",
+ "platform": "twitch",
+ "credit": "twitch.tv/darealboeshi",
+ "layout": "cam",
+ "transcript": "Oh, I'm so cool. I'm right. Sorry bird. It means pull that problem All right, let's go. We're going I'm so cool. I'm so freaking cool Shoot him. Yeah Hell yeah Got him Got him. Oh Now we're driving the boat now. We're driving the boat now. We're driving the boat. Oh, let's go What the hell happened? Why am I? Why am I Jason go limp, bro? Stop. What am I doing? Drive the boat, bro",
+ "score": 0.8,
+ "campaign": {
+  "id": "cliplaunch-boeshi-gta6",
+  "name": "Boeshi GTA 6 Clipping (ClipLaunch) $1/1K",
+  "mention": "Boeshi",
+  "hashtag": "#Boeshi",
+  "rules": "Must show the streamer playing GTA 6 as the main focus; accurate caption, no clickbait; push viewers to the streamer's Twitch; no reuploads of other clippers' edits; never post near-identical clips more than 5 times; no botting",
+  "submit_at": "https://contentrewards.com/c/campaigns/5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
+  "pay": "cpm $1.00/1K, max $300/clip",
+  "cta": "Follow Boeshi live: twitch.tv/darealboeshi",
+  "ends": "when budget runs out"
+ },
+ "genes": {
+  "max_len": 60,
+  "trim": "none",
+  "cap_size": 84,
+  "cap_pos": "mid",
+  "hook_style": "streamer",
+  "hook_case": "upper",
+  "opener": "cold",
+  "ending": "runon",
+  "punch": "on",
+  "freeze": "on"
+ },
+ "kept": 58.11,
+ "action": 1,
+ "action_parts": {
+  "audio": 1.0,
+  "motion": 1.0,
+  "talk": 0.78,
+  "bonus": 0.1
+ },
+ "queued_at": "2026-12-04T08:57:33Z",
+ "hot": false
+}

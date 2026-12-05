@@ -26,3 +26,4 @@
 - 2026-12-05T01:24Z | submit | no posts in last 30 min during 00:52-01:25 watch (posting still paused after IG reset; no Ringbreak brand posts); nothing submitted, no campaigns marked full
 - 2026-12-05T03:28Z | submit | no posts in last 30 min during 02:52-03:28 watch (posting still paused after IG reset; no Ringbreak brand posts); nothing submitted, no campaigns marked full
 - 2026-12-05T12:58Z | morning cuts | 8lanco cut from KaiCenat jet-ski race past Vice City skyline (blurred-fill strip, facecam/HUD/subs cropped out); TikTok test: Boeshi boat drive (cliplaunch-boeshi-gta6)
+- 2026-12-05T14:48Z | episode review | NOT POSTED: cron skipped, build requested; build failed with 0 usable clips (2nd day running); no gauntlet

@@ -1,0 +1,38 @@
+{
+ "id": "GrossSplendidWallabyThisIsSparta-6PAcGnhpmK80BetD",
+ "streamer": "Vinesauce",
+ "login": "vinesauce",
+ "title": "Bonk",
+ "views": 98,
+ "created_at": "2026-12-04T05:45:31Z",
+ "duration": 14.8,
+ "clip_url": "https://www.twitch.tv/vinesauce/clip/GrossSplendidWallabyThisIsSparta-6PAcGnhpmK80BetD",
+ "platform": "twitch",
+ "credit": "twitch.tv/vinesauce",
+ "layout": "cam",
+ "transcript": "Well, I went down like a pusser Well, I went down like a bitch",
+ "score": 1.5,
+ "campaign": null,
+ "genes": {
+  "max_len": 45,
+  "trim": "none",
+  "cap_size": 96,
+  "cap_pos": "low",
+  "hook_style": "reaction",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "runon",
+  "punch": "on",
+  "freeze": "off"
+ },
+ "kept": 16.03,
+ "action": 0.481,
+ "action_parts": {
+  "audio": 0.48,
+  "motion": 1.0,
+  "talk": 0.12,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-05T13:18:41Z",
+ "hot": false
+}

@@ -1,0 +1,39 @@
+{
+ "id": "DiligentStupidDoveDoggo-6R-KuzNMv9bugvfQ",
+ "streamer": "lilypichu",
+ "login": "lilypichu",
+ "title": "maybe i'll actually finish this game",
+ "views": 76,
+ "created_at": "2026-12-06T02:34:19Z",
+ "duration": 30,
+ "clip_url": "https://www.twitch.tv/lilypichu/clip/DiligentStupidDoveDoggo-6R-KuzNMv9bugvfQ",
+ "platform": "twitch",
+ "credit": "twitch.tv/lilypichu",
+ "layout": "full",
+ "transcript": "Oh, packs!",
+ "score": 1.9,
+ "campaign": null,
+ "genes": {
+  "max_len": 60,
+  "trim": "smart",
+  "cap_size": 84,
+  "cap_pos": "mid",
+  "hook_style": "question",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "hard",
+  "punch": "off",
+  "freeze": "off",
+  "progress": "off"
+ },
+ "kept": 12.0,
+ "action": 0.389,
+ "action_parts": {
+  "audio": 0.22,
+  "motion": 1.0,
+  "talk": 0.14,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-06T21:51:42Z",
+ "hot": false
+}

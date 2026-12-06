@@ -60,7 +60,12 @@
   {
    "login": "dizzykitten",
    "approved": true,
-   "cam": null
+   "cam": [
+    0,
+    0.3188,
+    0.2054,
+    0.2164
+   ]
   },
   {
    "login": "avoidingthepuddle",

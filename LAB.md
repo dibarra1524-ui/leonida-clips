@@ -22,3 +22,9 @@ Run once a week by a scheduled Claude task. Goal: ship ONE new option the learne
   "WAIT FOR IT..." over the gameplay (y=1060 cam / 800 full, clear of hook, credit and captions), then plays the payoff
   (render.freeze_frame). Runs before the cold open; the freeze window is shifted when the cold open adds its flash.
   Tested on synthetic testsrc2 + sine burst (full layout) and a real HasanAbi cam clip rebuilt to 16:9.
+- 2026-12-06: gene `progress` (off/on): yellow 14 px progress bar on a dark track at y=1600 (both layouts), filling left to right
+  over the whole rendered clip incl. cold open / freeze (render.progress_bar; a colour strip overlaid at x=-w+w*t/dur, since
+  drawbox has no time variable). Tested on synthetic testsrc2 + sine burst (full + cam, with cold open / freeze) and a real
+  KaiCenat cam clip rebuilt to 16:9 (cam + full, hook burned via finish.hook_ass, stubbed transcript as whisper model was
+  unreachable): 1080x1920, audio present, fill 3%/10%/50%/100% at 1 s/3 s/mid/end, clear of hook, credit, captions, facecam.
+  Note: `python3 clipper/render.py` as a script fails (action_score is defined below the __main__ block); import render instead.

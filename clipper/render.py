@@ -300,6 +300,18 @@ def punch_chain(label, out, w, h, t, z=1.15, d=0.6):
         label, w, h, out, out, out, zw, zh, w, h, out, out, out, t, t + d, out)
 
 
+PROG_Y, PROG_H = 1600, 14       # under the low caption row (1500), above the Reels/Shorts bottom UI
+
+
+def progress_bar(dur):
+    """Graph tail: dark track + yellow bar sliding in from the left over `dur` s (keeps people watching to the end).
+    drawbox has no time variable, so the fill is a colour strip overlaid at x = -w + w * t / dur."""
+    return (",drawbox=x=0:y=%d:w=iw:h=%d:color=black@0.55:t=fill[pg];"
+            "color=c=0xFFE500:s=%dx%d:r=30[pbar];"
+            "[pg][pbar]overlay=x='-w+w*min(t/%.3f,1)':y=%d:shortest=1") % (
+        PROG_Y, PROG_H, W, PROG_H, max(dur, 0.1), PROG_Y)
+
+
 def render(src, dst, cam=None, layout='auto', credit='', genes=None):
     """Returns (cam box used or None, transcript, layout, seconds kept)."""
     genes = genes or {}
@@ -361,6 +373,8 @@ def render(src, dst, cam=None, layout='auto', credit='', genes=None):
     if fz:   # "WAIT FOR IT" over the gameplay while frozen, clear of the hook, credit and caption rows
         f += (",drawtext=font='%s':text='WAIT FOR IT...':fontsize=110:fontcolor=0xFFE500:borderw=9:bordercolor=black"
               ":x=(w-text_w)/2:y=%d:enable='between(t,%.2f,%.2f)'") % (FONT, 1060 if layout == 'cam' else 800, fz[0], fz[1])
+    if genes.get('progress') == 'on':
+        f += progress_bar(dur)
     f += ",subtitles='%s'[v]" % ass
     cmd = ['ffmpeg', '-y', '-v', 'error', '-i', src, '-filter_complex', f, '-map', '[v]', '-map', '0:a?',
            '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-r', '30',

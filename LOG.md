@@ -37,3 +37,4 @@
 - 2026-12-06T12:55Z | morning cuts | 8lanco cut from KaiCenat night supercar drive (BadSleepyAirGuitar, gameplay crop w/ blurred fill, facecam/HUD cut); TikTok test: Boeshi storms Little Cuba apartment (cliplaunch-boeshi-gta6)
 - 2026-12-06T14:52Z | episode review | NOT POSTED: cron skipped, build requested; build failed with 0 usable clips (3rd day running); no gauntlet
 - 2026-12-06T21:18:15Z | PC watchdog | Re-enable FAILED: update_trigger needs user approval in scheduled runs; submit + scout still suspended (device_absent); fast lane user-paused, left off
+- 2026-12-06T21:21Z | weekly lab | shipped gene `progress` (off/on): yellow progress bar at y=1600; tested synthetic + real KaiCenat clip, both layouts OK; IG metrics refresh returned 0 rows (skipped ingest)

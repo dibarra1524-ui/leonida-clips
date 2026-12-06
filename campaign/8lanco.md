@@ -15,3 +15,4 @@
 - 2026-12-03 | source PrettiestPoisedStrawberryFrankerZ-BB4nDG3ikMw9nVfk (diegololoveless) | hook: Purple pickup cruising Leonida
 - 2026-12-04 | source LittleAttractiveZebraMau5-selVswGI2_3yY_zM (darealboeshi) | hook: Dockside bike run into Vice City
 - 2026-12-05 | source DepressedCrowdedPenguinKlappa-q0qrYMi0vNtaGltr (KaiCenat) | hook: Jet ski race across Vice City
+- 2026-12-06 | source BadSleepyAirGuitarNononoCat-703jSt_g6kXHc_g3 (KaiCenat) | hook: Midnight supercar run through Vice City

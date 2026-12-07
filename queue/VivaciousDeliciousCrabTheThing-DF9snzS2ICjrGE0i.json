@@ -1,0 +1,39 @@
+{
+ "id": "VivaciousDeliciousCrabTheThing-DF9snzS2ICjrGE0i",
+ "streamer": "lilypichu",
+ "login": "lilypichu",
+ "title": "lilypichu: COCKA \u00b7 Grand Theft Auto VI",
+ "views": 31,
+ "created_at": "2026-12-06T03:27:09Z",
+ "duration": 30,
+ "clip_url": "https://www.twitch.tv/lilypichu/clip/VivaciousDeliciousCrabTheThing-DF9snzS2ICjrGE0i",
+ "platform": "twitch",
+ "credit": "twitch.tv/lilypichu",
+ "layout": "full",
+ "transcript": "Oh, oh, oh, oh, oh, oh, oh, oh, oh. My darling, it is too much. I saw you admiring it. Isn't that delicious? Oh, oh, penis. Now, who are you, exactly? Do we have a sec?",
+ "score": 0.4,
+ "campaign": null,
+ "genes": {
+  "max_len": 60,
+  "trim": "smart",
+  "cap_size": 84,
+  "cap_pos": "low",
+  "hook_style": "question",
+  "hook_case": "upper",
+  "opener": "cold",
+  "ending": "runon",
+  "punch": "on",
+  "freeze": "on",
+  "progress": "off"
+ },
+ "kept": 20.87,
+ "action": 0.671,
+ "action_parts": {
+  "audio": 0.94,
+  "motion": 0.86,
+  "talk": 0.23,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-07T15:16:04Z",
+ "hot": false
+}

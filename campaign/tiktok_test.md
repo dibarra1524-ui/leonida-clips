@@ -14,3 +14,4 @@
 - 2026-12-04 | clip ThirstySuaveAlfalfaYee-33ptZqAuNMD7T7QW | darealboeshi | cliplaunch-boeshi-gta6 | hook: Boeshi vs One Angry Dog | sound: (David fills in) | views 24h: (filled later)
 - 2026-12-05 | clip LittleAttractiveZebraMau5-selVswGI2_3yY_zM | darealboeshi | cliplaunch-boeshi-gta6 | hook: Boeshi Forgets How To Drive Boats | sound: (David fills in) | views 24h: (filled later)
 - 2026-12-06 | clip PunchyKitschyEelNerfRedBlaster-snwCngC4RkRLSSo3 | darealboeshi | cliplaunch-boeshi-gta6 | hook: Boeshi Storms A Little Cuba Apartment | sound: (David fills in) | views 24h: (filled later)
+- 2026-12-07 | clip WanderingVenomousPancakeDxCat-jfd_j_0ieuZdWFhe | yourragegaming | be9b123e-ea47-4305-b6c5-af81f503b247 | hook: YourRAGE Stages The Perfect Car Fire | sound: (David fills in) | views 24h: (filled later)

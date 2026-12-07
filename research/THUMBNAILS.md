@@ -1,44 +1,42 @@
 # What the outlier thumbnails and titles have in common
 
-Rewritten 2026-11-30 (Monday review) from research/outliers.csv (scan of 2026-11-24, 100 outliers / 80 long-form,
-20 channels) and research/thumbs/. Today's 7:23 scan had not landed at review time, so this uses the 11-24 data.
+Rewritten 2026-12-07 (Monday review) from research/outliers.csv (scan of 2026-12-01, 87 outliers / 63 long-form,
+20 channels) and research/thumbs/. Today's 7:23 scan had not landed at review time (meta.json still says 12-01),
+so this uses the 12-01 data plus the older rows still in the csv.
 
 ## Thumbnails
-- **Text is short or absent.** Most top long-form outliers (66.7x giant mask, 33.7x Rocco ending, 29.8x Mandy, 24.4x
-  military jet, 17.4x best ending) have NO text. When there is text it is 1-3 words or a number: "#1", "01",
-  "TOP 200!", "TOP 100!", "NO SPOILERS", "VS". Numbers are the most common text.
-- **Text style:** heavy white or yellow block letters with a thick black outline, in a corner (usually bottom-right or
-  top-right), never over the subject.
-- **One subject, big, sharp, bright.** A red sports car on a runway with jets, a pink car leading a convoy, a pink cargo
-  plane, a car flying off a bridge, a giant mask in the sand. One thing to look at.
-- **Bright saturated daylight** dominates: blue sky, teal water, orange sand, hot pink/red cars. Night works only with
-  one strong subject (Ghostface Franklin under a moon).
-- **Character faces** close up (Jason, Lucia, Franklin) for story/cutscene videos; the only real face is a creator's own
-  (Gameplayrj opinion video). No streamer webcams.
-- **Cars:** red, orange or pink cars are in roughly a third of the winners; a car mid-crash/mid-air is the compilation
-  winner (bridge jump 12.7x-class, Sanflix Fails EP 1 10.7x).
-- **Arrows/circles:** rare. One red circle (VS car physics, to point at a small detail). Default `none`; circle only
-  if the action is small in the frame.
-- **Branding:** the GTA VI / GTA Online logo top-left is on about half the winners - it says "GTA" at a glance.
-- **"VS" split frames** win comparison content (40x, 35x, 22.6x, 18.8x) - not relevant to clip compilations.
+- **No text still wins.** The top new long-form outliers (37.2x beach, 16.3x insult, 12.4x Tesla, 8.8x apology,
+  8.2x romance, 7.7x endings) have NO text at all. Text shows up on guides and series: "100% FULL GAME",
+  "MISSION 20 TOURIST TRAP", "BEST SETTINGS" - 2-3 words, white/yellow heavy caps, black outline, bottom third.
+- **One clear scene with people in it.** This week's winners are mostly in-engine scenes of 2-3 characters doing
+  something readable at a glance (a guy hitting on someone on the beach, two people on a bench, a fight on a
+  construction site). Faces are game characters, never streamer webcams.
+- **Bright daylight** again dominates (beach sand, blue water, city skyline). Night only for an emotional close-up.
+- **Cars:** a bright red car still pulls (12.4x red Tesla). Before/after car split with a red arrow (7.0x restore).
+- **Arrows:** one bold red/yellow arrow, only on before/after or "change this" guides. Default `none` for us.
+- **Split frames:** 2-3 panel splits for "all endings"/comparison content - not for clip compilations.
+- **GTA VI logo** on about a third (walkthrough/guide channels). Not needed when the title starts with GTA 6.
+- **Ragdoll fight compilations** (ProGamingStudio 6.8x, 4.6x) use a wide brawl with 4-5 NPCs mid-punch - the closest
+  match to our format, and they win with no text.
 
 ## Titles
-- Lead with **GTA 6** in the first 1-3 words (nearly every 2026 outlier does: "GTA 6 - ...", "GTA 6: ...").
-- Concrete noun + action: "Stealing a Jet From the Military Base", "5 Millionen $ Bank Heist", "Perfect Robbery!".
-- Numbers and lists: "25 Things To Do FIRST", "TOP 200 THUG LIFE MOMENTS", "TOP 100 FUNNIEST GTA 5 FAILS!".
-- Series numbering wins for compilations: "GTA 5 Fails & Funny moments EP 1", "CRAZY JUMPS & BEST FALLS #8".
-- CAPS on 1-2 key words only; one "!" or "?!" at the end.
-- Endings/cutscenes are big outliers but are story spoilers - we never use those.
-- Winning compilation length is now ~16 minutes (median 15:51); our episodes are much shorter.
+- Lead with **GTA 6** (nearly every 2026 long outlier): "GTA 6 - ...", "GTA 6: ...".
+- Concrete subject + action, short: "Alpha Male Approaches Lucia On The Beach", "Don't steal a Tesla in GTA 6, you will
+  regret it...". A warning/consequence ("you will regret it...") is the new pattern that worked for a car clip.
+- Compilations that win name the type of moment: "Funny & Brutal Npc Fights, Reactions - Ragdoll Moments",
+  "Fails & Funny moments EP 1", "CRAZY JUMPS/FALLS". Series numbers (#3, EP 1) help repeat viewers.
+- CAPS on 1-2 words max; one "!" or "..." at the end.
+- Endings, romance and story cutscenes are huge outliers but are spoilers or suggestive - we never use those.
+- Winning compilation length is now ~16:38 (median); our episodes are far shorter.
 
 ## Words
-- TOP 10
 - NO WAY
-- COPS?!
+- BAD IDEA
 - SENT FLYING
+- COPS?!
 - FAILS
-- INSANE
+- BRUTAL
+- RAGDOLL
 - #1
-- EP 1
 - WHAT?!
-- BEST CLIPS
+- REGRET IT

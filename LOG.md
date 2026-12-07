@@ -42,3 +42,4 @@
 - 2026-12-07T02:11Z | submit | no posts in last 30 min during 01:40-02:11 watch (fired 51 min late; no new Leonida or Ringbreak brand posts); nothing submitted, no campaigns marked full
 - 2026-12-07T03:25Z | submit | no posts in last 30 min during 02:51-03:26 watch (no new Leonida or Ringbreak brand posts; Chrome reachable); nothing submitted, no campaigns marked full
 - 2026-12-07T12:57Z | morning cuts | 8lanco cut from AvoidingThePuddle dusk dirt-bike race (IcyElated, gameplay crop w/ blurred fill, facecam/HUD/subs cut); TikTok test: YourRAGE burning-car photo mode (be9b123e YourRAGE pool; Kai clip skipped as possible story spoiler, Kai strip club skipped)
+- 2026-12-07T14:56Z | episode review | NOT POSTED: cron skipped, build requested; build failed with 2 usable clips (needs 6, 4th day running); no gauntlet. Monday THUMBNAILS.md rewritten from 12-01 scan (7:23 scan not landed)

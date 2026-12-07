@@ -99,3 +99,10 @@ Joined: none (registry stays at 7). No Ringbreak brand campaign joined. Earnings
 - Music: NEW Mason Trent 'She Will Be Loved' sound (Kyro Clips) $1.50/1K $1.5K; ThatBoyDrew22 "Hop In The Cybertruck" (ClipNest) $1/1K TT/IG/X max $150, $1K, Apply, established edit pages only, 30% Tier-1.
 - Ringbreak: make.fun still "Paused by the brand" since Dec 1, Join disabled, $899 of $2,000 left. Logo saved (brand/campaigns/makefun.png, 642px mascot roundel, transparent corners) from the brand's Content Rewards logo.
 - Music for Ringbreak: NAO (Clipr) $2/1K max $150 ~$1,830 left; DJ Tunez $1/1K IG max $400 ~$2.5K left; Naya Yeira "Almost There" $1/1K ~$866 left.
+
+## 2026-12-07 scout (19:27Z)
+Joined: none (registry stays at 7). No Ringbreak brand campaign joined. Earnings still $0 (47 subs: 0 approved, 30 pending, 17 rejected).
+- GTA: nothing new qualifies. GTA section unchanged: Lauren Hamden $1.50/1K ~$4.3K left (dedicated account); AutoFeed ~$449 (product promo); Turning GTA Characters ~$12.2K (Fanvue promo); GATTOUZ x 1WIN $0.35 (betting); Foltyn (YouTube) ~$2.75K (YouTube source); Rayhaan (perfume promo); rest are GTA music/sound campaigns.
+- New non-GTA (today): $10,000 Ohnepixel x Caedrel (Reach) $1/1K TT/IG/YT/X, max $500, $10K — their Fortnite co-stream Dec 7 (rules reachclipping.com/Ohnepixel); Cloud Girl Movie (Eclipse) $2/1K max $500, $7.3K — movie trailer/clips from their Drive, #CloudGirl; YOOBOX $1/1K max $400, $1K — online trading-card pack rips (their footage); CrownCards $1–3/1K max $200 (gambling, excluded); Sloyd AI video $2/1K max $125 (Apply, AI-tool demo); Lumi Skin $2/1K max $100 (filmed product rating board); Blaqbonez 'Chanel'/'IKEBE 3000' sound $1/1K TikTok-only max $100, $3K; Samsung Galaxy Foldable $2/1K max $500 $15K (approved assets).
+- Ringbreak: make.fun still "Paused by the brand" since Dec 1, Join disabled, $899 of $2,000 left.
+- Music for Ringbreak: NAO (Clipr) $2/1K max $150 ~$1,830 left; DJ Tunez $1/1K IG max $400 ~$2.5K left; Naya Yeira "Almost There" $1/1K ~$865 left.

@@ -49,3 +49,4 @@
 - 2026-12-07T23:24Z | submit | no posts in last 30 min during 22:50-23:25 watch (no new Leonida or Ringbreak brand posts; Chrome reachable, Windows browser; add_repo tool unavailable, ringbreak clone OK); nothing submitted, no campaigns marked full
 - 2026-12-08T00:50Z | submit | STOPPED: Chrome not reachable: no Windows browser connected (only Browser 1 macOS); no posts in last 30 min anyway; nothing submitted, no lines marked
 - 2026-12-08T02:50Z | submit | STOPPED: Chrome not reachable: no browser connected at all (list empty); no posts in last 30 min anyway; nothing submitted, no lines marked
+- 2026-12-08T03:23Z | submit | retry after David woke PC: Chrome reachable (Windows browser); no posts in last 30 min during 03:07-03:23 watch (no new Leonida or Ringbreak brand posts); nothing submitted, no campaigns marked full

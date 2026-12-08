@@ -14,3 +14,4 @@ One dated line per scout run.
 - 2026-12-06 (01:50Z 12-07): unchanged — lifetime $0.00, balance $0.00, today/week/month $0.00, queued/arriving/received $0.00; submissions 47 (0 approved, 30 pending, 17 rejected). No approved earnings yet.
 - 2026-12-07 (19:27Z): unchanged — lifetime $0.00, balance $0.00, today/week/month $0.00, queued/arriving/received $0.00; submissions 47 (0 approved, 30 pending, 17 rejected). No approved earnings yet.
 - 2026-12-08 (20:45Z): unchanged — lifetime $0.00, balance $0.00, today/week/month $0.00, queued/arriving/received $0.00; submissions 47 (0 approved, 30 pending, 17 rejected). Kai Cenat pool submissions now show "Pool ended · under 1K views". No approved earnings yet.
+- 2026-12-08 (23:30Z): unchanged — lifetime $0.00, balance $0.00, today/week/month $0.00, queued/arriving/received $0.00; submissions 47 (0 approved, 30 pending, 17 rejected). No approved earnings yet.

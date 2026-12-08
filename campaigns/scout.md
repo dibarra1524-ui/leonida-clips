@@ -114,3 +114,10 @@ Joined: none (registry stays at 7). No Ringbreak brand campaign joined. Earnings
 - Checked for Ringbreak, none qualify: Oceans.com (Atlis) $1/1K max $7 (clip named pastors); ReelFlow AI $2/1K no Instagram, Apply, their films only; Snug "Throw it" sound TikTok-only $1 max $250; Trade Perps trading app (excluded); 9Daily golf game (play their game); THE REAL STORY docs, Laboratory/2nd Opinion podcasts, Mya Angelise (specific footage).
 - Ringbreak: make.fun still "Paused by the brand" since Dec 1, Join disabled, $899 of $2,000 left. Logo still missing in ringbreak repo: the Chrome extension blocks base64 output and the workspace can't reach crusercontent.com.
 - Music for Ringbreak: NAO (Clipr) $2/1K max $150 ~$1,830 left; DJ Tunez $1/1K IG max $400 ~$2.5K left; Naya Yeira "Almost There" $1/1K ~$865 left.
+
+## 2026-12-08 scout (23:30Z, second run)
+Joined: none (registry unchanged). No Ringbreak brand campaign joined. Earnings still $0 (47 subs: 0 approved, 30 pending, 17 rejected).
+- GTA: nothing new since 20:45Z; GTA section unchanged (Lauren Hamden ~$4.3K dedicated account; Foltyn YouTube-only; AutoFeed/Fanvue/Rayhaan product promos; GATTOUZ x 1WIN betting; rest music/sound).
+- New non-GTA since 20:45Z: HubCapture AI UGC (Distributed) $1.50/1K TT/IG, max $200, $16K — app UGC in their given formats, requirement hidden until join; OpenClips UGC & Explainer $2.50/1K TT/IG/YT/X, max $200, $2.5K — real/AI person demoing OpenClips + promo code CTA; VICO x ST IDES TV $1/1K IG/YT, max $200, $5K — clips of their episode only, watermark + tags (ST IDES = malt liquor brand). None fit Ringbreak.
+- Ringbreak: make.fun still "Paused by the brand" since Dec 1, $899 of $2,000 left; brief also asks for the platform's paid-partnership toggle and #ad shown in the video.
+- Music for Ringbreak: NAO (Clipr) $2/1K max $150 ~$1,830 left; DJ Tunez $1/1K IG max $400 ~$2.5K left; Naya Yeira "Almost There" $1/1K ~$865 left.

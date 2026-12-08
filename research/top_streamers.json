@@ -1,64 +1,64 @@
 {
- "at": "2026-12-01T04:50:14Z",
+ "at": "2026-12-08T03:42:11Z",
  "top": [
   {
    "login": "tminnzy",
-   "score": 0.6,
-   "clip_views_7d": 1056226,
-   "live_viewers_now": 0
+   "score": 0.674,
+   "clip_views_7d": 192558,
+   "live_viewers_now": 2867
   },
   {
    "login": "hasanabi",
-   "score": 0.406,
-   "clip_views_7d": 10812,
-   "live_viewers_now": 15943
+   "score": 0.418,
+   "clip_views_7d": 5929,
+   "live_viewers_now": 15437
   },
   {
-   "login": "vinesauce",
-   "score": 0.204,
-   "clip_views_7d": 31377,
-   "live_viewers_now": 7430
+   "login": "emiru",
+   "score": 0.334,
+   "clip_views_7d": 15374,
+   "live_viewers_now": 11032
   },
   {
-   "login": "supertf",
-   "score": 0.164,
-   "clip_views_7d": 2640,
-   "live_viewers_now": 6479
-  },
-  {
-   "login": "xalisa",
-   "score": 0.129,
-   "clip_views_7d": 226635,
+   "login": "goddesstota",
+   "score": 0.329,
+   "clip_views_7d": 105427,
    "live_viewers_now": 0
   },
   {
-   "login": "lilypichu",
-   "score": 0.092,
-   "clip_views_7d": 73987,
-   "live_viewers_now": 1988
-  },
-  {
-   "login": "ohnepixel",
-   "score": 0.076,
-   "clip_views_7d": 134641,
+   "login": "dragonboba_vt",
+   "score": 0.32,
+   "clip_views_7d": 102784,
    "live_viewers_now": 0
   },
   {
-   "login": "dizzykitten",
-   "score": 0.064,
-   "clip_views_7d": 10407,
-   "live_viewers_now": 2299
+   "login": "nyanners",
+   "score": 0.271,
+   "clip_views_7d": 87010,
+   "live_viewers_now": 0
   },
   {
-   "login": "avoidingthepuddle",
-   "score": 0.063,
-   "clip_views_7d": 1606,
-   "live_viewers_now": 2484
+   "login": "krysttl",
+   "score": 0.267,
+   "clip_views_7d": 85684,
+   "live_viewers_now": 0
   },
   {
-   "login": "nickeh30",
-   "score": 0.051,
-   "clip_views_7d": 88966,
+   "login": "sashagrey",
+   "score": 0.248,
+   "clip_views_7d": 79620,
+   "live_viewers_now": 0
+  },
+  {
+   "login": "acie",
+   "score": 0.242,
+   "clip_views_7d": 77577,
+   "live_viewers_now": 0
+  },
+  {
+   "login": "aryssa614",
+   "score": 0.196,
+   "clip_views_7d": 62993,
    "live_viewers_now": 0
   }
  ]

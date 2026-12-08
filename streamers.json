@@ -29,7 +29,12 @@
   {
    "login": "goddesstota",
    "approved": true,
-   "cam": null
+   "cam": [
+    0.7109,
+    0.0364,
+    0.2338,
+    0.2463
+   ]
   },
   {
    "login": "dragonboba_vt",
@@ -59,7 +64,12 @@
   {
    "login": "aryssa614",
    "approved": true,
-   "cam": null
+   "cam": [
+    0.0327,
+    0.353,
+    0.1753,
+    0.1847
+   ]
   },
   {
    "login": "kaicenat",

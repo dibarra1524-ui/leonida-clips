@@ -1,0 +1,39 @@
+{
+ "id": "CrackyEasyCamelDatSheffy-FNbV00LsCVEfuLoD",
+ "streamer": "Tminnzy",
+ "login": "tminnzy",
+ "title": "SWAE LEE x TMINNZY IS OFFICIALLY HAPPENING! \ud83c\udf34\ud83e\udd1d",
+ "views": 98438,
+ "created_at": "2026-12-08T04:04:41Z",
+ "duration": 34.7,
+ "clip_url": "https://www.twitch.tv/tminnzy/clip/CrackyEasyCamelDatSheffy-FNbV00LsCVEfuLoD",
+ "platform": "twitch",
+ "credit": "twitch.tv/tminnzy",
+ "layout": "cam",
+ "transcript": "January 8th, Sway, Lee, and Timinzi chat. Sway, Lee, and Timinzi. We're going to be studying the... We're going to be studying... The whole place ever.",
+ "score": 4897.3,
+ "campaign": null,
+ "genes": {
+  "max_len": 60,
+  "trim": "smart",
+  "cap_size": 72,
+  "cap_pos": "low",
+  "hook_style": "question",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "runon",
+  "punch": "off",
+  "freeze": "on",
+  "progress": "off"
+ },
+ "kept": 34.71,
+ "action": 0.441,
+ "action_parts": {
+  "audio": 1.0,
+  "motion": 0.02,
+  "talk": 0.1,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-08T18:21:32Z",
+ "hot": false
+}

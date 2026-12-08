@@ -1,0 +1,49 @@
+{
+ "id": "StormyPrettyBisonOSfrog-eg9Qkj8tIdsTkqH1",
+ "streamer": "darealboeshi",
+ "login": "darealboeshi",
+ "title": "cone spawn outta no where",
+ "views": 40,
+ "created_at": "2026-12-08T05:33:58Z",
+ "duration": 29,
+ "clip_url": "https://www.twitch.tv/darealboeshi/clip/StormyPrettyBisonOSfrog-eg9Qkj8tIdsTkqH1",
+ "platform": "twitch",
+ "credit": "twitch.tv/darealboeshi",
+ "layout": "cam",
+ "transcript": "We're like home spawn yo, what mission you want? I am on the one where Cordell just met Raoul Yeah, it's them. What the frick we're like we're like home spawn for did you guys see like I could spawn out of nowhere the cold Up freaking mystery and despair bro. What? It's a frick. I'm kind of scared bullshit. Why are you scared Pablo? What happened?",
+ "score": 1.4,
+ "campaign": {
+  "id": "cliplaunch-boeshi-gta6",
+  "name": "Boeshi GTA 6 Clipping (ClipLaunch) $1/1K",
+  "mention": "Boeshi",
+  "hashtag": "#Boeshi",
+  "rules": "Must show the streamer playing GTA 6 as the main focus; accurate caption, no clickbait; push viewers to the streamer's Twitch; no reuploads of other clippers' edits; never post near-identical clips more than 5 times; no botting",
+  "submit_at": "https://contentrewards.com/c/campaigns/5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
+  "pay": "cpm $1.00/1K, max $300/clip",
+  "cta": "Follow Boeshi live: twitch.tv/darealboeshi",
+  "ends": "when budget runs out"
+ },
+ "genes": {
+  "max_len": 60,
+  "trim": "smart",
+  "cap_size": 84,
+  "cap_pos": "mid",
+  "hook_style": "reaction",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "runon",
+  "punch": "on",
+  "freeze": "off",
+  "progress": "off"
+ },
+ "kept": 30.2,
+ "action": 0.851,
+ "action_parts": {
+  "audio": 0.91,
+  "motion": 0.7,
+  "talk": 0.9,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-08T18:21:32Z",
+ "hot": false
+}

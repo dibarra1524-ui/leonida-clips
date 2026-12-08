@@ -1,0 +1,39 @@
+{
+ "id": "UnusualEmpathicSandstormCeilingCat-S6UlpQA4sR4l2qS1",
+ "streamer": "Aryssa614",
+ "login": "aryssa614",
+ "title": "dropping down",
+ "views": 1021,
+ "created_at": "2026-12-07T17:34:44Z",
+ "duration": 39.3,
+ "clip_url": "https://www.twitch.tv/aryssa614/clip/UnusualEmpathicSandstormCeilingCat-S6UlpQA4sR4l2qS1",
+ "platform": "twitch",
+ "credit": "twitch.tv/aryssa614",
+ "layout": "cam",
+ "transcript": "No, how I don't know. I'm an idiot. I don't know. I judge the Jason for falling and now I fell. I don't know how I'm alive That's my bigger question. Oh, how the fuck am I alive? Oh now Jesus is gonna copy you",
+ "score": 18.8,
+ "campaign": null,
+ "genes": {
+  "max_len": 60,
+  "trim": "none",
+  "cap_size": 84,
+  "cap_pos": "mid",
+  "hook_style": "question",
+  "hook_case": "upper",
+  "opener": "cold",
+  "ending": "runon",
+  "punch": "off",
+  "freeze": "off",
+  "progress": "off"
+ },
+ "kept": 40.5,
+ "action": 0.702,
+ "action_parts": {
+  "audio": 1.0,
+  "motion": 1.0,
+  "talk": 0.15,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-08T18:21:32Z",
+ "hot": false
+}

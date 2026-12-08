@@ -30,11 +30,24 @@ def now():
     return dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
 
 
+def fallback():
+    # an "any GTA 6 clip" campaign (AutoFeed): clips with no streamer campaign carry it, if its assets exist
+    f = load('campaigns/fallback.json', None)
+    if f and f.get('active') and all(os.path.exists(f[k]) for k in ('watermark', 'end_video')):
+        return f
+    return None
+
+
 def queue():
     items = [load('queue/' + f, None) for f in os.listdir('queue') if f.endswith('.json')]
     items = [m for m in items if m and os.path.exists('queue/%s.mp4' % m['id'])]
-    # campaign clips first (they pay per view), then by rising score
-    return sorted(items, key=lambda m: (m.get('campaign') is None, -m['score']))
+    fb = fallback()
+    for m in items:
+        if m.get('campaign') is None and fb and not m['id'].startswith('COMBO-'):
+            m['campaign'] = fb
+    # streamer campaigns first, then the fallback campaign, then by rising score
+    rank = lambda m: 0 if (m.get('campaign') and m['campaign'].get('streamer') != '*') else (1 if m.get('campaign') else 2)
+    return sorted(items, key=lambda m: (rank(m), -m['score']))
 
 
 def cmd_next(a):
@@ -104,14 +117,42 @@ def cmd_make(a):
     ass = os.path.join(tempfile.mkdtemp(), 'hook.ass')
     hook_ass(a.hook, 640 if m['layout'] == 'cam' else 440, ass, m.get('genes', {}).get('hook_case', 'upper'))
     dst = 'out/%s.mp4' % a.id
-    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', 'queue/%s.mp4' % a.id, '-vf', "subtitles='%s'" % ass,
-                    '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p',
-                    '-c:a', 'copy', '-movflags', '+faststart', dst], check=True)
+    fb = fallback() if m.get('campaign') is None and not a.no_fallback else None
+    if fb:
+        m['campaign'] = fb
+    camp = m.get('campaign') or {}
+    if camp.get('watermark'):
+        brand_render(a.id, ass, camp, dst)
+    else:
+        subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', 'queue/%s.mp4' % a.id, '-vf', "subtitles='%s'" % ass,
+                        '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p',
+                        '-c:a', 'copy', '-movflags', '+faststart', dst], check=True)
     for ext in ('.mp4', '.json'):
         os.remove('queue/%s%s' % (a.id, ext))
     m.update(hook=a.hook, caption=a.caption, file=dst, url=RAW + dst)
     save('post.json', m)
     print(json.dumps({k: m[k] for k in ('id', 'file', 'url', 'caption', 'hook', 'streamer')}))
+
+
+def brand_render(cid, ass, camp, dst):
+    # clip + hook + watermark (bottom, above the credit line), then the brand's end video appended unchanged
+    tmp = tempfile.mkdtemp()
+    main = os.path.join(tmp, 'main.mp4')
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', 'queue/%s.mp4' % cid, '-i', camp['watermark'],
+                    '-filter_complex', "[1:v]scale=%d:-1[wm];[0:v]subtitles='%s'[v];[v][wm]overlay=(W-w)/2:H*0.80[o];[o]fps=30,format=yuv420p[out]" % (W * 2 // 5, ass),
+                    '-map', '[out]', '-map', '0:a?', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20',
+                    '-c:a', 'aac', '-ar', '44100', '-ac', '2', main], check=True)
+    end = os.path.join(tmp, 'end.mp4')
+    has_a = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'a', '-show_entries', 'stream=index', '-of', 'csv=p=0',
+                            camp['end_video']], capture_output=True, text=True).stdout.strip()
+    src = ['-i', camp['end_video']] + ([] if has_a else ['-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo'])
+    subprocess.run(['ffmpeg', '-y', '-v', 'error'] + src + ['-vf', 'scale=%d:%d:force_original_aspect_ratio=decrease,pad=%d:%d:(ow-iw)/2:(oh-ih)/2,fps=30,format=yuv420p' % (W, H, W, H),
+                    '-map', '0:v', '-map', '0:a' if has_a else '1:a', '-shortest', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20',
+                    '-c:a', 'aac', '-ar', '44100', '-ac', '2', end], check=True)
+    lst = os.path.join(tmp, 'l.txt')
+    open(lst, 'w').write("file '%s'\nfile '%s'\n" % (main, end))
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy',
+                    '-movflags', '+faststart', dst], check=True)
 
 
 def cmd_posted(a):
@@ -139,7 +180,8 @@ if __name__ == '__main__':
     s = sp.add_parser('next'); s.add_argument('-n', type=int, default=4); s.set_defaults(f=cmd_next)
     s = sp.add_parser('skip'); s.add_argument('id'); s.add_argument('reason'); s.set_defaults(f=cmd_skip)
     s = sp.add_parser('make'); s.add_argument('id'); s.add_argument('--hook', required=True)
-    s.add_argument('--caption', required=True); s.set_defaults(f=cmd_make)
+    s.add_argument('--caption', required=True); s.add_argument('--no-fallback', action='store_true')
+    s.set_defaults(f=cmd_make)
     s = sp.add_parser('posted'); s.add_argument('id'); s.add_argument('media_id'); s.set_defaults(f=cmd_posted)
     a = p.parse_args()
     a.f(a)

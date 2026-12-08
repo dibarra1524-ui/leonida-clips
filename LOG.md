@@ -50,3 +50,4 @@
 - 2026-12-08T00:50Z | submit | STOPPED: Chrome not reachable: no Windows browser connected (only Browser 1 macOS); no posts in last 30 min anyway; nothing submitted, no lines marked
 - 2026-12-08T02:50Z | submit | STOPPED: Chrome not reachable: no browser connected at all (list empty); no posts in last 30 min anyway; nothing submitted, no lines marked
 - 2026-12-08T03:23Z | submit | retry after David woke PC: Chrome reachable (Windows browser); no posts in last 30 min during 03:07-03:23 watch (no new Leonida or Ringbreak brand posts); nothing submitted, no campaigns marked full
+- 2026-12-08T12:56Z | morning cuts | 8lanco cut from GoddessTota golden-hour pickup cruise (VibrantSeductiveToad, gameplay crop w/ blurred fill, facecam/subs/progress bar cut); TikTok test: none (only campaign clip = Kai Lucia story mission, Kai only in tiny facecam + spoiler risk)

@@ -52,3 +52,4 @@
 - 2026-12-08T03:23Z | submit | retry after David woke PC: Chrome reachable (Windows browser); no posts in last 30 min during 03:07-03:23 watch (no new Leonida or Ringbreak brand posts); nothing submitted, no campaigns marked full
 - 2026-12-08T12:56Z | morning cuts | 8lanco cut from GoddessTota golden-hour pickup cruise (VibrantSeductiveToad, gameplay crop w/ blurred fill, facecam/subs/progress bar cut); TikTok test: none (only campaign clip = Kai Lucia story mission, Kai only in tiny facecam + spoiler risk)
 - 2026-12-08T14:52Z | episode review | NOT POSTED: cron skipped, build requested; build failed with 5 clean clips (needs 6, 5th day running); no gauntlet
+- 2026-12-08T17:17Z | PC watchdog | nothing re-enabled: submit + scout already on; fast lane disabled with no suspension reason (paused by David), left off

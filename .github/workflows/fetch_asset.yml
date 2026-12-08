@@ -1,0 +1,21 @@
+name: fetch asset
+on:
+  workflow_dispatch:
+    inputs:
+      drive_id: {required: true}
+      path: {required: true}
+permissions: {contents: write}
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: download
+        env: {ID: "${{ inputs.drive_id }}", OUT: "${{ inputs.path }}"}
+        run: |
+          case "$OUT" in brand/*) ;; *) echo "path must be under brand/"; exit 1;; esac
+          mkdir -p "$(dirname "$OUT")"
+          curl -sSL -o "$OUT" "https://drive.usercontent.google.com/download?id=${ID}&export=download&confirm=t"
+          file "$OUT"; ls -l "$OUT"
+          git config user.name Claude; git config user.email noreply@anthropic.com
+          git add "$OUT"; git commit -m "Fetch asset $OUT"; git pull --rebase origin main; git push origin main

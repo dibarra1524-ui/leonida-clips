@@ -33,7 +33,12 @@ def now():
 def fallback():
     # an "any GTA 6 clip" campaign (AutoFeed): clips with no streamer campaign carry it, if its assets exist
     f = load('campaigns/fallback.json', None)
-    if f and f.get('active') and all(os.path.exists(f[k]) for k in ('watermark', 'end_video')):
+    def real(p, magic):
+        try:
+            return os.path.getsize(p) > 2000 and open(p, 'rb').read(12).find(magic) >= 0
+        except OSError:
+            return False
+    if f and f.get('active') and real(f['watermark'], b'PNG') and real(f['end_video'], b'ftyp'):
         return f
     return None
 

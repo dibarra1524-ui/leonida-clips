@@ -102,16 +102,11 @@
     0.2183
    ],
    "pin": true,
-   "campaign": {
+   "campaign": null,
+   "campaign_ended": {
     "id": "be9b123e-ea47-4305-b6c5-af81f503b247",
     "name": "YourRAGE $5,000 GTA 6 Pool Campaign (Reach)",
-    "mention": "YourRAGE",
-    "hashtag": "#yourrage",
-    "rules": "YourRAGE must be the main focus playing GTA 6; caption must include #yourrage; never negative about YourRAGE; submit within 30 min of posting",
-    "submit_at": "https://contentrewards.com/c/campaigns/be9b123e-ea47-4305-b6c5-af81f503b247",
-    "pay": "pool $5K split by views, needs 500K total views, 500 views per clip",
-    "cta": "Watch YourRAGE live: twitch.tv/yourragegaming",
-    "ends": "when the pool ends"
+    "why": "pool ended 12/1"
    }
   },
   {
@@ -146,23 +141,16 @@
     0.125
    ],
    "campaign": {
-    "id": "reach-lacy-gta",
-    "name": "$12,500 LACY GTA VI Marathon Pool (Reach)",
+    "id": "reach-lacy-30day",
+    "name": "$25,000 Lacy 30 Day Campaign (Reach, TikTok/IG/YT)",
     "mention": "LACY",
     "hashtag": "#LACY",
     "rules": "Lacy must be the main focus; caption/overlay must say LACY; caption must have #LACY; no logos; never negative about Lacy; English audience; submit link within 30 min of posting",
-    "submit_at": "https://contentrewards.com/c/campaigns/a5c63fad-cd53-4b81-9305-4a2d1696872a?group=1",
+    "submit_at": "https://contentrewards.com/c/campaigns/dc7183a8-7779-4b54-99a8-b7ac8c8452ec",
     "min_total_views": 750000,
     "ends": "when the marathon ends",
     "cta": "Watch LACY live: twitch.tv/lacy",
-    "pay": "pool $12.5K split by views, needs 750K total views",
-    "alt": {
-     "id": "reach-lacy-30day",
-     "name": "$25,000 Lacy 30 Day Campaign (Reach, TikTok/IG/YT)",
-     "submit_at": "https://contentrewards.com/c/campaigns/dc7183a8-7779-4b54-99a8-b7ac8c8452ec",
-     "pay": "pool $25K split by views, needs 1M total views, 500 views per clip, ends Dec 21",
-     "rules": "mention Lacy in caption/overlay, #Lacy hashtag, Lacy must be the primary focus"
-    }
+    "pay": "pool $25K, 30 days, split by views (TikTok/IG/YT)"
    }
   },
   {
@@ -174,16 +162,11 @@
     0.1576,
     0.166
    ],
-   "campaign": {
+   "campaign": null,
+   "campaign_ended": {
     "id": "cliplaunch-diego-gta6",
     "name": "DiegoLoveless GTA 6 Clipping (ClipLaunch) $1/1K",
-    "mention": "DiegoLoveless",
-    "hashtag": "#DiegoLoveless",
-    "rules": "Must show the streamer playing GTA 6 as the main focus; accurate caption, no clickbait; push viewers to the streamer's Twitch; no reuploads of other clippers' edits; never post near-identical clips more than 5 times; no botting",
-    "submit_at": "https://contentrewards.com/c/campaigns/5d37d3dd-adf3-401f-9c62-24bb54d5087a",
-    "pay": "cpm $1.00/1K, max $300/clip; clear CTA to his Twitch required",
-    "cta": "Follow DiegoLoveless live: twitch.tv/diegoloveless",
-    "ends": "when budget runs out"
+    "why": "budget exhausted 12/3"
    }
   },
   {
@@ -195,16 +178,11 @@
     0.1434,
     0.1511
    ],
-   "campaign": {
+   "campaign": null,
+   "campaign_ended": {
     "id": "clippingnation-bobby-gta6",
     "name": "BOBBY VAN RIPER GTA VI Clipping (Clipping Nation) $1.50/1K",
-    "mention": "Bobby VanRiper",
-    "hashtag": "#BobbyVanRiper",
-    "rules": "Must show the streamer playing GTA 6 as the main focus; accurate caption, no clickbait; push viewers to the streamer's Twitch; no reuploads of other clippers' edits; never post near-identical clips more than 5 times; no botting",
-    "submit_at": "https://contentrewards.com/c/campaigns/f583b069-ced7-49e5-9ed3-2d3a13d6df0c",
-    "pay": "cpm $1.50/1K, max $150/clip; David must join discord.gg/DQyAcKa3nU for payouts",
-    "cta": "Follow Bobby VanRiper live: twitch.tv/bobby_vanriper",
-    "ends": "when budget runs out"
+    "why": "budget exhausted 12/3"
    }
   },
   {

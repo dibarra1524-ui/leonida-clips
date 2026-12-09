@@ -24,7 +24,12 @@
   {
    "login": "emiru",
    "approved": true,
-   "cam": null
+   "cam": [
+    0.0211,
+    0.3198,
+    0.1771,
+    0.1866
+   ]
   },
   {
    "login": "goddesstota",

@@ -153,19 +153,19 @@ Lift = how far posts with this option beat their neighbours (log-views + retenti
 
 ## Trending right now (from the last fetch)
 
-Topics: car 1.00, funny 0.57, npc 0.17, map 0.10, police 0.10
+Topics: funny 1.00, police 0.60, car 0.59, glitch 0.56, money 0.33, map 0.14
 
-Streamers: tminnzy 1.00, hasanabi 0.14, samwitch 0.05, missmikkaa 0.02, cohhcarnage 0.02, andersonjph 0.02, vinesauce 0.02, tonystatovci 0.01
+Streamers: missmikkaa 1.00, cohhcarnage 0.74, everybodyh8zlee 0.43, fanfan 0.27, adrianachechik_ 0.27, deansocool 0.23, vinesauce 0.21, andersonjph 0.18
 
 Hook ideas from trending Shorts titles:
 
-- Whatever You Steal in GTA 6, You Keep!
-- Grand Theft Auto VI: Out Now
 - GTA 6 - Stealing a Jet From the Military Base
-- GTA 6 Review
-- GTA 6 (Grand Theft Auto 6) - Official Launch Trailer
-- GTA 6 #2
-- GTA 6 – CRAZY 5-Star Police Chase & Rampage at Vice Ocean Beach!
-- Do GTA 6 NPCs Actually Have Lives?
+- GTA 6 #3
 - GTA 6 WTF and Funny Moments! #2
-- 50 INSANE Details In GTA 6
+- GTA 6 WTF and Funny Moments! #3
+- GTA 6 - 30+ GAME CHANGING Mechanics I Wish I Knew Sooner
+- GTA 6 FAILS - #8 (GTA 6 Funny Moments)
+- I GOT 6 STARS IN GTA 6!
+- GTA 6 WTF and Funny Moments! #1
+- GTA 6 vs GTA 5 Ultimate Comparison
+- Using all the Public Transportation options in GTA 6!

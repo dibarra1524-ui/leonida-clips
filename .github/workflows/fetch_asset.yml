@@ -14,9 +14,9 @@ jobs:
       - name: download
         env: {ID: "${{ inputs.drive_id }}", URL: "${{ inputs.url }}", OUT: "${{ inputs.path }}"}
         run: |
-          case "$OUT" in brand/*) ;; *) echo "path must be under brand/"; exit 1;; esac
+          case "$OUT" in brand/*|togi/models/*) ;; *) echo "path must be under brand/"; exit 1;; esac
           mkdir -p "$(dirname "$OUT")"
-          if [ -n "$URL" ]; then case "$URL" in https://crusercontent.com/*) ;; *) echo "url host not allowed"; exit 1;; esac; curl -sSfL -o "$OUT" "$URL"; else curl -sSfL -o "$OUT" "https://drive.usercontent.google.com/download?id=${ID}&export=download&confirm=t"; fi
+          if [ -n "$URL" ]; then case "$URL" in https://crusercontent.com/*|https://github.com/opencv/*) ;; *) echo "url host not allowed"; exit 1;; esac; curl -sSfL -o "$OUT" "$URL"; else curl -sSfL -o "$OUT" "https://drive.usercontent.google.com/download?id=${ID}&export=download&confirm=t"; fi
           file "$OUT"; ls -l "$OUT"
           git config user.name Claude; git config user.email noreply@anthropic.com
           git add "$OUT"; git commit -m "Fetch asset $OUT"; git pull --rebase origin main; git push origin main

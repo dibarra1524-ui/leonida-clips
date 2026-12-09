@@ -90,16 +90,11 @@
     0.1948,
     0.2052
    ],
-   "campaign": {
+   "campaign": null,
+   "campaign_ended": {
     "id": "clippedshipped-kai-gta6",
     "name": "Kai Cenat $10,000 GTA 6 Pool (Clipped & Shipped)",
-    "mention": "Kai Cenat",
-    "hashtag": "#KaiCenat",
-    "rules": "Kai Cenat must be the primary focus in the actual edit; caption or overlay must name Kai Cenat; #KaiCenat required; never negative or hate-farm; no logos; no reposts/collab posts; marathon footage from Nov 18 on",
-    "submit_at": "https://contentrewards.com/c/campaigns/1d2bcb00-c904-415f-aa82-f95b96baad86",
-    "pay": "pool $10K split by views; each clip needs 1K views; needs 750K total views",
-    "cta": "Watch Kai Cenat live: twitch.tv/kaicenat",
-    "ends": "when the marathon ends"
+    "why": "pool ended (archived) by 12/9"
    }
   },
   {
@@ -157,10 +152,10 @@
     "hashtag": "#LACY",
     "rules": "Lacy must be the main focus; caption/overlay must say LACY; caption must have #LACY; no logos; never negative about Lacy; English audience; submit link within 30 min of posting",
     "submit_at": "https://contentrewards.com/c/campaigns/dc7183a8-7779-4b54-99a8-b7ac8c8452ec",
-    "min_total_views": 750000,
-    "ends": "when the marathon ends",
+    "min_total_views": 1000000,
+    "ends": "Dec 21, 2026",
     "cta": "Watch LACY live: twitch.tv/lacy",
-    "pay": "pool $25K, 30 days, split by views (TikTok/IG/YT)"
+    "pay": "pool $25K, 30 days, split by views (TikTok/IG/YT); 500 views/clip, needs 1M total views"
    }
   },
   {
@@ -204,16 +199,11 @@
     0.131,
     0.1381
    ],
-   "campaign": {
+   "campaign": null,
+   "campaign_ended": {
     "id": "cliplaunch-boeshi-gta6",
     "name": "Boeshi GTA 6 Clipping (ClipLaunch) $1/1K",
-    "mention": "Boeshi",
-    "hashtag": "#Boeshi",
-    "rules": "Must show the streamer playing GTA 6 as the main focus; accurate caption, no clickbait; push viewers to the streamer's Twitch; no reuploads of other clippers' edits; never post near-identical clips more than 5 times; no botting",
-    "submit_at": "https://contentrewards.com/c/campaigns/5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
-    "pay": "cpm $1.00/1K, max $300/clip",
-    "cta": "Follow Boeshi live: twitch.tv/darealboeshi",
-    "ends": "when budget runs out"
+    "why": "out of budget since 12/5 ($0 of $1,750 left)"
    }
   },
   {

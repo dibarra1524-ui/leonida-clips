@@ -33,12 +33,28 @@ def probe(path):
 
 
 def face_layout(path, dur):
-    """Return ('crop', x_center_fraction) when one face dominates, else ('pad', None)."""
+    """Return ('crop', x_center_fraction) when one face dominates, else ('pad', None).
+
+    Uses OpenCV's YuNet face model (togi/models/yunet.onnx); falls back to the Haar cascade, then to 'pad'."""
     try:
         import cv2
     except ImportError:
         return 'pad', None
-    det = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_frontalface_default.xml')
+    model = os.path.join(ROOT, 'models', 'yunet.onnx')
+    yunet = None
+    if os.path.exists(model) and hasattr(cv2, 'FaceDetectorYN'):
+        try:
+            yunet = cv2.FaceDetectorYN.create(model, '', (640, 360), 0.7)
+        except Exception:
+            yunet = None
+    haar = None
+    if yunet is None:
+        try:
+            haar = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_frontalface_default.xml')
+            if haar.empty():
+                return 'pad', None
+        except Exception:
+            return 'pad', None
     cap = cv2.VideoCapture(path)
     xs, hits, n = [], 0, 0
     t = 0.5
@@ -49,19 +65,25 @@ def face_layout(path, dur):
         if not ok:
             continue
         n += 1
-        g = cv2.cvtColor(cv2.resize(fr, (640, int(640 * fr.shape[0] / fr.shape[1]))), cv2.COLOR_BGR2GRAY)
-        faces = det.detectMultiScale(g, 1.1, 6, minSize=(40, 40))
-        if len(faces):
+        small = cv2.resize(fr, (640, int(640 * fr.shape[0] / fr.shape[1])))
+        if yunet is not None:
+            yunet.setInputSize((small.shape[1], small.shape[0]))
+            _, det = yunet.detect(small)
+            faces = [] if det is None else [(d[0], d[1], d[2], d[3]) for d in det]
+        else:
+            g = cv2.cvtColor(small, cv2.COLOR_BGR2GRAY)
+            faces = [tuple(f) for f in haar.detectMultiScale(g, 1.1, 6, minSize=(40, 40))]
+        if faces:
             hits += 1
             big = sorted(faces, key=lambda f: -f[2] * f[3])
             if len(big) > 1 and big[1][2] * big[1][3] > 0.5 * big[0][2] * big[0][3]:
                 xs.append(None)     # two similar faces: a two-person shot
             else:
                 f = big[0]
-                xs.append((f[0] + f[2] / 2) / g.shape[1])
+                xs.append((f[0] + f[2] / 2) / small.shape[1])
     cap.release()
     single = [x for x in xs if x is not None]
-    if n and hits / n >= 0.5 and len(single) >= 0.7 * len(xs) and single:
+    if n and hits / n >= 0.5 and single and len(single) >= 0.7 * len(xs):
         single.sort()
         med = single[len(single) // 2]
         spread = single[int(len(single) * 0.9) - 1] - single[int(len(single) * 0.1)] if len(single) > 4 else 0

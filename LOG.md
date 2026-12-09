@@ -66,3 +66,4 @@
 - 2026-12-09T03:01Z | submit | no posts in last 30 min during 02:50-03:01 watch (02:38 campaign run posted nothing; no Ringbreak brand posts; Chrome reachable, Windows browser; ringbreak clone OK); stopped early, nothing submitted, no campaigns marked full
 - 2026-12-09T12:55Z | morning cuts | 8lanco: none (no clean driving clip: Kai plane mission-fail screens, Diego yacht bikini cutscene, Emiru lotion scene, Aryssa clips on foot/too short); TikTok test: Aryssa614 Jason wasted + pink car (AutoFeed CPM, watermark + end video, 25s)
 - 2026-12-09T14:50Z | episode review | NOT POSTED: cron skipped, build requested (run 48327509190); failed with 5 usable clips (needs 6, 6th day running); no gauntlet
+- 2026-12-09T17:38Z | campaign post | NO POST: 0 clips at 7+ (Aryssa 'forshadowing' fireworks/bike 6, Aryssa 'look at jason' 5, Kai plane mission-fail 5 w/ black frame); skipped Emiru lotion cutscene (sexual); no combo; fallback ON; IG metrics 0 rows

@@ -1,0 +1,32 @@
+name: togi probe
+on: {workflow_dispatch: {}}
+permissions: {contents: write}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: togi}
+      - run: |
+          pip install -q -U yt-dlp
+          mkdir -p togi && cd togi
+          {
+          for ch in @togi @ShaneStoffer @togi.us @togiofficial @TOGI; do
+            echo "== $ch"
+            timeout 60 yt-dlp --flat-playlist --playlist-end 5 --print "%(id)s|%(title)s|%(duration)s|%(view_count)s" "https://www.youtube.com/$ch/videos" 2>&1 | tail -6
+            timeout 60 yt-dlp --flat-playlist --playlist-end 3 --print "%(id)s|%(title)s|%(duration)s" "https://www.youtube.com/$ch/streams" 2>&1 | tail -4
+          done
+          echo "== channel name check"
+          timeout 60 yt-dlp --flat-playlist --playlist-end 1 --print "%(channel)s %(channel_url)s %(channel_follower_count)s" "https://www.youtube.com/@togi/videos" 2>&1 | tail -2
+          echo "== download test"
+          ID=$(timeout 60 yt-dlp --flat-playlist --playlist-end 1 --print "%(id)s" "https://www.youtube.com/@togi/videos" 2>/dev/null | head -1)
+          echo "id=$ID"
+          timeout 180 yt-dlp -f "bv*[height<=720]+ba/b[height<=720]" --download-sections "*60-90" -o "test.%(ext)s" "https://www.youtube.com/watch?v=$ID" 2>&1 | tail -5
+          ls -la
+          } > probe.txt 2>&1
+          rm -f test.*
+      - run: |
+          git config user.name "leonida-bot"; git config user.email "actions@users.noreply.github.com"
+          git add togi/probe.txt; git commit -qm "TOGI probe" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin main && break; sleep 5; done

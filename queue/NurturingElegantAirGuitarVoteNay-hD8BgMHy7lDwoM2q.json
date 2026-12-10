@@ -1,0 +1,39 @@
+{
+ "id": "NurturingElegantAirGuitarVoteNay-hD8BgMHy7lDwoM2q",
+ "streamer": "Aryssa614",
+ "login": "aryssa614",
+ "title": "Cinimatic failure",
+ "views": 260,
+ "created_at": "2026-12-09T16:27:22Z",
+ "duration": 45.9,
+ "clip_url": "https://www.twitch.tv/aryssa614/clip/NurturingElegantAirGuitarVoteNay-hD8BgMHy7lDwoM2q",
+ "platform": "twitch",
+ "credit": "twitch.tv/aryssa614",
+ "layout": "cam",
+ "transcript": "Oh, is he trying to replicate the daughter bird? What the fuck is he bearing? Oops. I turned on the filter I made it to the magic Eric, why are you running? No",
+ "score": 8.5,
+ "campaign": null,
+ "genes": {
+  "max_len": 20,
+  "trim": "smart",
+  "cap_size": 96,
+  "cap_pos": "low",
+  "hook_style": "streamer",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "hard",
+  "punch": "on",
+  "freeze": "on",
+  "progress": "off"
+ },
+ "kept": 22.13,
+ "action": 0.505,
+ "action_parts": {
+  "audio": 0.3,
+  "motion": 0.53,
+  "talk": 0.44,
+  "bonus": 0.1
+ },
+ "queued_at": "2026-12-10T07:37:54Z",
+ "hot": false
+}

@@ -407,7 +407,17 @@
   "MotionlessNeighborlyWaffleDatSheffy-dmv0PqajFxfJGaGY",
   "SlickInspiringTurtleSquadGoals-DmRFyHYplfx0U2Ym",
   "PolishedCuriousKumquatKappaClaus-Qd8gOLOf2QWmo6gj",
-  "ClearSpoopyPartridgeTooSpicy-OcHiMe6OjZVqykq5"
+  "ClearSpoopyPartridgeTooSpicy-OcHiMe6OjZVqykq5",
+  "ColdGoodHorseradishWTRuck-TX0AoCtI3xSyH4Qr",
+  "NurturingElegantAirGuitarVoteNay-hD8BgMHy7lDwoM2q",
+  "SillyVainTaroDerp-ofmM9Vjc7vDBsDJb",
+  "GlutenFreeTolerantCormorantCclamChamp-ljoPxg6cForkT5aL",
+  "ElatedVictoriousBeanSwiftRage-ORePS2GgWzXGv4rk",
+  "ConsiderateSpinelessBisonArgieB8--iBc-WSStPJXbVXf",
+  "GoldenTawdryOwlDogFace-F2UBloQ9p2_B6SjV",
+  "SeductiveSuccessfulRatLeeroyJenkins-YiH6DEUKAe-L5_2q",
+  "StupidAgilePrariedogWTRuck-zvkLFwD95Bf2sHiX",
+  "TsunderePlayfulKangarooVoteYea-OU-cIE7d64toaBBc"
  ],
  "episodes": [
   {
@@ -583,6 +593,12 @@
    "status": "built",
    "length_s": 238,
    "clips": 7
+  },
+  {
+   "date": "2026-12-10",
+   "status": "built",
+   "length_s": 324,
+   "clips": 10
   }
  ]
 }

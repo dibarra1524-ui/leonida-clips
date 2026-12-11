@@ -216,34 +216,37 @@
   },
   {
    "login": "vinesauce",
-   "approved": false,
+   "approved": true,
    "cam": [
     0.0086,
     0.5616,
     0.124,
     0.1306
-   ]
+   ],
+   "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
   },
   {
    "login": "nickeh30",
-   "approved": false,
+   "approved": true,
    "cam": [
     0,
     0.2535,
     0.2515,
     0.2649
-   ]
+   ],
+   "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
   },
   {
    "login": "ohnepixel",
-   "approved": false,
+   "approved": true,
    "cam": [
     0.0366,
     0.7649,
     0.2231,
     0.2351
    ],
-   "auto": "2026-11-18T22:23:04Z"
+   "auto": "2026-11-18T22:23:04Z",
+   "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
   },
   {
    "login": "lilypichu",
@@ -252,13 +255,14 @@
   },
   {
    "login": "jynxzi",
-   "approved": false,
+   "approved": true,
    "cam": [
     0,
     0.5842,
     0.3205,
     0.3377
-   ]
+   ],
+   "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
   },
   {
    "login": "dizzykitten",
@@ -272,18 +276,20 @@
   },
   {
    "login": "ishowspeed",
-   "approved": false,
+   "approved": true,
    "cam": [
     0.0466,
     0.4773,
     0.124,
     0.1306
-   ]
+   ],
+   "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
   },
   {
    "login": "supertf",
-   "approved": false,
-   "cam": null
+   "approved": true,
+   "cam": null,
+   "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
   },
   {
    "login": "xalisa",
@@ -292,89 +298,101 @@
   },
   {
    "login": "avoidingthepuddle",
-   "approved": false,
-   "cam": null
+   "approved": true,
+   "cam": null,
+   "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
   },
   {
    "login": "caseoh_",
-   "approved": false,
+   "approved": true,
    "cam": [
     0.043,
     0.2149,
     0.1629,
     0.1716
-   ]
+   ],
+   "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
   },
   {
    "login": "lirik",
-   "approved": false,
-   "cam": null
+   "approved": true,
+   "cam": null,
+   "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
   },
   {
    "login": "theburntpeanut",
-   "approved": false,
+   "approved": true,
    "cam": [
     0.1822,
     0.7302,
     0.1257,
     0.1325
-   ]
+   ],
+   "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
   },
   {
    "login": "jerma985",
-   "approved": false,
+   "approved": true,
    "cam": [
     0,
     0.5691,
     0.193,
     0.2033
-   ]
+   ],
+   "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
   },
   {
    "login": "zackrawrr",
-   "approved": false,
-   "cam": null
+   "approved": true,
+   "cam": null,
+   "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
   },
   {
    "login": "ludwig",
-   "approved": false,
-   "cam": null
+   "approved": true,
+   "cam": null,
+   "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
   },
   {
    "login": "stableronaldo",
-   "approved": false,
+   "approved": true,
    "cam": [
     0.0367,
     0.5016,
     0.2125,
     0.2239
-   ]
+   ],
+   "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
   },
   {
    "login": "xqc",
-   "approved": false,
+   "approved": true,
    "cam": [
     0.0581,
     0.0504,
     0.1417,
     0.1492
    ],
-   "kick": "xqc"
+   "kick": "xqc",
+   "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
   },
   {
    "login": "summit1g",
-   "approved": false,
-   "cam": null
+   "approved": true,
+   "cam": null,
+   "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
   },
   {
    "login": "sodapoppin",
-   "approved": false,
-   "cam": null
+   "approved": true,
+   "cam": null,
+   "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
   },
   {
    "login": "tarik",
-   "approved": false,
-   "cam": null
+   "approved": true,
+   "cam": null,
+   "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
   },
   {
    "login": "lysium",
@@ -385,8 +403,9 @@
   },
   {
    "login": "flightreacts",
-   "approved": false,
-   "cam": null
+   "approved": true,
+   "cam": null,
+   "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
   },
   {
    "login": "asianjeff",

@@ -1,0 +1,39 @@
+{
+ "id": "PhilanthropicCalmPlumageAMPEnergyCherry-_RvYQcgW8nGcIr_z",
+ "streamer": "Aryssa614",
+ "login": "aryssa614",
+ "title": "HOLY ASS",
+ "views": 618,
+ "created_at": "2026-12-10T14:46:51Z",
+ "duration": 19.6,
+ "clip_url": "https://www.twitch.tv/aryssa614/clip/PhilanthropicCalmPlumageAMPEnergyCherry-_RvYQcgW8nGcIr_z",
+ "platform": "twitch",
+ "credit": "twitch.tv/aryssa614",
+ "layout": "cam",
+ "transcript": "Sorry, I got a flash bang. This is the full gym outfit, hi. Holy ass, holy ass. Sorry, I got a flash bang. Okay, we're gonna change the clothes, change.",
+ "score": 13.0,
+ "campaign": null,
+ "genes": {
+  "max_len": 45,
+  "trim": "none",
+  "cap_size": 72,
+  "cap_pos": "mid",
+  "hook_style": "question",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "hard",
+  "punch": "on",
+  "freeze": "on",
+  "progress": "on"
+ },
+ "kept": 21.79,
+ "action": 0.798,
+ "action_parts": {
+  "audio": 1.0,
+  "motion": 1.0,
+  "talk": 0.42,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-11T18:07:54Z",
+ "hot": false
+}

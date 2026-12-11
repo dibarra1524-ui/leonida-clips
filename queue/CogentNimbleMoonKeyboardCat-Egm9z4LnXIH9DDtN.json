@@ -1,0 +1,39 @@
+{
+ "id": "CogentNimbleMoonKeyboardCat-Egm9z4LnXIH9DDtN",
+ "streamer": "KaiCenat",
+ "login": "kaicenat",
+ "title": ".?",
+ "views": 196,
+ "created_at": "2026-12-11T00:06:46Z",
+ "duration": 60,
+ "clip_url": "https://www.twitch.tv/kaicenat/clip/CogentNimbleMoonKeyboardCat-Egm9z4LnXIH9DDtN",
+ "platform": "twitch",
+ "credit": "twitch.tv/kaicenat",
+ "layout": "cam",
+ "transcript": "I like what she meant at me. Oh, me first, naughty boy. All right, cool boy. China up. OK, we'll meet you today. On the end of the morning, just put a little shoulder back. Well, boy, no talking. Strong, silent, China. Good, that's awesome. Give me a little something. Oh, yeah. Cream it up. Slide all over it. Finally, I'm good for it. Yo, you better wrap this shit up, bro. Hurry up. It's almost my turn. I want it. That's great. Sell the anticipation, Samantha. OK, camera one. Can you push it tighter, please? We'll get that again. You can work your way around the front now. Get things warmed up. Oh, baby. Don't you fucking do it. That's enough. Get out of there, Jay.",
+ "score": 5.6,
+ "campaign": null,
+ "genes": {
+  "max_len": 60,
+  "trim": "none",
+  "cap_size": 72,
+  "cap_pos": "mid",
+  "hook_style": "streamer",
+  "hook_case": "upper",
+  "opener": "cold",
+  "ending": "runon",
+  "punch": "on",
+  "freeze": "off",
+  "progress": "off"
+ },
+ "kept": 60.01,
+ "action": 0.594,
+ "action_parts": {
+  "audio": 0.31,
+  "motion": 0.98,
+  "talk": 0.64,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-11T18:07:54Z",
+ "hot": false
+}

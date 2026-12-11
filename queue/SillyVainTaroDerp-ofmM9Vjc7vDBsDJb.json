@@ -1,0 +1,39 @@
+{
+ "id": "SillyVainTaroDerp-ofmM9Vjc7vDBsDJb",
+ "streamer": "yourragegaming",
+ "login": "yourragegaming",
+ "title": "Timing",
+ "views": 893,
+ "created_at": "2026-12-10T05:42:01Z",
+ "duration": 17.4,
+ "clip_url": "https://www.twitch.tv/yourragegaming/clip/SillyVainTaroDerp-ofmM9Vjc7vDBsDJb",
+ "platform": "twitch",
+ "credit": "twitch.tv/yourragegaming",
+ "layout": "cam",
+ "transcript": "Oh, no, I'll not see you crash. Oh, no, I'll not see you crashing down crash",
+ "score": 21.9,
+ "campaign": null,
+ "genes": {
+  "max_len": 30,
+  "trim": "none",
+  "cap_size": 96,
+  "cap_pos": "mid",
+  "hook_style": "streamer",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "hard",
+  "punch": "on",
+  "freeze": "on",
+  "progress": "on"
+ },
+ "kept": 19.59,
+ "action": 0.463,
+ "action_parts": {
+  "audio": 0.44,
+  "motion": 1.0,
+  "talk": 0.11,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-11T01:32:22Z",
+ "hot": false
+}

@@ -1,5 +1,38 @@
 [
-  {"n": 1, "start": 915.8, "end": 956.4, "hook": "TOGI loses it over Tesla Plaid speed", "caption": "Why does a family car need to be faster than a Bugatti 😭", "rating": 8, "why": "Fast, quotable rant right after the Tesla run; works with zero context."},
-  {"n": 2, "start": 1609.6, "end": 1661.5, "hook": "TOGI picks the best car of $10M", "caption": "The most reasonable supercar review ever made", "rating": 8, "why": "Build-up through $10M of supercars with a 2012 Prius payoff and the 4 vs 55 mpg punchline."},
-  {"n": 3, "start": 363.5, "end": 411.0, "hook": "Prius gets 8-second head start vs Bugatti", "caption": "8 seconds was not enough 😂", "rating": 7, "why": "Clear David-vs-Goliath setup, funny cheating accusations after losing."}
+ {
+  "n": 1,
+  "start": 321.58,
+  "end": 384.28,
+  "hook": "TOGI's $7K Prius vs a $4M Bugatti",
+  "caption": "8 second head start in a Prius... still not enough \ud83d\ude2d",
+  "rating": 8,
+  "why": "David vs Goliath race with a real payoff and his 85 mph reaction"
+ },
+ {
+  "n": 2,
+  "start": 1222.46,
+  "end": 1280.4,
+  "hook": "TOGI tapes a $5M Bugatti back together",
+  "caption": "Bugatti falling apart mid race + 522 days overdue on service \ud83d\udc80",
+  "rating": 8,
+  "why": "absurd: taping a Bugatti, then the 522-day service warning"
+ },
+ {
+  "n": 3,
+  "start": 916.69,
+  "end": 956.33,
+  "hook": "TOGI after flooring a Tesla Plaid",
+  "caption": "Why does a Tesla need to be faster than a Bugatti \ud83d\ude02",
+  "rating": 8,
+  "why": "hot-take rant, funny and quotable"
+ },
+ {
+  "n": 4,
+  "start": 1626.56,
+  "end": 1661.44,
+  "hook": "TOGI's best car pick? A $4K Prius",
+  "caption": "$10 million of cars and he picks the Prius \ud83c\udfc6",
+  "rating": 7,
+  "why": "unexpected verdict with real numbers"
+ }
 ]

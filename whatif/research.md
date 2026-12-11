@@ -1,0 +1,93 @@
+# Top what-if Shorts (views)
+
+- 38,779,952 | Vsauce | 631 s | Is Earth Actually Flat?
+- 24,601,172 | InfuseMed | 261 s | Fetal Development 3D Animation | InfuseMed Medical Animation
+- 23,146,272 | MrBeast 2 | 827 s | I Responded To My Biggest Haters
+- 20,950,163 | 3D Print Guy | 132 s | Imposter Origins |  Among Us hyper-realistic horror 3D animation: Part 2
+- 19,366,833 | Kurzgesagt – In a Nutshell | 735 s | What If You Fall into a Black Hole?
+- 17,865,472 | It's AumSum Time | 329 s | What If the Sun Collapsed into a Black Hole? + more videos | #aumsum #kids #science #children
+- 15,964,265 | AumSum's Science | 222 s | What if Jupiter Stole Earth's Water and Air? + more videos | #aumsum #kids #education #whatif
+- 13,841,074 | Jordan Matter | 1845 s | BOYS vs GIRLS Last To Leave Trampoline Park
+- 13,791,612 | What If | 295 s | What If You Fell Into a Black Hole and Time FROZE?
+- 13,515,333 | It's AumSum Time | 208 s | What if Earth became Bigger than Sun? + more videos | #aumsum #kids #science #education #whatif
+- 10,593,034 | Dr. Paulien Moyaert | 48 s | Menstrual Cycle Basics | 3D animation (1/2)
+- 9,587,039 | SkyeWei | 265 s | [Animation] I’ll Start Tomorrow...
+- 9,087,045 | Guardian News | 34 s | Nasa releases audio of what a black hole 'sounds' like
+- 9,050,408 | Peekaboo Kidz | 334 s | What If Earth Was Flat? | Flat Earth | The Dr Binocs Show | Peekaboo Kidz
+- 8,992,965 | What If | 432 s | What If Earth Got Sucked Into a Black Hole?
+- 8,550,114 | VR Planet | 139 s | 360° VR video || BLACK HOLE
+- 8,246,077 | SilverWilliam | 259 s | HELP Sprunki Mr Sun Jevin and Mr Fun Computer | Incredibox Sprunki Animation #Sprunki #incredibox
+- 7,633,729 | What If | 635 s | How Earth Evolved Through 4.5 Billion Years of Disasters
+- 7,200,123 | SolarBalls | 85 s | Why is there ONLY life on Earth?
+- 6,742,667 | AumSum's Science | 244 s | What if Earth was made of Plastic? + more videos | #aumsum #kids #children #education #whatif
+- 6,129,553 | What If | 408 s | What If Jupiter SWALLOWED Earth?
+- 5,676,852 | Shutter Authority | 203 s | What if the Moon Crashed into the Earth - Part 2  - NO AI
+- 5,424,615 | What If | 556 s | What If the Earth Was Actually Flat? (Extended)
+- 5,400,909 | Nate Ziller | 71 s | AI Animation
+- 5,144,413 | Awesome3D | 67 s | "Class Clown" | Blender Animation
+- 5,047,622 | Finn Tran | 61 s | Chess Battle Animation
+- 5,029,178 | DOOTNATOO | 132 s | Skeletal Shenanigans | Full 3D Animation
+- 4,937,900 | Stargaze | 607 s | What If a Black Hole Entered Our Solar System? (Simulation)
+- 4,557,681 | AumSum's Science | 920 s | What if Saturn became a Black Hole? + more videos | #aumsum #kids #whatif
+- 4,489,182 | Dr. Paulien Moyaert | 81 s | How Fertilization happens | 3D Animation
+- 4,338,098 | Cleo Abram | 1179 s | What If I Fell Into A Black Hole?
+- 4,094,723 | Astrum Earth | 1614 s | This Is What Would Take Over the Earth If Humans Vanished
+- 3,805,906 | InsanePatient2 | 30 s | Do NOT Buy The Black Hole Gargantua on Ebay...
+- 3,735,636 | Bladrix Pixlart | 41 s | If guest locked in // Forsaken Animation
+- 3,734,337 | SCP Realised | 53 s | What Happens When You See SCP-096 In Space? - SCP 3D ANIMATION
+- 3,658,787 | 𝗚𝗿𝗮𝗽𝗵𝘆 | 71 s | [3D Animation] Why Do You Look Like Me? | Sonic Movie 3
+- 3,561,022 | What If | 361 s | What If Earth Was Shaped Like a Donut and Days Lasted Under 3 Hours?
+- 3,424,716 | What If | 1417 s | What If Every Asteroid Hit Earth at Once? (SIMULATION)
+- 3,400,413 | Peekaboo Kidz | 341 s | What if the Earth Had A Twin in Our Solar System? | Two Earths in the Solar System | Dr. Binocs Show
+- 3,377,795 | SolarBalls | 100 s | Replacing the Sun for a BLACK HOLE!?
+- 3,327,811 | What If | 299 s | What If a White Hole and Black Hole Collided?
+- 2,869,473 | Romain Pennes | 267 s | One Earth - Environmental Short Film
+- 2,782,135 | Dan the creator | 630 s | If your shorts get under 1,000 views... do this
+- 2,554,666 | Data Playz | 508 s | From Tiny Black Holes to Giants: Size Comparison 3D  | Data Playz
+- 2,362,118 | It's AumSum Time | 487 s | What if Sun became a Black Hole? | #aumsum #kids #science
+- 2,287,585 | Pavel Ševeček | 228 s | What if a Black Hole flew by Earth?
+- 2,182,169 | What If | 528 s | What If Jupiter Collided With Earth?
+- 2,098,274 | CandyLicious | 43 s | If Aphmau and Ein were related ( Tell me why🎶) || #shorts #aphmau #gachalife #viral #funny #music
+- 2,081,954 | What If Sim and Suit Breach | 458 s | What If Earth Spun Faster and Couldn’t Stop?
+- 2,053,333 | Global Data | 70 s | Ton 618 vs phoenix A Black Hole Size Comparison | 3d Animation Comparison
+- 1,941,960 | It's AumSum Time | 610 s | What if the Earth Disappeared? + more videos | #aumsum #kids #science #education #whatif
+- 1,908,433 | It's AumSum Time | 214 s | What if Earth was as Small as the Moon? + more videos | #aumsum #kids #science #education #whatif
+- 1,865,126 | What If | 1037 s | What If You Spent a Nanosecond in a Black Hole?
+- 1,786,723 | What If | 1332 s | What If Earth Became a Type III Civilization?
+- 1,766,312 | It's AumSum Time | 219 s | What if Earth had as many Moons as Jupiter? + more videos | #aumsum #kids  #education #whatif
+- 1,502,620 | What If | 430 s | What If Earth Dropped to Absolute Zero (-273°C) for 5 Seconds?
+- 1,499,159 | X-GAME 3D | 1132 s | MIRA IS LEAVING HUNTRIX FOREVER?! KPop Demon Hunters Animation
+- 1,485,746 | TrialQuest | 17 s | 3D Animation showing Formation of a Tsunami
+- 1,459,977 | What If | 266 s | What If All Humans Suddenly Disappeared From The Earth?
+- 1,408,843 | D.A | 514 s | If Different Types of Black Holes Were Close to Earth (Simulation)
+- 1,305,467 | It's AumSum Time | 217 s | What if Earth got Bored? + more videos | #aumsum #kids #science #education #whatif
+- 1,303,951 | 「AStickyNote」 | 105 s | What if The Second Coming awakened? - Animator Vs Animation (FANMADE)
+- 1,120,870 | NASA Goddard | 78 s | 360 Video: NASA Simulation Shows a Flight Around a Black Hole
+- 1,110,657 | It's AumSum Time | 69 s | What if Humans painted Earth White? + more videos | #aumsum #kids #science #education #whatif
+- 1,064,834 | What If | 528 s | What If You Traveled Through a Black Hole?
+- 1,055,323 | It's AumSum Time | 1111 s | What if Earth became a Black Hole? + more videos | #aumsum #kids #space
+- 888,350 | X-GAME 3D | 985 s | CURSE of MIRA’S LOST COLORS?! KPop Demon Hunters Animation
+- 704,362 | It's AumSum Time | 476 s | What if Black Hole started Crying? + more videos | #aumsum #kids #whatif
+- 686,614 | AumSum's Science | 137 s | What if Earth and Jupiter Collided? | #aumsum #kids #cartoon #science
+- 661,975 | Grow With Kaz | 601 s | I Made VIRAL  Animation Videos Using Claude Code (FREE Plugin)
+- 614,186 | BrainZap | 513 s | What If 5 Humans Lived Next to a Black Hole for 100 Years?
+- 610,016 | Lupucs | 71 s | Alphys and Undyne's Experiment [Undertale 3D Animation]
+- 598,737 | The Cosmic Witness | 473 s | We Brought 11 Real Black Holes Close to Earth, Smallest to Biggest (Simulation)
+- 514,640 | BlitzOzhnik | 39 s | [BLENDER/HAZBIN HOTEL] UPSIDE DOWN short 3D animation
+- 489,675 | It's AumSum Time | 224 s | What if Earth started Singing? + more videos | #aumsum #kids #science #education #whatif
+- 426,408 | What If | 412 s | What If Earth Were Teleported to the Edge of the Universe?
+- 415,106 | What If | 490 s | What If Jupiter Collided With a Black Hole?
+- 346,150 | Higgsfield AI | 650 s | I Made Viral NEW AI Animation Videos Using Claude (FREE Skill)
+- 341,933 | Jacksons AI | 1520 s | I Made VIRAL 3D Animation Videos Using ONLY Claude AI (FREE Plugin)
+- 330,511 | What If | 445 s | What If Earth Froze Overnight?
+
+# Channels
+
+- What If https://www.youtube.com/channel/UCphTF9wHwhCt-BzIq-s4V-g (73,047,352 views in sample)
+- It's AumSum Time https://www.youtube.com/channel/UCobgOt3poNKlml3Y5TnVU8Q (44,865,433 views in sample)
+- Vsauce https://www.youtube.com/channel/UC6nSFpj9HTCZ5t-N3Rm3-HA (38,779,952 views in sample)
+- AumSum's Science https://www.youtube.com/channel/UC3Qhl_FNeCtsOC46DVdYDsw (27,951,227 views in sample)
+- InfuseMed https://www.youtube.com/channel/UCy8g0wFbXs99Ah4cHQpveUg (24,601,172 views in sample)
+- MrBeast 2 https://www.youtube.com/channel/UC4-79UOlP48-QNGgCko5p2g (23,146,272 views in sample)
+- 3D Print Guy https://www.youtube.com/channel/UCCjskdXEYX9GAxEjlMl81Ig (20,950,163 views in sample)
+- Kurzgesagt – In a Nutshell https://www.youtube.com/channel/UCsXVk37bltHxD1rDPwtNM8Q (19,366,833 views in sample)

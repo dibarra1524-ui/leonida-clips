@@ -1,0 +1,47 @@
+name: whatif research
+on: {workflow_dispatch: {}}
+permissions: {contents: write}
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: whatif}
+      - run: |
+          pip install -q -U yt-dlp
+          mkdir -p whatif
+          python3 - <<'PY'
+          import json, subprocess
+          q = ['ytsearch40:what if you fell into shorts', 'ytsearch40:what if 3d animation shorts', 'ytsearch40:what if the earth shorts', 'ytsearch30:what if black hole shorts']
+          rows, chans = {}, {}
+          for s in q:
+              out = subprocess.run(['yt-dlp', '--flat-playlist', '--print', '%(id)s\t%(view_count)s\t%(duration)s\t%(channel)s\t%(channel_url)s\t%(title)s', s], capture_output=True, text=True, timeout=300).stdout
+              for l in out.splitlines():
+                  p = l.split('\t')
+                  if len(p) < 6: continue
+                  try: v = int(p[1])
+                  except: v = 0
+                  rows[p[0]] = dict(id=p[0], views=v, dur=p[2], channel=p[3], url=p[4], title=p[5])
+                  if p[4]: chans.setdefault(p[4], [p[3], 0]); chans[p[4]][1] += v
+          top_ch = sorted(chans.items(), key=lambda x: -x[1][1])[:8]
+          for url, (name, _) in top_ch:
+              out = subprocess.run(['yt-dlp', '--flat-playlist', '--playlist-end', '60', '--print', '%(id)s\t%(view_count)s\t%(duration)s\t%(title)s', url.rstrip('/') + '/shorts'], capture_output=True, text=True, timeout=300).stdout
+              for l in out.splitlines():
+                  p = l.split('\t')
+                  if len(p) < 4: continue
+                  try: v = int(p[1])
+                  except: v = 0
+                  rows[p[0]] = dict(id=p[0], views=v, dur=p[2], channel=name, url=url, title=p[3])
+          best = sorted(rows.values(), key=lambda r: -r['views'])
+          json.dump(best, open('whatif/research.json', 'w'), indent=1)
+          with open('whatif/research.md', 'w') as f:
+              f.write('# Top what-if Shorts (views)\n\n')
+              for r in best[:80]:
+                  f.write('- %s | %s | %s s | %s\n' % (format(r['views'], ','), r['channel'], r['dur'], r['title']))
+              f.write('\n# Channels\n\n' + '\n'.join('- %s %s (%s views in sample)' % (n, u, format(v, ',')) for u, (n, v) in top_ch))
+          PY
+      - run: |
+          git config user.name "leonida-bot"; git config user.email "actions@users.noreply.github.com"
+          git add whatif; git commit -qm "What-if research" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin main && break; sleep 5; done

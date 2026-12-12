@@ -21,3 +21,11 @@ Automated GTA VI clip page: Instagram/TikTok @leonidareplay.gg, YouTube "Leonida
 ## Daily log
 Every scheduled run appends ONE line to LOG.md: `- <UTC time> | <task> | <what happened / what failed>`.
 Read the last 20 lines of LOG.md at the start of a run to see what other runs did.
+
+## TOGI covers (since 12/11, required for every TOGI post)
+- Before posting a TOGI clip, make its cover: `python3 togi/cover.py <section mp4> "<hook>" togi/out/<id>_<n>_cover.jpg`
+  (needs `pip install rembg onnxruntime opencv-python-headless pillow`; it finds TOGI's face, cuts him out, puts the hook in big Anton text).
+  Look at the JPEG. It must show TOGI's face and the hook. Commit + push it before posting.
+- Instagram create_video_post: pass `cover_url` = the raw GitHub URL of that JPEG (not thumb_offset). Never post TOGI with the default first-frame cover.
+- If cover.py prints "face of anyone" or "no face", pick a different clip or skip posting this run.
+- Covers for oeQ18oV-jlM_1..4 already exist in togi/out/.

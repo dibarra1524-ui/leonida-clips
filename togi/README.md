@@ -17,3 +17,6 @@ YouTube blocks cloud servers, so downloading happens on David's Windows PC.
 Rules: no gambling/casino/betting segments, no drug how-to or medical advice, nothing sexual, no slurs.
 Pay: TOGI's own program (Discord #become-a-clipper): trial at 1M total views, main team at 5M.
 Needs `pip install "opencv-python-headless<5" numpy`.
+
+## Covers
+Every post gets a cover from `togi/cover.py` (TOGI face match via SFace + rembg cutout + Anton hook). Instagram gets it as cover_url. See CLAUDE.md "TOGI covers".

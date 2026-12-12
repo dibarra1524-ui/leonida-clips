@@ -18,5 +18,14 @@ Rules: no gambling/casino/betting segments, no drug how-to or medical advice, no
 Pay: TOGI's own program (Discord #become-a-clipper): trial at 1M total views, main team at 5M.
 Needs `pip install "opencv-python-headless<5" numpy`.
 
-## Covers
-Every post gets a cover from `togi/cover.py` (TOGI face match via SFace + rembg cutout + Anton hook). Instagram gets it as cover_url. See CLAUDE.md "TOGI covers".
+## Covers (required for every post)
+After rendering <id>_<n>, make its cover:
+`pip install --break-system-packages -q rembg onnxruntime pillow` then
+`python3 togi/cover.py <staged section mp4> "<hook>" togi/out/<id>_<n>_cover.jpg`
+It finds TOGI's face (SFace match to togi/assets/togi_ref.npy), cuts him out and puts the hook in big Anton text.
+Read the JPEG: TOGI's face big and clear, hook readable. If it prints "face of anyone" or "no face", mark the pick skip (no TOGI face).
+Commit it with the clip. On Instagram create_video_post pass `cover_url` = raw URL of the cover (never the default first frame).
+
+## YouTube limit
+Windsor's free plan allows 1 YouTube upload per day (resets midnight Pacific). Upload to YouTube only for the first post of the
+Pacific day; later posts go to Instagram only (record "youtube_video_id": null). Don't retry after a limit error.

@@ -1,0 +1,39 @@
+{
+ "id": "HardGoodOwlPastaThat-wHyr-UGLUbWZ6LhG",
+ "streamer": "nyanners",
+ "login": "nyanners",
+ "title": "check jasons phone",
+ "views": 384,
+ "created_at": "2026-12-13T02:23:21Z",
+ "duration": 51.7,
+ "clip_url": "https://www.twitch.tv/nyanners/clip/HardGoodOwlPastaThat-wHyr-UGLUbWZ6LhG",
+ "platform": "twitch",
+ "credit": "twitch.tv/nyanners",
+ "layout": "full",
+ "transcript": "Why don't we check right now? If we check Jason's cell phone pictures, how many upscrews will he be? Why don't we check right now? Why don't we check right now? Huh? Why don't we check right now? See how many quote unquote upscrew pictures there are, okay? Okay, one. There was one. There was just one. Just one. Just one.",
+ "score": 15.2,
+ "campaign": null,
+ "genes": {
+  "max_len": 60,
+  "trim": "smart",
+  "cap_size": 84,
+  "cap_pos": "mid",
+  "hook_style": "streamer",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "runon",
+  "punch": "on",
+  "freeze": "on",
+  "progress": "on"
+ },
+ "kept": 53.87,
+ "action": 0.694,
+ "action_parts": {
+  "audio": 1.0,
+  "motion": 0.29,
+  "talk": 0.63,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-13T15:57:13Z",
+ "hot": false
+}

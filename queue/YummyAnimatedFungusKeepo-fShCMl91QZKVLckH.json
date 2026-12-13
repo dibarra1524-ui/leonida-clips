@@ -1,0 +1,39 @@
+{
+ "id": "YummyAnimatedFungusKeepo-fShCMl91QZKVLckH",
+ "streamer": "GoddessTota",
+ "login": "goddesstota",
+ "title": "rr",
+ "views": 156,
+ "created_at": "2026-12-13T08:40:57Z",
+ "duration": 30,
+ "clip_url": "https://www.twitch.tv/goddesstota/clip/YummyAnimatedFungusKeepo-fShCMl91QZKVLckH",
+ "platform": "twitch",
+ "credit": "twitch.tv/goddesstota",
+ "layout": "cam",
+ "transcript": "You're a bad boy, you're funny as you live in Muhammad. Are you fucking serious? Damn. Ah, don't belittle it, oh, Mark, Moana. Okay, bitch. You better watch yourself before talking, damn. You take another ban, because when you come home, you don't have a lot of things. You don't have a lot of things. Get the fuck out of here. Ban, is there any ban? We'll ban, hug you, man.",
+ "score": 11.7,
+ "campaign": null,
+ "genes": {
+  "max_len": 60,
+  "trim": "smart",
+  "cap_size": 84,
+  "cap_pos": "mid",
+  "hook_style": "streamer",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "hard",
+  "punch": "off",
+  "freeze": "on",
+  "progress": "on"
+ },
+ "kept": 29.27,
+ "action": 0.51,
+ "action_parts": {
+  "audio": 0.54,
+  "motion": 0.73,
+  "talk": 0.32,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-13T15:57:13Z",
+ "hot": false
+}

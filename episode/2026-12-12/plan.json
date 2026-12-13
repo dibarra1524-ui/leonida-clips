@@ -1,0 +1,164 @@
+{
+ "date": "2026-12-12",
+ "episode": 27,
+ "length_s": 379,
+ "target_s": 900,
+ "clips": [
+  {
+   "id": "CovertCarefulBasenjiBudStar-apRWx12NylFucQm1",
+   "url": "https://www.twitch.tv/vinesauce/clip/CovertCarefulBasenjiBudStar-apRWx12NylFucQm1",
+   "title": "PIGEON DOWN",
+   "streamer": "Vinesauce",
+   "login": "vinesauce",
+   "views": 1129,
+   "vph": 68.5,
+   "duration": 30,
+   "created_at": "2026-12-12T20:53:23Z",
+   "label": "PIGEON DOWN",
+   "start": 0.0
+  },
+  {
+   "id": "RespectfulNastyAppleSoonerLater-QapJEjCUzM7tMVPu",
+   "url": "https://www.twitch.tv/yourragegaming/clip/RespectfulNastyAppleSoonerLater-QapJEjCUzM7tMVPu",
+   "title": "BRO WTF",
+   "streamer": "yourragegaming",
+   "login": "yourragegaming",
+   "views": 1581,
+   "vph": 29.2,
+   "duration": 60,
+   "created_at": "2026-12-12T03:24:05Z",
+   "label": "BRO WTF",
+   "start": 30.1
+  },
+  {
+   "id": "FaintIncredulousArugulaKappa-wklHXHRWLrVPKEF1",
+   "url": "https://www.twitch.tv/emiru/clip/FaintIncredulousArugulaKappa-wklHXHRWLrVPKEF1",
+   "title": "participate?",
+   "streamer": "Emiru",
+   "login": "emiru",
+   "views": 387,
+   "vph": 24.9,
+   "duration": 60,
+   "created_at": "2026-12-12T21:22:39Z",
+   "label": "Participate?",
+   "start": 90.2
+  },
+  {
+   "id": "TameDistinctLEDMcaT-MItrjkwkQhR5PAQH",
+   "url": "https://www.twitch.tv/emiru/clip/TameDistinctLEDMcaT-MItrjkwkQhR5PAQH",
+   "title": "helping a lady",
+   "streamer": "Emiru",
+   "login": "emiru",
+   "views": 316,
+   "vph": 20.1,
+   "duration": 60,
+   "created_at": "2026-12-12T21:18:00Z",
+   "label": "Helping a lady",
+   "start": 150.3
+  },
+  {
+   "id": "CautiousBlindingPeppermintJonCarnage-CKGqDi3sfU6vQ82E",
+   "url": "https://www.twitch.tv/vinesauce/clip/CautiousBlindingPeppermintJonCarnage-CKGqDi3sfU6vQ82E",
+   "title": "Jason BLASTED",
+   "streamer": "Vinesauce",
+   "login": "vinesauce",
+   "views": 343,
+   "vph": 17.2,
+   "duration": 30,
+   "created_at": "2026-12-12T19:06:24Z",
+   "label": "Jason BLASTED",
+   "start": 210.4
+  },
+  {
+   "id": "SaltyEmpathicCarrotWholeWheat-Tup6XhyRibtp9r2Q",
+   "url": "https://www.twitch.tv/vinesauce/clip/SaltyEmpathicCarrotWholeWheat-Tup6XhyRibtp9r2Q",
+   "title": "call amberlamps",
+   "streamer": "Vinesauce",
+   "login": "vinesauce",
+   "views": 237,
+   "vph": 12.5,
+   "duration": 30,
+   "created_at": "2026-12-12T19:36:10Z",
+   "label": "Call amberlamps",
+   "start": 240.5
+  },
+  {
+   "id": "FaithfulBoldOwlHeyGirl-hbw78yoGZo6DBtQP",
+   "url": "https://www.twitch.tv/emiru/clip/FaithfulBoldOwlHeyGirl-hbw78yoGZo6DBtQP",
+   "title": "hobbies",
+   "streamer": "Emiru",
+   "login": "emiru",
+   "views": 178,
+   "vph": 11.5,
+   "duration": 60,
+   "created_at": "2026-12-12T21:25:43Z",
+   "label": "Hobbies",
+   "start": 270.6
+  },
+  {
+   "id": "AdorableDeadAubergineKappa-lPqURamdH594SO-O",
+   "url": "https://www.twitch.tv/vinesauce/clip/AdorableDeadAubergineKappa-lPqURamdH594SO-O",
+   "title": "he actually got it this time",
+   "streamer": "Vinesauce",
+   "login": "vinesauce",
+   "views": 175,
+   "vph": 9.1,
+   "duration": 30,
+   "created_at": "2026-12-12T19:29:22Z",
+   "label": "He actually got it this time",
+   "start": 330.7
+  },
+  {
+   "id": "EagerAgileRabbitGingerPower-PQSfernAT7a66IVg",
+   "url": "https://www.twitch.tv/vinesauce/clip/EagerAgileRabbitGingerPower-PQSfernAT7a66IVg",
+   "title": "Scooter Revenge",
+   "streamer": "Vinesauce",
+   "login": "vinesauce",
+   "views": 580,
+   "vph": 30.1,
+   "duration": 17.7,
+   "created_at": "2026-12-12T19:26:12Z",
+   "label": "Scooter Revenge",
+   "start": 360.8
+  }
+ ],
+ "thumbnails": [
+  {
+   "file": "episode/2026-12-12/thumb_A.jpg",
+   "base": "episode/2026-12-12/base_A.jpg",
+   "spot": [
+    0.417,
+    0.644
+   ],
+   "mark": "arrow",
+   "text": "NO WAY",
+   "from_clip": "CovertCarefulBasenjiBudStar-apRWx12NylFucQm1"
+  },
+  {
+   "file": "episode/2026-12-12/thumb_B.jpg",
+   "base": "episode/2026-12-12/base_B.jpg",
+   "spot": [
+    0.348,
+    0.515
+   ],
+   "mark": "arrow",
+   "text": "SENT FLYING",
+   "from_clip": "EagerAgileRabbitGingerPower-PQSfernAT7a66IVg"
+  },
+  {
+   "file": "episode/2026-12-12/thumb_C.jpg",
+   "base": "episode/2026-12-12/base_C.jpg",
+   "spot": [
+    0.229,
+    0.185
+   ],
+   "mark": "circle",
+   "text": "#1",
+   "from_clip": "RespectfulNastyAppleSoonerLater-QapJEjCUzM7tMVPu"
+  }
+ ],
+ "screened_out": [],
+ "default_title": "GTA 6 Best Clips of the Day #27",
+ "release": "ep-2026-12-12",
+ "built_at": "2026-12-13T05:17:04Z"
+}

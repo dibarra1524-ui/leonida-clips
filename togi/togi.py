@@ -10,7 +10,7 @@ burn word-by-word captions from the transcript and the hook for the first 3 s.
   python3 togi/render.py index                              # -> picks/index.json (read by the PC downloader)
   python3 togi/render.py render SECTION.mp4 VIDEO_ID N      # -> out/<id>_<n>.mp4 + .json
 """
-import argparse, glob, json, os, subprocess, tempfile
+import argparse, glob, json, os, subprocess, sys, tempfile
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 W, H = 1080, 1920
@@ -109,7 +109,7 @@ def captions_ass(words, hook, path, cap_y):
              "Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, "
              "MarginR, MarginV, Encoding",
              "Style: Cap,%s,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,3,5,60,60,0,1" % FONT,
-             "Style: Hook,%s,66,&H00000000,&H00000000,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,3,18,0,5,70,70,0,1" % FONT,
+             "Style: Hook,Anton,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,8,4,5,50,50,0,1",
              "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
     chunks, cur = [], []
     for w in words:
@@ -141,12 +141,21 @@ def captions_ass(words, hook, path, cap_y):
             else:
                 cur_l = (cur_l + ' ' + w).strip()
         hl.append(cur_l)
-        lines.append("Dialogue: 1,%s,%s,Hook,,0,0,0,,{\\pos(%d,%d)}%s" % (ass_time(0), ass_time(3.2), W // 2, 330,
-                                                                          '\\N'.join(esc(l) for l in hl[:3])))
+        hot = lambda w: 'TOGI' in w.upper() or any(c.isdigit() or c == '$' for c in w)
+        txt = '\\N'.join(' '.join(('{\\c&H00D6FF&}%s{\\c&HFFFFFF&}' % esc(w.upper())) if hot(w) else esc(w.upper())
+                                for w in l.split()) for l in hl[:3])
+        # title stays on for the whole clip (how TOGI's own page and the top clip pages do it)
+        lines.append("Dialogue: 1,%s,%s,Hook,,0,0,0,,{\\pos(%d,%d)}%s" % (ass_time(0), ass_time(HOOK_SECONDS), W // 2, 300, txt))
     open(path, 'w').write('\n'.join(lines) + '\n')
 
 
-def render(src, words, hook, dst):
+HOOK_SECONDS = 600
+SPEED = 1.04          # slight speed-up: tighter pacing, and the clip is not a 1:1 copy of the source
+ZOOM = 0.10           # slow push-in over the clip
+INTRO = 0.45          # seconds of the cover frame at the start (hook + TOGI's face in frame 1)
+
+
+def render(src, words, hook, dst, cover=None):
     vw, vh, dur = probe(src)
     mode, fx = face_layout(src, dur)
     tmp = tempfile.mkdtemp()
@@ -161,11 +170,26 @@ def render(src, words, hook, dst):
         vf = ("split[a][b];[a]scale=%d:%d:force_original_aspect_ratio=increase,crop=%d:%d,boxblur=30:3,eq=brightness=-0.18[bg];"
               "[b]scale=%d:-2[fg];[bg][fg]overlay=0:(H-h)/2,setsar=1" % (W, H, W, H, W))
         cap_y = int(H * 0.72)
+    words = [[w, round(s / SPEED, 2), round(e / SPEED, 2)] for w, s, e in words]
     captions_ass(words, hook, ass, cap_y)
-    vf += ",subtitles='%s',format=yuv420p" % ass
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-filter_complex', '[0:v]' + vf + '[v]', '-map', '[v]',
-                    '-map', '0:a?', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-r', '30',
-                    '-c:a', 'aac', '-b:a', '160k', '-ar', '44100', '-movflags', '+faststart', dst], check=True)
+    d = dur / SPEED
+    fonts = os.path.join(ROOT, 'assets')
+    vf += (",setpts=PTS/%.3f,scale=w='%d*(1+%.3f*t/%.2f)':h=-2:eval=frame,crop=%d:%d,"
+           "eq=contrast=1.07:saturation=1.18,unsharp=5:5:0.6,subtitles='%s':fontsdir='%s',format=yuv420p,fps=30"
+           % (SPEED, W, ZOOM, d, W, H, ass, fonts))
+    body = os.path.join(tmp, 'body.mp4') if cover else dst
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-filter_complex',
+                    '[0:v]' + vf + '[v];[0:a]atempo=%.3f[a]' % SPEED, '-map', '[v]', '-map', '[a]',
+                    '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-r', '30',
+                    '-c:a', 'aac', '-b:a', '160k', '-ar', '44100', '-movflags', '+faststart', body], check=True)
+    if cover:
+        # open on the cover (TOGI's face + the hook) for a split second, then straight into the clip
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-t', str(INTRO), '-i', cover, '-i', body,
+                        '-filter_complex',
+                        '[0:v]scale=%d:%d,setsar=1,fps=30,format=yuv420p[c];[1:v]setsar=1[b];'
+                        'anullsrc=r=44100:cl=stereo,atrim=0:%s[s];[c][s][b][1:a]concat=n=2:v=1:a=1[v][a]' % (W, H, INTRO),
+                        '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20',
+                        '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', dst], check=True)
     return mode
 
 
@@ -221,7 +245,16 @@ def render_section(section, vid, n):
     p = next(x for x in load(os.path.join(ROOT, 'picks', vid + '.json'), []) if x['n'] == n)
     out = os.path.join(ROOT, 'out', '%s_%d.mp4' % (vid, n))
     os.makedirs(os.path.dirname(out), exist_ok=True)
-    mode = render(section, words_between(tr, p['start'], p['end']), p.get('hook', ''), out)
+    cover = out[:-4] + '_cover.jpg'
+    if not os.path.exists(cover):
+        try:
+            sys.path.insert(0, ROOT)
+            import cover as cv
+            cv.make(section, p.get('hook', ''), cover)
+        except Exception as e:  # cover is a bonus; the clip still renders
+            print('cover failed:', e)
+    mode = render(section, words_between(tr, p['start'], p['end']), p.get('hook', ''), out,
+                  cover if os.path.exists(cover) else None)
     json.dump(dict(p, video=vid, title=tr.get('title'), source=tr.get('url'), layout=mode,
                    file='togi/out/' + os.path.basename(out)), open(out[:-4] + '.json', 'w'), indent=1)
     print('rendered', out, mode)

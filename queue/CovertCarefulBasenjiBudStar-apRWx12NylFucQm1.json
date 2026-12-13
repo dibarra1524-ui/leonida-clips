@@ -1,0 +1,39 @@
+{
+ "id": "CovertCarefulBasenjiBudStar-apRWx12NylFucQm1",
+ "streamer": "Vinesauce",
+ "login": "vinesauce",
+ "title": "PIGEON DOWN",
+ "views": 832,
+ "created_at": "2026-12-12T20:53:23Z",
+ "duration": 30,
+ "clip_url": "https://www.twitch.tv/vinesauce/clip/CovertCarefulBasenjiBudStar-apRWx12NylFucQm1",
+ "platform": "twitch",
+ "credit": "twitch.tv/vinesauce",
+ "layout": "cam",
+ "transcript": "Oh, no, hell yeah, good kick Oh, no, oh No",
+ "score": 110.3,
+ "campaign": null,
+ "genes": {
+  "max_len": 60,
+  "trim": "smart",
+  "cap_size": 96,
+  "cap_pos": "mid",
+  "hook_style": "question",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "hard",
+  "punch": "on",
+  "freeze": "on",
+  "progress": "off"
+ },
+ "kept": 18.89,
+ "action": 0.673,
+ "action_parts": {
+  "audio": 0.89,
+  "motion": 1.0,
+  "talk": 0.19,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-13T02:01:12Z",
+ "hot": false
+}

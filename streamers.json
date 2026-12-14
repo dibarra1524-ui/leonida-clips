@@ -69,7 +69,12 @@
   {
    "login": "acie",
    "approved": true,
-   "cam": null
+   "cam": [
+    0.7811,
+    0.546,
+    0.1257,
+    0.1325
+   ]
   },
   {
    "login": "aryssa614",

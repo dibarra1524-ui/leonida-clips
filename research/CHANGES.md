@@ -1,48 +1,45 @@
-# Outliers - week of 2026-12-08
+# Outliers - week of 2026-12-15
 
-75 outliers across 20 channels (28 new, 40 dropped off).
-Winning compilation length (median of outlier compilations): 18:01
+53 outliers across 20 channels (22 new, 44 dropped off).
+Winning compilation length (median of outlier compilations): 17:15
 
 ## New this week
-- 14.1x JoblessGarrett - I Found GTA 6's Sunken Treasure (You Wont Believe This) (97,000 views)
-- 11.6x AFGuidesHD - GTA 6 - Times That Lucia Speaks Spanish (114,000 views)
-- 11.5x AFGuidesHD - GTA 6 - All Relationship Choices in Chapter 1 (Romance vs Anti-Romance) (113,000 views)
-- 7.6x AFGuidesHD - Jason's last words are heartbreaking - Secret Game Over Ending in GTA 6 (75,000 views)
-- 7.5x AFGuidesHD - Jason and Lucia Being A Cute Couple For 50 Minutes in GTA 6 (74,000 views)
-- 6.9x AFGuidesHD - GTA 6 - What happens if Lucia meets Mia dressed like a Chonga (68,000 views)
-- 6.5x Caylus   - I Busted 40 Myths in GTA 6! (2,300,000 views)
-- 6.0x Gameplayrj - GTA 6 gets a massive new update with many changes, here is what was actually fixed (325,000 views)
-- 6.0x Gameplayrj - GTA 6 HIDES A LOT OF THE MAP! (728,000 views)
-- 5.6x Gameplayrj - GTA 6 - I INFILTRATED the airport FROM THE INSIDE and stole a commercial PLANE (307,000 views)
-- 4.5x Gameplayrj - GTA 6 - Causing CHAOS in VICE CITY with the tank and 6 STARS (244,000 views)
-- 4.5x Gameplayrj - GTA ONLINE CHANGED ROCKSTAR'S FUTURE! (540,000 views)
-- 4.5x Sanflix - GTA 6 vs GTA 5 - Cop logic (2,100,000 views)
-- 4.4x AFGuidesHD - GTA 6 - Jason Admires Lucia's Body (43,000 views)
-- 4.2x GameRiot - GTA 6 - Revisiting Story Locations After the Ending (102,000 views)
-- 4.1x Shirrako - GTA 6 - Trapped in the Backrooms (403,000 views)
-- 4.0x AFGuidesHD - GTA 6 - Lucia Shaves Nate and Tells Jason About It (39,000 views)
-- 4.0x AFGuidesHD - GTA 6 - Dialogue You Missed or Forgot About 100 Hours Into The Game (39,000 views)
-- 3.9x Shirrako - GTA 6 - Lucia Gets Kidnapped by Cannibals (Bad Ending) (382,000 views)
-- 3.9x AFGuidesHD - 30+ Jason and Lucia Conversations in GTA 6 (38,000 views)
-- 3.6x TGG - GTA 6: 30 Hidden Gameplay Mechanics I Wish I Knew Sooner (1,700,000 views)
-- 3.4x ProGamingStudio ツ - GTA 6 CRAZY NPC FIGHTS 🔥 Fails & Funny Moments (60,000 views)
-- 3.4x ProGamingStudio ツ - GTA 6 Funny & Brutal Npc Interactions, Fights - Ragdoll Moments #2 (59,000 views)
-- 3.4x Shirrako - GTA 6 - Jason Discovers Lucia Is Actually a Clone (335,000 views)
-- 3.3x TmarTn2 - Reacting to All GTA 6 Endings (Good, Bad and Worst) (895,000 views)
+- 25.6x AFGuidesHD - Manni L Perez (Lucia) Wins Best Performance for GTA 6 (731,000 views)
+- 7.2x AFGuidesHD - GTA 6 Wins Game of the Year - The Game Awards 2026 (206,000 views)
+- 7.0x King Crane - Becoming GRINCH In GTA 5 (234,000 views)
+- 6.8x AFGuidesHD - GTA 6 - Lucia Heartbroken at Jason Cheating in Club Scene (193,000 views)
+- 5.7x Onespot Gaming - GTA 6 DUMP VS GTA 5 DUMP (ARE THEY SAME?) (793,000 views)
+- 5.3x King Crane - What LEFT This GIANT BONE in GTA 5?! (176,000 views)
+- 5.3x AFGuidesHD - Cartel Bank Heist PERFECT RUN (Save Nicole, Clean Getaway & $10,000,000) GTA 6 | Grand Theft Auto VI (152,000 views)
+- 5.1x ProGamingStudio ツ - GTA 6 FUNNY/BRUTAL FIGHTS 🤣 (GTA 6 Npc Interactions, Hilarious Details) #2 (81,000 views)
+- 4.6x Onespot Gaming - GTA 6 MILITARY BASE VS GTA 5 FORT ZANCUDO (641,000 views)
+- 4.5x GTA Series Videos - GTA 6 Mission #63 - The Cartel Heist Perfect Run Guide (Chapter 3) [Full Walkthrough - PS5 4K] (107,000 views)
+- 4.4x Onespot Gaming - GTA 6 BIG JET VS GTA 5 BIG JET (WHICH IS BEST PLANE?) (608,000 views)
+- 4.4x Sanflix - Rockstar's attention to details in GTA 6 (1,500,000 views)
+- 3.8x ProGamingStudio ツ - GTA 6 FUNNY & BRUTAL FIGHTS 🤣 (GTA 6 Npc Reactions, Hilarious Details) (60,000 views)
+- 3.8x Onespot Gaming - GTA 6 LAZER JET VS GTA 5 LAZER JET (WHICH IS BEST JET?) (529,000 views)
+- 3.7x AFGuidesHD - GTA 6 - Jason and Lucia Argue About Being Bad Parents (Lowest Buckme Savings) (106,000 views)
+- 3.5x Sanflix - GTA memes to watch before GTA 6 (1,200,000 views)
+- 3.5x JoblessGarrett - Why You NEED To Return To Jason's First House in GTA 6 (Secret Ending) (27,000 views)
+- 3.3x King Crane - CHOP AFTER GTA 6 In GTA 5 (112,000 views)
+- 3.2x Sanflix - GTA 5 Enhanced vs Legacy - Graphics comparison (1,100,000 views)
+- 3.1x ProGamingStudio ツ - GTA 6 FUNNY/BRUTAL FIGHTS 🤣 (GTA 6 Npc Interactions, Hilarious Details) #3 (50,000 views)
+- 3.1x Onespot Gaming - GTA 6 vs GTA 5 : Ultimate Comparison (NEW DETAILS No Spoilers) (431,000 views)
+- 3.1x AFGuidesHD - The GTA 6 Awards - Every Award GTA 6 Won at The Game Awards 2026 (88,000 views)
 
 ## Dropped off
-- AFGuidesHD - GTA 6 - Alpha Male Approaches Lucia On The Beach
-- Sirloin - GTA 6 - Full Game Walkthrough (100%) No Commentary
-- Gameplayrj - Did the Xbox Series S manage to run GTA 6? #gta6 #xbox
-- Gameplayrj - GTA 6 É TÃO IMERSIVO QUE PARECE VIDA REAL! #gta6 #gta #davyjones
-- AFGuidesHD - GTA 6 - Jason Asks Lucia To Insult Him In Spanish
-- Onespot Gaming - GTA 6 VS GTA 5 (DETAILS AND PHYSICS ULRIMATE COMPARISON)
-- Sirloin - Don't steal a Tesla in GTA 6, you will regret it...
-- GameRiot - GTA 6 - Travelling Back to Vice City (Kent Paul)
-- TGG - GTA 6: Everything You NEED To Know
-- Gameplayrj - GTA 6 PERFORMS A MIRACLE AT 30 FPS 😱 #davyjones #gta6
-- AFGuidesHD - GTA 6 - Lucia Apologises To Jason For Mistreating Him
-- AFGuidesHD - GTA 6 - All Romance Scenes (Jason and Lucia Max Level Relationship)
-- GTA Series Videos - GTA 6 Mission #20 - Tourist Trap (Chapter 1) [Full Walkthrough - PS5 4K]
-- AFGuidesHD - All Endings in GTA 6 | GTA 6 All Endings
-- AFGuidesHD - GTA 6 - Lucia Practices Pole Dancing (Max Level Vice City Romance Scene)
+- Caylus   - gta in real life..
+- GTA Series Videos - Grand Theft Auto by Balenciaga #shorts
+- ProGamingStudio ツ - SPIDERMAN CRAZY JUMPS/FALLS (GTA 5 Spider-Man Gameplay & Best Fails)
+- GTA Series Videos - GTA 6 New Clips Are Insane! #shorts
+- AFGuidesHD - GTA 6 - Times That Lucia Speaks Spanish
+- AFGuidesHD - GTA 6 - All Relationship Choices in Chapter 1 (Romance vs Anti-Romance)
+- GTA Series Videos - How the Gooch Stole Christmas in GTA Online #shorts
+- ProGamingStudio ツ - SPIDERMAN CRAZY JUMPS/FALLS Compilation (GTA 5 Spider-Man Gameplay & Best Fails)
+- Onespot Gaming - GTA 6 VS GTA 4 (CAR PHYSICS COMPARISON)
+- King Crane - What LEFT This GIANT LOGO in GTA 5?!
+- ProGamingStudio ツ - SPIDERMAN CRAZY JUMPS/FALLS (GTA 5 Spider-Man Gameplay Best Fails)
+- GameRiot - NEW GTA 6 Gameplay (In Game Phone Camera)
+- AFGuidesHD - Jason's last words are heartbreaking - Secret Game Over Ending in GTA 6
+- Gameplayrj - THIS DISAPPOINTED ME IN GTA 6!
+- AFGuidesHD - Jason and Lucia Being A Cute Couple For 50 Minutes in GTA 6

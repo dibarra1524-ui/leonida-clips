@@ -14,7 +14,12 @@
   {
    "login": "peter",
    "approved": true,
-   "cam": null
+   "cam": [
+    0.7973,
+    0.6935,
+    0.1611,
+    0.1698
+   ]
   },
   {
    "login": "alyska",

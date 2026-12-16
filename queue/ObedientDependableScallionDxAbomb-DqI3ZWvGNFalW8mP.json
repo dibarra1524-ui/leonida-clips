@@ -1,0 +1,39 @@
+{
+ "id": "ObedientDependableScallionDxAbomb-DqI3ZWvGNFalW8mP",
+ "streamer": "Aryssa614",
+ "login": "aryssa614",
+ "title": "is that a bug on the wall?????",
+ "views": 223,
+ "created_at": "2026-12-15T19:04:25Z",
+ "duration": 21.8,
+ "clip_url": "https://www.twitch.tv/aryssa614/clip/ObedientDependableScallionDxAbomb-DqI3ZWvGNFalW8mP",
+ "platform": "twitch",
+ "credit": "twitch.tv/aryssa614",
+ "layout": "cam",
+ "transcript": "Oh, I bug on the wall. Oh, no, it's blood. Oh, thank God. Okay. I thought I was a bug on the wall. Okay, it's blood. Okay. Oh, Oh, I, I felt sick. I thought it was the bug.",
+ "score": 24.9,
+ "campaign": null,
+ "genes": {
+  "max_len": 60,
+  "trim": "none",
+  "cap_size": 72,
+  "cap_pos": "mid",
+  "hook_style": "reaction",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "runon",
+  "punch": "on",
+  "freeze": "on",
+  "progress": "off"
+ },
+ "kept": 23.92,
+ "action": 0.477,
+ "action_parts": {
+  "audio": 0.77,
+  "motion": 0.37,
+  "talk": 0.22,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-16T02:18:07Z",
+ "hot": false
+}

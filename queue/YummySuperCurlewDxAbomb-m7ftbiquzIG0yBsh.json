@@ -1,0 +1,39 @@
+{
+ "id": "YummySuperCurlewDxAbomb-m7ftbiquzIG0yBsh",
+ "streamer": "Tminnzy",
+ "login": "tminnzy",
+ "title": "WE'RE FINALLY FREE!! JASON & LUCIA MADE IT \ud83e\udd79\u2764\ufe0f",
+ "views": 9747,
+ "created_at": "2026-12-15T03:12:31Z",
+ "duration": 57.7,
+ "clip_url": "https://www.twitch.tv/tminnzy/clip/YummySuperCurlewDxAbomb-m7ftbiquzIG0yBsh",
+ "platform": "twitch",
+ "credit": "twitch.tv/tminnzy",
+ "layout": "cam",
+ "transcript": "Oh my god, we're skit. We're skit for free. We're free. Oh My god, we free We did it where we did it, right?",
+ "score": 199.8,
+ "campaign": null,
+ "genes": {
+  "max_len": 20,
+  "trim": "none",
+  "cap_size": 72,
+  "cap_pos": "low",
+  "hook_style": "stakes",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "runon",
+  "punch": "off",
+  "freeze": "on",
+  "progress": "on"
+ },
+ "kept": 22.13,
+ "action": 0.678,
+ "action_parts": {
+  "audio": 0.94,
+  "motion": 0.67,
+  "talk": 0.38,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-16T13:31:22Z",
+ "hot": false
+}

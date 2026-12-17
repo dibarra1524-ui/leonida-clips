@@ -1,0 +1,39 @@
+{
+ "id": "NaiveSeductiveChickenCoolCat-zWfB9brzsWYtJWSG",
+ "streamer": "andersonjph",
+ "login": "andersonjph",
+ "title": "housewive weebs",
+ "views": 73,
+ "created_at": "2026-12-16T16:09:28Z",
+ "duration": 30,
+ "clip_url": "https://www.twitch.tv/andersonjph/clip/NaiveSeductiveChickenCoolCat-zWfB9brzsWYtJWSG",
+ "platform": "twitch",
+ "credit": "twitch.tv/andersonjph",
+ "layout": "full",
+ "transcript": "I know like that can't be how it ends. What's gonna happen? Oh my god, you guys we make it our housewife leaves",
+ "score": 1.8,
+ "campaign": null,
+ "genes": {
+  "max_len": 20,
+  "trim": "smart",
+  "cap_size": 96,
+  "cap_pos": "mid",
+  "hook_style": "reaction",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "hard",
+  "punch": "off",
+  "freeze": "off",
+  "progress": "off"
+ },
+ "kept": 16.45,
+ "action": 0.703,
+ "action_parts": {
+  "audio": 0.76,
+  "motion": 1.0,
+  "talk": 0.43,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-17T10:57:07Z",
+ "hot": false
+}

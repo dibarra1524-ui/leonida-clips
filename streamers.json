@@ -34,7 +34,12 @@
   {
    "login": "erobb221",
    "approved": true,
-   "cam": null
+   "cam": [
+    0.7931,
+    0.1921,
+    0.1133,
+    0.1194
+   ]
   },
   {
    "login": "cohhcarnage",

@@ -1,0 +1,39 @@
+{
+ "id": "CuriousIgnorantPuppyJKanStyle-hzhejuttpHvGRYL3",
+ "streamer": "Alyska",
+ "login": "alyska",
+ "title": "Orcas are friends... or not.",
+ "views": 29,
+ "created_at": "2026-12-17T14:08:12Z",
+ "duration": 48.9,
+ "clip_url": "https://www.twitch.tv/alyska/clip/CuriousIgnorantPuppyJKanStyle-hzhejuttpHvGRYL3",
+ "platform": "twitch",
+ "credit": "twitch.tv/alyska",
+ "layout": "cam",
+ "transcript": "Bawale. It's Balwell, right. Sumpa Keitick. Bawale. That's all there.",
+ "score": 1.8,
+ "campaign": null,
+ "genes": {
+  "max_len": 20,
+  "trim": "none",
+  "cap_size": 72,
+  "cap_pos": "mid",
+  "hook_style": "question",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "hard",
+  "punch": "off",
+  "freeze": "off",
+  "progress": "off"
+ },
+ "kept": 21.21,
+ "action": 0.402,
+ "action_parts": {
+  "audio": 0.34,
+  "motion": 0.98,
+  "talk": 0.06,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-17T22:01:42Z",
+ "hot": false
+}

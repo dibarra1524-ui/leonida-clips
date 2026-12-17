@@ -24,7 +24,12 @@
   {
    "login": "alyska",
    "approved": true,
-   "cam": null
+   "cam": [
+    0.7666,
+    0.2011,
+    0.1647,
+    0.1735
+   ]
   },
   {
    "login": "missmikkaa",

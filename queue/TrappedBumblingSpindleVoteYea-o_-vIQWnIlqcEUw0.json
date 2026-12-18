@@ -1,0 +1,39 @@
+{
+ "id": "TrappedBumblingSpindleVoteYea-o_-vIQWnIlqcEUw0",
+ "streamer": "Alyska",
+ "login": "alyska",
+ "title": "What do you mean they dont fly???",
+ "views": 34,
+ "created_at": "2026-12-17T18:51:04Z",
+ "duration": 60,
+ "clip_url": "https://www.twitch.tv/alyska/clip/TrappedBumblingSpindleVoteYea-o_-vIQWnIlqcEUw0",
+ "platform": "twitch",
+ "credit": "twitch.tv/alyska",
+ "layout": "cam",
+ "transcript": "You know, I actually don't know. What about the money? Yeah. What about that? Why are it too? You got fucking kidding me. What have I told you? The dog? The dog? The dog? No, don't get me a bird that flies. What the fuck? Come on. Let's get out of here. What about the dog? The dog?",
+ "score": 0.8,
+ "campaign": null,
+ "genes": {
+  "max_len": 20,
+  "trim": "smart",
+  "cap_size": 84,
+  "cap_pos": "mid",
+  "hook_style": "stakes",
+  "hook_case": "upper",
+  "opener": "cold",
+  "ending": "runon",
+  "punch": "off",
+  "freeze": "on",
+  "progress": "on"
+ },
+ "kept": 25.14,
+ "action": 0.877,
+ "action_parts": {
+  "audio": 0.77,
+  "motion": 1.0,
+  "talk": 0.91,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-18T15:00:38Z",
+ "hot": false
+}

@@ -1,0 +1,39 @@
+{
+ "id": "BoldEvilButterflyDoubleRainbow-S6kjrBU-yTm0v4eT",
+ "streamer": "Peter",
+ "login": "peter",
+ "title": "still chapter 3",
+ "views": 29,
+ "created_at": "2026-12-18T13:43:18Z",
+ "duration": 60,
+ "clip_url": "https://www.twitch.tv/peter/clip/BoldEvilButterflyDoubleRainbow-S6kjrBU-yTm0v4eT",
+ "platform": "twitch",
+ "credit": "twitch.tv/peter",
+ "layout": "cam",
+ "transcript": "Free! God, hippies are just the best. They've got plantains. The dodos rising.",
+ "score": 2.1,
+ "campaign": null,
+ "genes": {
+  "max_len": 30,
+  "trim": "none",
+  "cap_size": 72,
+  "cap_pos": "mid",
+  "hook_style": "reaction",
+  "hook_case": "upper",
+  "opener": "cold",
+  "ending": "runon",
+  "punch": "on",
+  "freeze": "off",
+  "progress": "off"
+ },
+ "kept": 31.22,
+ "action": 0.373,
+ "action_parts": {
+  "audio": 0.15,
+  "motion": 1.0,
+  "talk": 0.18,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-18T20:31:38Z",
+ "hot": false
+}

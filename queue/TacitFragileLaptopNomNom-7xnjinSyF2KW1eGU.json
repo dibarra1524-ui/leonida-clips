@@ -1,0 +1,39 @@
+{
+ "id": "TacitFragileLaptopNomNom-7xnjinSyF2KW1eGU",
+ "streamer": "Aryssa614",
+ "login": "aryssa614",
+ "title": "jumpscared by creepy g uy",
+ "views": 101,
+ "created_at": "2026-12-18T19:23:32Z",
+ "duration": 16.2,
+ "clip_url": "https://www.twitch.tv/aryssa614/clip/TacitFragileLaptopNomNom-7xnjinSyF2KW1eGU",
+ "platform": "twitch",
+ "credit": "twitch.tv/aryssa614",
+ "layout": "cam",
+ "transcript": "Oh my god, I'm out. Oh, that scared me. That's like one of the fucking creepy shit that you see on my haunted images and crap. Oh, no, I'm out of here. Fuck this guy. Fucking creep.",
+ "score": 9.9,
+ "campaign": null,
+ "genes": {
+  "max_len": 45,
+  "trim": "none",
+  "cap_size": 96,
+  "cap_pos": "mid",
+  "hook_style": "streamer",
+  "hook_case": "upper",
+  "opener": "cold",
+  "ending": "hard",
+  "punch": "off",
+  "freeze": "on",
+  "progress": "on"
+ },
+ "kept": 18.35,
+ "action": 0.489,
+ "action_parts": {
+  "audio": 0.26,
+  "motion": 1.0,
+  "talk": 0.39,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-19T01:16:30Z",
+ "hot": false
+}

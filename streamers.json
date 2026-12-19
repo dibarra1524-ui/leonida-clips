@@ -69,7 +69,12 @@
   {
    "login": "adrianachechik_",
    "approved": true,
-   "cam": null
+   "cam": [
+    0,
+    0.3549,
+    0.2338,
+    0.2463
+   ]
   },
   {
    "login": "tray",

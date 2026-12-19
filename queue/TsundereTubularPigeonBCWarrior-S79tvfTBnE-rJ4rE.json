@@ -1,0 +1,39 @@
+{
+ "id": "TsundereTubularPigeonBCWarrior-S79tvfTBnE-rJ4rE",
+ "streamer": "Aryssa614",
+ "login": "aryssa614",
+ "title": "proper horror story youtuber",
+ "views": 73,
+ "created_at": "2026-12-18T19:26:28Z",
+ "duration": 38.6,
+ "clip_url": "https://www.twitch.tv/aryssa614/clip/TsundereTubularPigeonBCWarrior-S79tvfTBnE-rJ4rE",
+ "platform": "twitch",
+ "credit": "twitch.tv/aryssa614",
+ "layout": "cam",
+ "transcript": "Rapiest encounters in Grand Theft Auto 6, first on the list, higher. Today on Island El Point, Lucia found herself on an island with a fire in the middle of the nowhere with a car, a haunted car. The car didn't move, but every time you turned your head, it changed locations by a millimeter. I don't know what the fuck this is, but like we're going to explore.",
+ "score": 3.2,
+ "campaign": null,
+ "genes": {
+  "max_len": 60,
+  "trim": "none",
+  "cap_size": 96,
+  "cap_pos": "mid",
+  "hook_style": "streamer",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "hard",
+  "punch": "off",
+  "freeze": "off",
+  "progress": "off"
+ },
+ "kept": 38.68,
+ "action": 0.721,
+ "action_parts": {
+  "audio": 0.95,
+  "motion": 0.86,
+  "talk": 0.36,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-19T07:52:14Z",
+ "hot": false
+}

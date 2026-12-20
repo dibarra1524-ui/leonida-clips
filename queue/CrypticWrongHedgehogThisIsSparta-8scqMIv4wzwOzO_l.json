@@ -1,0 +1,39 @@
+{
+ "id": "CrypticWrongHedgehogThisIsSparta-8scqMIv4wzwOzO_l",
+ "streamer": "Aryssa614",
+ "login": "aryssa614",
+ "title": "creepy story youtubers be like",
+ "views": 28,
+ "created_at": "2026-12-18T19:25:21Z",
+ "duration": 39.8,
+ "clip_url": "https://www.twitch.tv/aryssa614/clip/CrypticWrongHedgehogThisIsSparta-8scqMIv4wzwOzO_l",
+ "platform": "twitch",
+ "credit": "twitch.tv/aryssa614",
+ "layout": "cam",
+ "transcript": "But then, the scariest encounters caught on camera. First one, Mississippi, USA. He was 1995. And the woman was walking outside, trying to visit her family. But then, she saw in the back, a man. She took a photo. The photo didn't result into good. But she was, there was nothing on the photo. So then she turned around and all took a surprise. There was a cat. Like, that's not the song.",
+ "score": 0.4,
+ "campaign": null,
+ "genes": {
+  "max_len": 45,
+  "trim": "smart",
+  "cap_size": 72,
+  "cap_pos": "mid",
+  "hook_style": "streamer",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "hard",
+  "punch": "off",
+  "freeze": "off",
+  "progress": "on"
+ },
+ "kept": 41.05,
+ "action": 0.406,
+ "action_parts": {
+  "audio": 0.33,
+  "motion": 0.77,
+  "talk": 0.24,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-20T04:55:45Z",
+ "hot": false
+}

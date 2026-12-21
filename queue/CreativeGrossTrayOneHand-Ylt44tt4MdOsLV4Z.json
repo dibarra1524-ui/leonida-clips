@@ -1,0 +1,39 @@
+{
+ "id": "CreativeGrossTrayOneHand-Ylt44tt4MdOsLV4Z",
+ "streamer": "AdrianaChechik_",
+ "login": "adrianachechik_",
+ "title": "DAY 10 CH #3 GTA VI [PS5 Pro]",
+ "views": 462,
+ "created_at": "2026-12-21T06:34:50Z",
+ "duration": 30,
+ "clip_url": "https://www.twitch.tv/adrianachechik_/clip/CreativeGrossTrayOneHand-Ylt44tt4MdOsLV4Z",
+ "platform": "twitch",
+ "credit": "twitch.tv/adrianachechik_",
+ "layout": "cam",
+ "transcript": "Let's go. Don't go down. I'm not done with you. Yeah. Bum, bum, bum, bum, bum, bum. Bum. Yeah. Right here, bitch. Yeah. No job. Motherfucker. Let's go. Bam, bam, bam, bam. Suck my dick, bitch. Yeah. Oh, shit. Wow. This is hard. This is hard.",
+ "score": 17.6,
+ "campaign": null,
+ "genes": {
+  "max_len": 60,
+  "trim": "smart",
+  "cap_size": 72,
+  "cap_pos": "mid",
+  "hook_style": "streamer",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "hard",
+  "punch": "off",
+  "freeze": "off",
+  "progress": "on"
+ },
+ "kept": 27.2,
+ "action": 0.555,
+ "action_parts": {
+  "audio": 0.36,
+  "motion": 1.0,
+  "talk": 0.47,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-21T19:48:56Z",
+ "hot": false
+}

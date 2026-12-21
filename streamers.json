@@ -12,72 +12,47 @@
    ]
   },
   {
-   "login": "peter",
-   "approved": true,
-   "cam": [
-    0.7973,
-    0.6935,
-    0.1611,
-    0.1698
-   ]
-  },
-  {
-   "login": "alyska",
-   "approved": true,
-   "cam": [
-    0.7666,
-    0.2011,
-    0.1647,
-    0.1735
-   ]
-  },
-  {
-   "login": "missmikkaa",
+   "login": "stormfall33",
    "approved": true,
    "cam": null
   },
   {
-   "login": "erobb221",
-   "approved": true,
-   "cam": [
-    0.7931,
-    0.1921,
-    0.1133,
-    0.1194
-   ]
-  },
-  {
-   "login": "cohhcarnage",
+   "login": "chiblee",
    "approved": true,
    "cam": null
   },
   {
-   "login": "andersonjph",
+   "login": "xalisa",
    "approved": true,
    "cam": null
   },
   {
-   "login": "aryssa614",
+   "login": "saiiren",
    "approved": true,
-   "cam": [
-    0.0327,
-    0.353,
-    0.1753,
-    0.1847
-   ]
+   "cam": null
   },
   {
-   "login": "adrianachechik_",
+   "login": "snapscube",
    "approved": true,
-   "cam": [
-    0,
-    0.3549,
-    0.2338,
-    0.2463
-   ]
+   "cam": null
   },
   {
-   "login": "tray",
+   "login": "arckon",
+   "approved": true,
+   "cam": null
+  },
+  {
+   "login": "stokes",
+   "approved": true,
+   "cam": null
+  },
+  {
+   "login": "cashnastygaming",
+   "approved": true,
+   "cam": null
+  },
+  {
+   "login": "sheriffeli",
    "approved": true,
    "cam": null
   },
@@ -146,6 +121,22 @@
    "cam": null
   },
   {
+   "login": "dragonboba_vt",
+   "approved": false,
+   "cam": null
+  },
+  {
+   "login": "jerma985",
+   "approved": false,
+   "cam": [
+    0,
+    0.5691,
+    0.193,
+    0.2033
+   ],
+   "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
+  },
+  {
    "login": "vinesauce",
    "approved": false,
    "cam": [
@@ -154,37 +145,6 @@
     0.124,
     0.1306
    ],
-   "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
-  },
-  {
-   "login": "goddesstota",
-   "approved": false,
-   "cam": [
-    0.7109,
-    0.0364,
-    0.2338,
-    0.2463
-   ]
-  },
-  {
-   "login": "krysttl",
-   "approved": false,
-   "cam": [
-    0.7078,
-    0.5518,
-    0.2922,
-    0.3078
-   ]
-  },
-  {
-   "login": "nyanners",
-   "approved": false,
-   "cam": null
-  },
-  {
-   "login": "ludwig",
-   "approved": false,
-   "cam": null,
    "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
   },
   {
@@ -198,6 +158,16 @@
    ]
   },
   {
+   "login": "aryssa614",
+   "approved": false,
+   "cam": [
+    0.0327,
+    0.353,
+    0.1753,
+    0.1847
+   ]
+  },
+  {
    "login": "acie",
    "approved": false,
    "cam": [
@@ -208,6 +178,58 @@
    ]
   },
   {
+   "login": "ohnepixel",
+   "approved": false,
+   "cam": [
+    0.0366,
+    0.7649,
+    0.2231,
+    0.2351
+   ],
+   "auto": "2026-11-18T22:23:04Z",
+   "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
+  },
+  {
+   "login": "nyanners",
+   "approved": false,
+   "cam": null
+  },
+  {
+   "login": "adrianachechik_",
+   "approved": false,
+   "cam": [
+    0,
+    0.3549,
+    0.2338,
+    0.2463
+   ]
+  },
+  {
+   "login": "alyska",
+   "approved": false,
+   "cam": [
+    0.7666,
+    0.2011,
+    0.1647,
+    0.1735
+   ]
+  },
+  {
+   "login": "dizzykitten",
+   "approved": false,
+   "cam": [
+    0,
+    0.3188,
+    0.2054,
+    0.2164
+   ]
+  },
+  {
+   "login": "andersonjph",
+   "approved": false,
+   "cam": null
+  },
+  {
    "login": "ishowspeed",
    "approved": false,
    "cam": [
@@ -216,6 +238,78 @@
     0.124,
     0.1306
    ],
+   "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
+  },
+  {
+   "login": "nickeh30",
+   "approved": false,
+   "cam": [
+    0,
+    0.2535,
+    0.2515,
+    0.2649
+   ],
+   "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
+  },
+  {
+   "login": "krysttl",
+   "approved": false,
+   "cam": [
+    0.7078,
+    0.5518,
+    0.2922,
+    0.3078
+   ]
+  },
+  {
+   "login": "peter",
+   "approved": false,
+   "cam": [
+    0.7973,
+    0.6935,
+    0.1611,
+    0.1698
+   ]
+  },
+  {
+   "login": "tray",
+   "approved": false,
+   "cam": null
+  },
+  {
+   "login": "missmikkaa",
+   "approved": false,
+   "cam": null
+  },
+  {
+   "login": "erobb221",
+   "approved": false,
+   "cam": [
+    0.7931,
+    0.1921,
+    0.1133,
+    0.1194
+   ]
+  },
+  {
+   "login": "cohhcarnage",
+   "approved": false,
+   "cam": null
+  },
+  {
+   "login": "goddesstota",
+   "approved": false,
+   "cam": [
+    0.7109,
+    0.0364,
+    0.2338,
+    0.2463
+   ]
+  },
+  {
+   "login": "ludwig",
+   "approved": false,
+   "cam": null,
    "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
   },
   {
@@ -235,30 +329,9 @@
    }
   },
   {
-   "login": "nickeh30",
-   "approved": false,
-   "cam": [
-    0,
-    0.2535,
-    0.2515,
-    0.2649
-   ],
-   "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
-  },
-  {
    "login": "sashagrey",
    "approved": false,
    "cam": null
-  },
-  {
-   "login": "dizzykitten",
-   "approved": false,
-   "cam": [
-    0,
-    0.3188,
-    0.2054,
-    0.2164
-   ]
   },
   {
    "login": "hasanabi",
@@ -269,11 +342,6 @@
     0.2249,
     0.2369
    ]
-  },
-  {
-   "login": "dragonboba_vt",
-   "approved": false,
-   "cam": null
   },
   {
    "login": "diegoloveless",
@@ -324,18 +392,6 @@
    }
   },
   {
-   "login": "ohnepixel",
-   "approved": false,
-   "cam": [
-    0.0366,
-    0.7649,
-    0.2231,
-    0.2351
-   ],
-   "auto": "2026-11-18T22:23:04Z",
-   "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
-  },
-  {
    "login": "lilypichu",
    "approved": false,
    "cam": null
@@ -356,11 +412,6 @@
    "approved": false,
    "cam": null,
    "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
-  },
-  {
-   "login": "xalisa",
-   "approved": false,
-   "cam": null
   },
   {
    "login": "avoidingthepuddle",
@@ -393,17 +444,6 @@
     0.7302,
     0.1257,
     0.1325
-   ],
-   "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
-  },
-  {
-   "login": "jerma985",
-   "approved": false,
-   "cam": [
-    0,
-    0.5691,
-    0.193,
-    0.2033
    ],
    "approved_note": "on 12/11: AutoFeed fallback pays for any GTA clip"
   },

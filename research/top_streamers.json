@@ -1,65 +1,65 @@
 {
- "at": "2026-12-15T11:35:36Z",
+ "at": "2026-12-21T22:09:57Z",
  "top": [
   {
    "login": "tminnzy",
    "score": 0.6,
-   "clip_views_7d": 105880,
+   "clip_views_7d": 780104,
    "live_viewers_now": 0
   },
   {
-   "login": "peter",
-   "score": 0.4,
+   "login": "stormfall33",
+   "score": 0.407,
+   "clip_views_7d": 8745,
+   "live_viewers_now": 2989
+  },
+  {
+   "login": "chiblee",
+   "score": 0.36,
+   "clip_views_7d": 12142,
+   "live_viewers_now": 2619
+  },
+  {
+   "login": "xalisa",
+   "score": 0.252,
+   "clip_views_7d": 328171,
+   "live_viewers_now": 0
+  },
+  {
+   "login": "saiiren",
+   "score": 0.152,
+   "clip_views_7d": 692,
+   "live_viewers_now": 1133
+  },
+  {
+   "login": "snapscube",
+   "score": 0.137,
+   "clip_views_7d": 5949,
+   "live_viewers_now": 987
+  },
+  {
+   "login": "arckon",
+   "score": 0.12,
    "clip_views_7d": 0,
-   "live_viewers_now": 3965
+   "live_viewers_now": 899
   },
   {
-   "login": "alyska",
-   "score": 0.282,
-   "clip_views_7d": 49685,
-   "live_viewers_now": 0
+   "login": "stokes",
+   "score": 0.105,
+   "clip_views_7d": 361,
+   "live_viewers_now": 786
   },
   {
-   "login": "missmikkaa",
-   "score": 0.155,
-   "clip_views_7d": 27420,
-   "live_viewers_now": 0
+   "login": "cashnastygaming",
+   "score": 0.098,
+   "clip_views_7d": 1103,
+   "live_viewers_now": 727
   },
   {
-   "login": "erobb221",
-   "score": 0.146,
-   "clip_views_7d": 25712,
-   "live_viewers_now": 0
-  },
-  {
-   "login": "cohhcarnage",
-   "score": 0.136,
-   "clip_views_7d": 23997,
-   "live_viewers_now": 0
-  },
-  {
-   "login": "andersonjph",
-   "score": 0.128,
-   "clip_views_7d": 4158,
-   "live_viewers_now": 1040
-  },
-  {
-   "login": "aryssa614",
-   "score": 0.127,
-   "clip_views_7d": 22389,
-   "live_viewers_now": 0
-  },
-  {
-   "login": "adrianachechik_",
-   "score": 0.104,
-   "clip_views_7d": 18359,
-   "live_viewers_now": 0
-  },
-  {
-   "login": "tray",
-   "score": 0.103,
+   "login": "sheriffeli",
+   "score": 0.086,
    "clip_views_7d": 0,
-   "live_viewers_now": 1023
+   "live_viewers_now": 644
   }
  ]
 }

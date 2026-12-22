@@ -1,0 +1,39 @@
+{
+ "id": "ObeseExquisiteMarrowWoofer-0NlQFXRS3-2garfy",
+ "streamer": "Arckon",
+ "login": "arckon",
+ "title": "EDIT PRINCESS \ud83d\udc80",
+ "views": 172,
+ "created_at": "2026-12-21T22:02:07Z",
+ "duration": 60,
+ "clip_url": "https://www.twitch.tv/arckon/clip/ObeseExquisiteMarrowWoofer-0NlQFXRS3-2garfy",
+ "platform": "twitch",
+ "credit": "twitch.tv/arckon",
+ "layout": "full",
+ "transcript": "Cued like two and then I solo cued like two games when I got home won both games But was super drained from the game. It's so stop playing Paper Christmas movie polar Express",
+ "score": 8.0,
+ "campaign": null,
+ "genes": {
+  "max_len": 45,
+  "trim": "none",
+  "cap_size": 72,
+  "cap_pos": "mid",
+  "hook_style": "question",
+  "hook_case": "upper",
+  "opener": "cold",
+  "ending": "runon",
+  "punch": "off",
+  "freeze": "on",
+  "progress": "on"
+ },
+ "kept": 47.13,
+ "action": 0.496,
+ "action_parts": {
+  "audio": 1.0,
+  "motion": 0.08,
+  "talk": 0.22,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-22T08:51:56Z",
+ "hot": false
+}

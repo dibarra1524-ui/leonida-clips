@@ -34,7 +34,12 @@
   {
    "login": "saiiren",
    "approved": true,
-   "cam": null
+   "cam": [
+    0.6334,
+    0.4739,
+    0.3666,
+    0.3862
+   ]
   },
   {
    "login": "snapscube",

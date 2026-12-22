@@ -1,0 +1,164 @@
+{
+ "date": "2026-12-22",
+ "episode": 28,
+ "length_s": 303,
+ "target_s": 900,
+ "clips": [
+  {
+   "id": "FrailPoliteSnakeTooSpicy-Wm9AIwLkgFRflBiM",
+   "url": "https://www.twitch.tv/stormfall33/clip/FrailPoliteSnakeTooSpicy-Wm9AIwLkgFRflBiM",
+   "title": "Storm out of context",
+   "streamer": "Stormfall33",
+   "login": "stormfall33",
+   "views": 4991,
+   "vph": 133.4,
+   "duration": 8.7,
+   "created_at": "2026-12-22T01:27:06Z",
+   "label": "Storm out of context",
+   "start": 0.0
+  },
+  {
+   "id": "AlluringLivelyDragonfruitCclamChamp-o3rBz2DNt_OCT9V_",
+   "url": "https://www.twitch.tv/arckon/clip/AlluringLivelyDragonfruitCclamChamp-o3rBz2DNt_OCT9V_",
+   "title": "Chat-Reaktion",
+   "streamer": "Arckon",
+   "login": "arckon",
+   "views": 158,
+   "vph": 20.8,
+   "duration": 45,
+   "created_at": "2026-12-22T16:29:49Z",
+   "label": "Chat-Reaktion",
+   "start": 8.8
+  },
+  {
+   "id": "ObeseExquisiteMarrowWoofer-0NlQFXRS3-2garfy",
+   "url": "https://www.twitch.tv/arckon/clip/ObeseExquisiteMarrowWoofer-0NlQFXRS3-2garfy",
+   "title": "EDIT PRINCESS \ud83d\udc80",
+   "streamer": "Arckon",
+   "login": "arckon",
+   "views": 369,
+   "vph": 8.2,
+   "duration": 60,
+   "created_at": "2026-12-21T22:02:07Z",
+   "label": "EDIT PRINCESS",
+   "start": 53.8
+  },
+  {
+   "id": "BitterSourPicklesTF2John-PuyH_kKGLDXEoNiQ",
+   "url": "https://www.twitch.tv/chiblee/clip/BitterSourPicklesTF2John-PuyH_kKGLDXEoNiQ",
+   "title": "Jason you ok?",
+   "streamer": "chiblee",
+   "login": "chiblee",
+   "views": 324,
+   "vph": 7.6,
+   "duration": 25.1,
+   "created_at": "2026-12-21T23:10:13Z",
+   "label": "Jason you ok?",
+   "start": 113.8
+  },
+  {
+   "id": "SaltyTangentialGoblinDatSheffy-NGttZaEj7wp69Vmu",
+   "url": "https://www.twitch.tv/snapscube/clip/SaltyTangentialGoblinDatSheffy-NGttZaEj7wp69Vmu",
+   "title": "RIP bunny",
+   "streamer": "SnapsCube",
+   "login": "snapscube",
+   "views": 240,
+   "vph": 5.9,
+   "duration": 60,
+   "created_at": "2026-12-22T00:02:59Z",
+   "label": "RIP bunny",
+   "start": 138.9
+  },
+  {
+   "id": "RelievedKindBearKlappa-RK-H0p6mzjY_4I5M",
+   "url": "https://www.twitch.tv/arckon/clip/RelievedKindBearKlappa-RK-H0p6mzjY_4I5M",
+   "title": "Arckon - moment du live",
+   "streamer": "Arckon",
+   "login": "arckon",
+   "views": 192,
+   "vph": 4.8,
+   "duration": 30,
+   "created_at": "2026-12-22T00:23:01Z",
+   "label": "Arckon - moment du live",
+   "start": 198.9
+  },
+  {
+   "id": "BetterUnusualJackalNerfRedBlaster-7JzXpNIAYTHpsHu9",
+   "url": "https://www.twitch.tv/arckon/clip/BetterUnusualJackalNerfRedBlaster-7JzXpNIAYTHpsHu9",
+   "title": "like?",
+   "streamer": "Arckon",
+   "login": "arckon",
+   "views": 152,
+   "vph": 3.7,
+   "duration": 15.3,
+   "created_at": "2026-12-21T23:38:52Z",
+   "label": "Like?",
+   "start": 228.9
+  },
+  {
+   "id": "ImportantRepleteEggnogChocolateRain-pkSZoZmT1_mgBgDu",
+   "url": "https://www.twitch.tv/saiiren/clip/ImportantRepleteEggnogChocolateRain-pkSZoZmT1_mgBgDu",
+   "title": "f",
+   "streamer": "Saiiren",
+   "login": "saiiren",
+   "views": 168,
+   "vph": 3.5,
+   "duration": 30,
+   "created_at": "2026-12-21T20:46:04Z",
+   "label": "F",
+   "start": 244.3
+  },
+  {
+   "id": "KawaiiSincereGoshawkWutFace-XX5zalhHKiGc9Jf3",
+   "url": "https://www.twitch.tv/stormfall33/clip/KawaiiSincereGoshawkWutFace-XX5zalhHKiGc9Jf3",
+   "title": "a big auuaauauughh",
+   "streamer": "Stormfall33",
+   "login": "stormfall33",
+   "views": 1083,
+   "vph": 22.3,
+   "duration": 28.4,
+   "created_at": "2026-12-21T20:26:32Z",
+   "label": "A big auuaauauughh",
+   "start": 274.3
+  }
+ ],
+ "thumbnails": [
+  {
+   "file": "episode/2026-12-22/thumb_A.jpg",
+   "base": "episode/2026-12-22/base_A.jpg",
+   "spot": [
+    0.521,
+    0.567
+   ],
+   "mark": "arrow",
+   "text": "NO WAY",
+   "from_clip": "FrailPoliteSnakeTooSpicy-Wm9AIwLkgFRflBiM"
+  },
+  {
+   "file": "episode/2026-12-22/thumb_B.jpg",
+   "base": "episode/2026-12-22/base_B.jpg",
+   "spot": [
+    0.427,
+    0.456
+   ],
+   "mark": "arrow",
+   "text": "SENT FLYING",
+   "from_clip": "KawaiiSincereGoshawkWutFace-XX5zalhHKiGc9Jf3"
+  },
+  {
+   "file": "episode/2026-12-22/thumb_C.jpg",
+   "base": "episode/2026-12-22/base_C.jpg",
+   "spot": [
+    0.719,
+    0.585
+   ],
+   "mark": "circle",
+   "text": "FAILS",
+   "from_clip": "AlluringLivelyDragonfruitCclamChamp-o3rBz2DNt_OCT9V_"
+  }
+ ],
+ "screened_out": [],
+ "default_title": "GTA 6 Best Clips of the Day #28",
+ "release": "ep-2026-12-22",
+ "built_at": "2026-12-22T19:56:45Z"
+}

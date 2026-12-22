@@ -426,7 +426,16 @@
   "SaltyEmpathicCarrotWholeWheat-Tup6XhyRibtp9r2Q",
   "FaithfulBoldOwlHeyGirl-hbw78yoGZo6DBtQP",
   "AdorableDeadAubergineKappa-lPqURamdH594SO-O",
-  "EagerAgileRabbitGingerPower-PQSfernAT7a66IVg"
+  "EagerAgileRabbitGingerPower-PQSfernAT7a66IVg",
+  "FrailPoliteSnakeTooSpicy-Wm9AIwLkgFRflBiM",
+  "AlluringLivelyDragonfruitCclamChamp-o3rBz2DNt_OCT9V_",
+  "ObeseExquisiteMarrowWoofer-0NlQFXRS3-2garfy",
+  "BitterSourPicklesTF2John-PuyH_kKGLDXEoNiQ",
+  "SaltyTangentialGoblinDatSheffy-NGttZaEj7wp69Vmu",
+  "RelievedKindBearKlappa-RK-H0p6mzjY_4I5M",
+  "BetterUnusualJackalNerfRedBlaster-7JzXpNIAYTHpsHu9",
+  "ImportantRepleteEggnogChocolateRain-pkSZoZmT1_mgBgDu",
+  "KawaiiSincereGoshawkWutFace-XX5zalhHKiGc9Jf3"
  ],
  "episodes": [
   {
@@ -613,6 +622,12 @@
    "date": "2026-12-12",
    "status": "built",
    "length_s": 379,
+   "clips": 9
+  },
+  {
+   "date": "2026-12-22",
+   "status": "built",
+   "length_s": 303,
    "clips": 9
   }
  ]

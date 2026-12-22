@@ -14,7 +14,12 @@
   {
    "login": "stormfall33",
    "approved": true,
-   "cam": null
+   "cam": [
+    0.7546,
+    0.5588,
+    0.2178,
+    0.2295
+   ]
   },
   {
    "login": "chiblee",

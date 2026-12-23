@@ -1,0 +1,39 @@
+{
+ "id": "HelplessWonderfulCarrotKevinTurtle-J6jo5iR-P-QABXt8",
+ "streamer": "SnapsCube",
+ "login": "snapscube",
+ "title": "Jason confirmed bisexual",
+ "views": 38,
+ "created_at": "2026-12-23T01:58:19Z",
+ "duration": 18.9,
+ "clip_url": "https://www.twitch.tv/snapscube/clip/HelplessWonderfulCarrotKevinTurtle-J6jo5iR-P-QABXt8",
+ "platform": "twitch",
+ "credit": "twitch.tv/snapscube",
+ "layout": "full",
+ "transcript": "just confirmed oh my god dude by the way I feel like there's enough evidence in this game that Jason might actually be like really like real for real bisexual oh for sure later just confirmed oh my god rock star just confirmed you hear that okay",
+ "score": 1.7,
+ "campaign": null,
+ "genes": {
+  "max_len": 30,
+  "trim": "smart",
+  "cap_size": 96,
+  "cap_pos": "low",
+  "hook_style": "reaction",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "runon",
+  "punch": "off",
+  "freeze": "on",
+  "progress": "off"
+ },
+ "kept": 21.04,
+ "action": 0.51,
+ "action_parts": {
+  "audio": 0.23,
+  "motion": 0.75,
+  "talk": 0.66,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-23T13:42:17Z",
+ "hot": false
+}

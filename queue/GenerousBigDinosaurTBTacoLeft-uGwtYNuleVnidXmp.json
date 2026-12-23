@@ -1,0 +1,39 @@
+{
+ "id": "GenerousBigDinosaurTBTacoLeft-uGwtYNuleVnidXmp",
+ "streamer": "Stokes",
+ "login": "stokes",
+ "title": "WOKESSSS",
+ "views": 161,
+ "created_at": "2026-12-23T14:05:33Z",
+ "duration": 22.4,
+ "clip_url": "https://www.twitch.tv/stokes/clip/GenerousBigDinosaurTBTacoLeft-uGwtYNuleVnidXmp",
+ "platform": "twitch",
+ "credit": "twitch.tv/stokes",
+ "layout": "cam",
+ "transcript": "Wait, wait. Wait, that image is too funny.",
+ "score": 13.7,
+ "campaign": null,
+ "genes": {
+  "max_len": 20,
+  "trim": "none",
+  "cap_size": 96,
+  "cap_pos": "mid",
+  "hook_style": "stakes",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "runon",
+  "punch": "off",
+  "freeze": "off",
+  "progress": "on"
+ },
+ "kept": 21.21,
+ "action": 0.553,
+ "action_parts": {
+  "audio": 1.0,
+  "motion": 0.04,
+  "talk": 0.41,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-23T19:57:58Z",
+ "hot": false
+}

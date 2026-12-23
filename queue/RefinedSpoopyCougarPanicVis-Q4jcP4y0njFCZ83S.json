@@ -1,0 +1,39 @@
+{
+ "id": "RefinedSpoopyCougarPanicVis-Q4jcP4y0njFCZ83S",
+ "streamer": "Arckon",
+ "login": "arckon",
+ "title": "Arckon GTA 6 moment",
+ "views": 167,
+ "created_at": "2026-12-22T00:42:23Z",
+ "duration": 45,
+ "clip_url": "https://www.twitch.tv/arckon/clip/RefinedSpoopyCougarPanicVis-Q4jcP4y0njFCZ83S",
+ "platform": "twitch",
+ "credit": "twitch.tv/arckon",
+ "layout": "full",
+ "transcript": "deal fries on to his house party. We're going to go after her. What? I mean, do you know what's still eating? And he's supposed to be the boss. You can steal fries. Let's go. Let's go. And it improves the relationship. Holy shit. Holy shit. Don't have everything. God everything.",
+ "score": 2.9,
+ "campaign": null,
+ "genes": {
+  "max_len": 60,
+  "trim": "none",
+  "cap_size": 72,
+  "cap_pos": "mid",
+  "hook_style": "reaction",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "hard",
+  "punch": "off",
+  "freeze": "on",
+  "progress": "off"
+ },
+ "kept": 47.1,
+ "action": 0.81,
+ "action_parts": {
+  "audio": 1.0,
+  "motion": 0.6,
+  "talk": 0.74,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-23T05:56:44Z",
+ "hot": false
+}

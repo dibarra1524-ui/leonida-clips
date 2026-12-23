@@ -1,0 +1,39 @@
+{
+ "id": "ResoluteAliveWormTriHard-dFvocpb7pnShEFnM",
+ "streamer": "Arckon",
+ "login": "arckon",
+ "title": "arckon live moment",
+ "views": 133,
+ "created_at": "2026-12-22T18:05:13Z",
+ "duration": 60,
+ "clip_url": "https://www.twitch.tv/arckon/clip/ResoluteAliveWormTriHard-dFvocpb7pnShEFnM",
+ "platform": "twitch",
+ "credit": "twitch.tv/arckon",
+ "layout": "full",
+ "transcript": "I'm sorry, we'll do like, I think I just take an ad and we'll go like super late or something. We'll see We'll see. We'll see. I'm sorry. We'll do like, we'll do like crash out time when I get back And we'll play like only up or something like that. I don't know. We'll see. We'll see. We'll see God this fucking annoys the shit on me though. Fuck. I just hate how drained that I just hate how drained that",
+ "score": 6.3,
+ "campaign": null,
+ "genes": {
+  "max_len": 45,
+  "trim": "smart",
+  "cap_size": 96,
+  "cap_pos": "mid",
+  "hook_style": "question",
+  "hook_case": "upper",
+  "opener": "cold",
+  "ending": "hard",
+  "punch": "on",
+  "freeze": "off",
+  "progress": "off"
+ },
+ "kept": 46.21,
+ "action": 0.596,
+ "action_parts": {
+  "audio": 1.0,
+  "motion": 0.45,
+  "talk": 0.24,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-23T05:56:44Z",
+ "hot": false
+}

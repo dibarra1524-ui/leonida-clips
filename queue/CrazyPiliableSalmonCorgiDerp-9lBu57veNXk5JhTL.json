@@ -1,0 +1,39 @@
+{
+ "id": "CrazyPiliableSalmonCorgiDerp-9lBu57veNXk5JhTL",
+ "streamer": "Stokes",
+ "login": "stokes",
+ "title": "Chat-Reaktion",
+ "views": 25,
+ "created_at": "2026-12-24T14:14:59Z",
+ "duration": 45,
+ "clip_url": "https://www.twitch.tv/stokes/clip/CrazyPiliableSalmonCorgiDerp-9lBu57veNXk5JhTL",
+ "platform": "twitch",
+ "credit": "twitch.tv/stokes",
+ "layout": "cam",
+ "transcript": "I'm good. I didn't know it was like that. Let me look in, hang on. For God's sake, we're sensitive.",
+ "score": 3.4,
+ "campaign": null,
+ "genes": {
+  "max_len": 45,
+  "trim": "smart",
+  "cap_size": 96,
+  "cap_pos": "mid",
+  "hook_style": "reaction",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "hard",
+  "punch": "off",
+  "freeze": "off",
+  "progress": "off"
+ },
+ "kept": 42.2,
+ "action": 0.59,
+ "action_parts": {
+  "audio": 0.85,
+  "motion": 0.91,
+  "talk": 0.06,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-24T17:16:01Z",
+ "hot": false
+}

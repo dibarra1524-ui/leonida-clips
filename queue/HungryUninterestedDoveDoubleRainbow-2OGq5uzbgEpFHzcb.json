@@ -1,0 +1,39 @@
+{
+ "id": "HungryUninterestedDoveDoubleRainbow-2OGq5uzbgEpFHzcb",
+ "streamer": "SheriffEli",
+ "login": "sheriffeli",
+ "title": "Serpintine failed!",
+ "views": 42,
+ "created_at": "2026-12-23T23:59:01Z",
+ "duration": 16.3,
+ "clip_url": "https://www.twitch.tv/sheriffeli/clip/HungryUninterestedDoveDoubleRainbow-2OGq5uzbgEpFHzcb",
+ "platform": "twitch",
+ "credit": "twitch.tv/sheriffeli",
+ "layout": "full",
+ "transcript": "Pilots. No!",
+ "score": 2.5,
+ "campaign": null,
+ "genes": {
+  "max_len": 60,
+  "trim": "smart",
+  "cap_size": 72,
+  "cap_pos": "low",
+  "hook_style": "reaction",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "hard",
+  "punch": "off",
+  "freeze": "on",
+  "progress": "off"
+ },
+ "kept": 6.0,
+ "action": 0.399,
+ "action_parts": {
+  "audio": 0.21,
+  "motion": 0.63,
+  "talk": 0.16,
+  "bonus": 0.1
+ },
+ "queued_at": "2026-12-24T08:49:12Z",
+ "hot": false
+}

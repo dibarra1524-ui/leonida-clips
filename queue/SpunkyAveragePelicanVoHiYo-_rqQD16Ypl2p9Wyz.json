@@ -1,0 +1,39 @@
+{
+ "id": "SpunkyAveragePelicanVoHiYo-_rqQD16Ypl2p9Wyz",
+ "streamer": "SheriffEli",
+ "login": "sheriffeli",
+ "title": "GTA VI - Side Quests, Easter Eggs, and SWEET HEIST Strats! |  !Merch | https://sheriffeli-shop.fourthwall.com/",
+ "views": 27,
+ "created_at": "2026-12-23T20:05:07Z",
+ "duration": 30,
+ "clip_url": "https://www.twitch.tv/sheriffeli/clip/SpunkyAveragePelicanVoHiYo-_rqQD16Ypl2p9Wyz",
+ "platform": "twitch",
+ "credit": "twitch.tv/sheriffeli",
+ "layout": "full",
+ "transcript": "we don't get fat. Okay, we're the kids in that I need to protein so we don't get fat.",
+ "score": 1.5,
+ "campaign": null,
+ "genes": {
+  "max_len": 45,
+  "trim": "none",
+  "cap_size": 72,
+  "cap_pos": "mid",
+  "hook_style": "stakes",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "runon",
+  "punch": "off",
+  "freeze": "on",
+  "progress": "on"
+ },
+ "kept": 32.1,
+ "action": 0.636,
+ "action_parts": {
+  "audio": 0.9,
+  "motion": 1.0,
+  "talk": 0.08,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-24T08:49:12Z",
+ "hot": false
+}

@@ -1,0 +1,39 @@
+{
+ "id": "UninterestedSpunkyBulgogiTheRinger-UxFaFMCc_8o7Wlzt",
+ "streamer": "yourragegaming",
+ "login": "yourragegaming",
+ "title": "21",
+ "views": 25,
+ "created_at": "2026-12-24T07:18:37Z",
+ "duration": 60,
+ "clip_url": "https://www.twitch.tv/yourragegaming/clip/UninterestedSpunkyBulgogiTheRinger-UxFaFMCc_8o7Wlzt",
+ "platform": "twitch",
+ "credit": "twitch.tv/yourragegaming",
+ "layout": "cam",
+ "transcript": "We out in We out in I'm with you all the way You know that right? It would have shot my black ass in real life",
+ "score": 0.3,
+ "campaign": null,
+ "genes": {
+  "max_len": 45,
+  "trim": "none",
+  "cap_size": 72,
+  "cap_pos": "low",
+  "hook_style": "streamer",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "hard",
+  "punch": "off",
+  "freeze": "on",
+  "progress": "on"
+ },
+ "kept": 47.13,
+ "action": 0.461,
+ "action_parts": {
+  "audio": 0.5,
+  "motion": 0.93,
+  "talk": 0.07,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-25T13:41:13Z",
+ "hot": false
+}

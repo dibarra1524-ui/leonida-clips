@@ -1,0 +1,39 @@
+{
+ "id": "UnsightlyDeafFloofPeteZaroll-u9yKv1cjx8BwTLUe",
+ "streamer": "xAlisa",
+ "login": "xalisa",
+ "title": "o",
+ "views": 661,
+ "created_at": "2026-12-27T17:05:49Z",
+ "duration": 52.2,
+ "clip_url": "https://www.twitch.tv/xalisa/clip/UnsightlyDeafFloofPeteZaroll-u9yKv1cjx8BwTLUe",
+ "platform": "twitch",
+ "credit": "twitch.tv/xalisa",
+ "layout": "full",
+ "transcript": "What the fuck up? Holy flying fuck up. What happened there? What even happened there? I need to look at that as a fucking twitch code. What happened?",
+ "score": 200.0,
+ "campaign": null,
+ "genes": {
+  "max_len": 45,
+  "trim": "none",
+  "cap_size": 96,
+  "cap_pos": "mid",
+  "hook_style": "stakes",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "hard",
+  "punch": "off",
+  "freeze": "on",
+  "progress": "off"
+ },
+ "kept": 47.13,
+ "action": 0.828,
+ "action_parts": {
+  "audio": 1.0,
+  "motion": 0.76,
+  "talk": 0.68,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-27T18:52:33Z",
+ "hot": false
+}

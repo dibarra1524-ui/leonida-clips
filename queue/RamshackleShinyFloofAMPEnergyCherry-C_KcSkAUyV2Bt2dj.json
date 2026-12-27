@@ -1,0 +1,39 @@
+{
+ "id": "RamshackleShinyFloofAMPEnergyCherry-C_KcSkAUyV2Bt2dj",
+ "streamer": "SnapsCube",
+ "login": "snapscube",
+ "title": "final destination",
+ "views": 57,
+ "created_at": "2026-12-27T04:00:46Z",
+ "duration": 60,
+ "clip_url": "https://www.twitch.tv/snapscube/clip/RamshackleShinyFloofAMPEnergyCherry-C_KcSkAUyV2Bt2dj",
+ "platform": "twitch",
+ "credit": "twitch.tv/snapscube",
+ "layout": "full",
+ "transcript": "Thank you so much for the five gifted subs. I really appreciate it What it like why was it the the box? No, oh my God who died who died was it Jason?",
+ "score": 2.2,
+ "campaign": null,
+ "genes": {
+  "max_len": 60,
+  "trim": "smart",
+  "cap_size": 96,
+  "cap_pos": "mid",
+  "hook_style": "reaction",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "runon",
+  "punch": "off",
+  "freeze": "off",
+  "progress": "off"
+ },
+ "kept": 53.21,
+ "action": 0.531,
+ "action_parts": {
+  "audio": 0.17,
+  "motion": 0.89,
+  "talk": 0.68,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-27T18:52:33Z",
+ "hot": false
+}

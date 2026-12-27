@@ -1,0 +1,39 @@
+{
+ "id": "ThirstyThirstyArtichokeArgieB8-QWiAMRtiXwAyB4aX",
+ "streamer": "SnapsCube",
+ "login": "snapscube",
+ "title": "He is here.",
+ "views": 84,
+ "created_at": "2026-12-26T23:17:04Z",
+ "duration": 30,
+ "clip_url": "https://www.twitch.tv/snapscube/clip/ThirstyThirstyArtichokeArgieB8-QWiAMRtiXwAyB4aX",
+ "platform": "twitch",
+ "credit": "twitch.tv/snapscube",
+ "layout": "full",
+ "transcript": "Okay, oh Whoa cool leave who the hell are you go your check will come in the mail? Fine, but you should better fix this shit, man",
+ "score": 2.3,
+ "campaign": null,
+ "genes": {
+  "max_len": 20,
+  "trim": "none",
+  "cap_size": 72,
+  "cap_pos": "mid",
+  "hook_style": "streamer",
+  "hook_case": "upper",
+  "opener": "cold",
+  "ending": "hard",
+  "punch": "on",
+  "freeze": "on",
+  "progress": "off"
+ },
+ "kept": 22.13,
+ "action": 0.646,
+ "action_parts": {
+  "audio": 1.0,
+  "motion": 0.76,
+  "talk": 0.16,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-27T18:52:33Z",
+ "hot": false
+}

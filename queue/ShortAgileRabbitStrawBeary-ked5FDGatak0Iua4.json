@@ -1,0 +1,39 @@
+{
+ "id": "ShortAgileRabbitStrawBeary-ked5FDGatak0Iua4",
+ "streamer": "SnapsCube",
+ "login": "snapscube",
+ "title": "wait here",
+ "views": 54,
+ "created_at": "2026-12-27T01:03:26Z",
+ "duration": 47.7,
+ "clip_url": "https://www.twitch.tv/snapscube/clip/ShortAgileRabbitStrawBeary-ked5FDGatak0Iua4",
+ "platform": "twitch",
+ "credit": "twitch.tv/snapscube",
+ "layout": "full",
+ "transcript": "wait there the chaos about to kick your ass that's a good point oh that was close that was really close no but like this is what science is all about oh shit we're getting better hold on we're getting closer we're getting closer and wait they",
+ "score": 5.7,
+ "campaign": null,
+ "genes": {
+  "max_len": 60,
+  "trim": "smart",
+  "cap_size": 72,
+  "cap_pos": "mid",
+  "hook_style": "streamer",
+  "hook_case": "upper",
+  "opener": "cold",
+  "ending": "runon",
+  "punch": "off",
+  "freeze": "on",
+  "progress": "on"
+ },
+ "kept": 49.85,
+ "action": 0.566,
+ "action_parts": {
+  "audio": 0.37,
+  "motion": 1.0,
+  "talk": 0.49,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-27T05:40:03Z",
+ "hot": false
+}

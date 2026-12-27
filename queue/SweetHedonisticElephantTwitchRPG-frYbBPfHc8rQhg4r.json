@@ -1,0 +1,39 @@
+{
+ "id": "SweetHedonisticElephantTwitchRPG-frYbBPfHc8rQhg4r",
+ "streamer": "SnapsCube",
+ "login": "snapscube",
+ "title": "Teleporting Terminator",
+ "views": 61,
+ "created_at": "2026-12-27T19:41:45Z",
+ "duration": 30,
+ "clip_url": "https://www.twitch.tv/snapscube/clip/SweetHedonisticElephantTwitchRPG-frYbBPfHc8rQhg4r",
+ "platform": "twitch",
+ "credit": "twitch.tv/snapscube",
+ "layout": "full",
+ "transcript": "",
+ "score": 8.4,
+ "campaign": null,
+ "genes": {
+  "max_len": 20,
+  "trim": "smart",
+  "cap_size": 84,
+  "cap_pos": "low",
+  "hook_style": "reaction",
+  "hook_case": "upper",
+  "opener": "cold",
+  "ending": "hard",
+  "punch": "on",
+  "freeze": "off",
+  "progress": "on"
+ },
+ "kept": 6.0,
+ "action": 0.439,
+ "action_parts": {
+  "audio": 0.84,
+  "motion": 0.41,
+  "talk": 0.0,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-27T23:49:45Z",
+ "hot": false
+}

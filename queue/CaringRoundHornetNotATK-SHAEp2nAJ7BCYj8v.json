@@ -1,0 +1,39 @@
+{
+ "id": "CaringRoundHornetNotATK-SHAEp2nAJ7BCYj8v",
+ "streamer": "SnapsCube",
+ "login": "snapscube",
+ "title": "this is good news",
+ "views": 156,
+ "created_at": "2026-12-27T00:05:45Z",
+ "duration": 38.8,
+ "clip_url": "https://www.twitch.tv/snapscube/clip/CaringRoundHornetNotATK-SHAEp2nAJ7BCYj8v",
+ "platform": "twitch",
+ "credit": "twitch.tv/snapscube",
+ "layout": "full",
+ "transcript": "I have also I have some good news about the shower in this one. It's great news",
+ "score": 3.9,
+ "campaign": null,
+ "genes": {
+  "max_len": 20,
+  "trim": "none",
+  "cap_size": 96,
+  "cap_pos": "low",
+  "hook_style": "streamer",
+  "hook_case": "title",
+  "opener": "cold",
+  "ending": "runon",
+  "punch": "off",
+  "freeze": "on",
+  "progress": "on"
+ },
+ "kept": 20.0,
+ "action": 0.69,
+ "action_parts": {
+  "audio": 1.0,
+  "motion": 1.0,
+  "talk": 0.11,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-27T23:49:45Z",
+ "hot": false
+}
